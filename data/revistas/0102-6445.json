@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-02T05:12:34+00:00",
+ "generado": "2026-11-09T05:18:06+00:00",
  "es_prueba": false,
  "revista": {
   "id": "0102-6445",
@@ -104,6 +104,27 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.1590/0102-128040br/128",
+     "titulo": "A QUADRATURA DO CÍRCULO OU OS LIMITES DO LULISMO",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Bernardo Ricupero",
+       "orcid": "https://orcid.org/0000-0001-8689-7362"
+      }
+     ],
+     "resumen": "Este artigo discute a interpretação de André Singer sobre a crise do lulismo, reconstituindo a lógica analítica subjacente à sua interpretação. Chama a atenção, em especial, para como nela estão presentes tanto uma explicação que acentua o aspecto de agência como de estrutura ao tratar do impeachment, em 2016, de Dilma Rousseff. Para tanto, mobiliza-se os autores que mais inspiraram a análise do cientista político. Indica-se, a partir daí, como a decisão da presidente de radicalizar ou acelerar o lulismo colocaria fim à função arbitral da liderança. Estruturalmente, a integração do subproletariado colocaria em questão as formas de acumulação brasileira. Nesse viés, a crise evidenciou um impasse central: até que ponto o lulismo seria capaz de realizar a “quadratura do círculo”, promovendo a integração sem conflitos.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/0102-128040br/128",
+     "doi": "10.1590/0102-128040br/128",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.1590/0102-049mb",
      "titulo": "BANCADA BBB: LULA 3 NO CAMPO DO ADVERSÁRIO",
      "idioma_titulo": "pt",
@@ -121,6 +142,27 @@
      },
      "url": "https://doi.org/10.1590/0102-049mb",
      "doi": "10.1590/0102-049mb",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.1590/0102-128043cg/128",
+     "titulo": "DEMOCRACIA E DESIGUALDADE NO BRASIL: O GOVERNO LULA III À LUZ DA REDEMOCRATIZAÇÃO",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Camila Góes",
+       "orcid": "https://orcid.org/0000-0002-2305-201X"
+      }
+     ],
+     "resumen": "Partindo das controvérsias contemporâneas em torno da política fiscal, da justiça tributária e das possibilidades redistributivas do Estado, o texto confronta interpretações recentes do governo Lula III com concepções de democracia substantiva formuladas nos anos 1980 por autores como Marilena Chauí, Fernando Henrique Cardoso, Francisco Weffort, Francisco de Oliveira e Paul Singer. O argumento central sustenta que os dilemas atuais da democracia brasileira expressam não apenas disputas conjunturais, mas tensões estruturais entre democratização, redução da desigualdade social e limites da acumulação capitalista. Ao recuperar parte do repertório intelectual da redemocratização, o artigo sustenta que a preservação e o aprofundamento da democracia permanecem inseparáveis da capacidade de enfrentar desigualdades materiais e de submeter a política econômica à incidência democrática.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/0102-128043cg/128",
+     "doi": "10.1590/0102-128043cg/128",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -158,6 +200,31 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.1590/0102-128007nn/128",
+     "titulo": "LULA 3: CONTRADIÇÕES, IMPASSES E INCÓGNITAS",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Natália Nóbrega de Mello",
+       "orcid": "https://orcid.org/0000-0002-4220-8729"
+      },
+      {
+       "nombre": "Pedro Luiz Lima",
+       "orcid": "https://orcid.org/0000-0001-7830-5136"
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/0102-128007nn/128",
+     "doi": "10.1590/0102-128007nn/128",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.1590/0102-039lb",
      "titulo": "LULA DIANTE DA AUTOCRACIA BURGUESA? DUAS HIPÓTESES A RESPEITO DO TERCEIRO MANDATO",
      "idioma_titulo": "pt",
@@ -175,6 +242,31 @@
      },
      "url": "https://doi.org/10.1590/0102-039lb",
      "doi": "10.1590/0102-039lb",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.1590/0102-128042ll/128",
+     "titulo": "Lula III no fio da navalha: expropriação do orçamento no lastro da assetização socioambiental",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Lena Lavinas",
+       "orcid": "https://orcid.org/0000-0002-6094-8720"
+      },
+      {
+       "nombre": "Guilherme Leite Gonçalves",
+       "orcid": "https://orcid.org/0000-0003-4906-477X"
+      }
+     ],
+     "resumen": "Este artigo discute como, no Brasil, sob a gestão Lula III, configurou-se uma nova onda de financeirização das políticas públicas, em especial das políticas da transição ecológica e da provisão social. Com base na hipótese de que a atual crise socioambiental é utilizada como vetor de expropriação orçamentária, analisamos recentes reconfigurações das funções do Estado capitalista, tendo como característica central a subordinação do fundo público à lógica rentista. Compõem esse conjunto de mudanças: o aumento da arrecadação e do gasto público nos níveis subnacionais, com o consequente aumento de parcerias público-privadas (PPPs); e o crescente papel dos títulos e dos mercados no financiamento dos gastos sociais e ambientais. A análise conclui que, atualmente, consolida-se um “Estado Assetizador” imerso em um “momento Miliband” (com reduzida autonomia política), marcado pela subordinação da política ao capital fictício e pela reconfiguração de normas e instituições.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/0102-128042ll/128",
+     "doi": "10.1590/0102-128042ll/128",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -200,6 +292,31 @@
      },
      "url": "https://doi.org/10.1590/0102-128044mg/128",
      "doi": "10.1590/0102-128044mg/128",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.1590/0102-128043cp/128",
+     "titulo": "O AGRONEGÓCIO E O TERCEIRO MANDATO DO GOVERNO LULA: SUPORTE ECONÔMICO E ANTAGONISMO POLÍTICO",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Caio Pompeia",
+       "orcid": "https://orcid.org/0000-0002-1692-1985"
+      },
+      {
+       "nombre": "Sergio Pereira Leite",
+       "orcid": "https://orcid.org/0000-0003-2407-7574"
+      }
+     ],
+     "resumen": "Em que pese o robusto suporte econômico do terceiro mandato do governo lula ao agronegócio, prevaleceu nesse segmento o antagonismo frente ao planalto. Este artigo analisa tal contraste relacionando fatores econômicos e políticos em diferentes setores e escalas: bases da sojicultura e pecuária, associações nacionais da agricultura patronal, corporações transnacionais e agentes do agronegócio no estado. As fontes combinam materiais produzidos durante observação participante, manifestações públicas de atores desse segmento e de suas organizações, documentos governamentais e dados estatísticos. Ainda que determinadas corporações agroalimentares tenham reconhecido méritos da terceira administração lula, os resultados demonstram que um movimento político-econômico ancorado nas bases foi preponderante para a aguda fricção do agronegócio com a gestão federal iniciada em 2023.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/0102-128043cp/128",
+     "doi": "10.1590/0102-128043cp/128",
      "paginas": null,
      "fuente": "Crossref"
     },

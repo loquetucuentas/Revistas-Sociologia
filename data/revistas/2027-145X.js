@@ -1,7 +1,7 @@
 // Copia de revistas/2027-145X.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2027-145X.json"] = {
  "version": 1,
- "generado": "2026-11-02T05:12:34+00:00",
+ "generado": "2026-11-09T05:18:06+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2027-145X",
@@ -41,10 +41,221 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2027-145X.json",
-  "ultimo_numero": "Vol. 36, núm. 2 (2026)",
+  "ultimo_numero": "Vol. 36, núm. 3 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v36-n3-2026",
+   "volumen": "36",
+   "numero": "3",
+   "anio": 2026,
+   "fecha": "2026-11-05",
+   "etiqueta": "Vol. 36, núm. 3 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.15446/bitacora.v36n3.126690",
+     "titulo": "Capitalismo rentista y financiarización: informalidad como nueva frontera",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Isadora De Andrade Guerreiro",
+       "orcid": "https://orcid.org/0000-0001-7400-0642"
+      },
+      {
+       "nombre": "Raquel Rolnik",
+       "orcid": "https://orcid.org/0000-0002-6428-7368"
+      }
+     ],
+     "resumen": "This article reflects on the new frontiers of financialisation, articulating rentier real estate dynamics in favelas and peripheries with capillary forms of finance. Using empirical research carried out in São Paulo, Brazil, as well as a bibliographic review, the work reinterprets peripheral urbanisation under a financialised rentierism, identifying the emergence of a popular housing market marked by the blurring of the distinction between formality and informality, articulated with digital platforms, public policies and armed groups, thereby altering the production of peripheral space. In conclusion, it argues that the production of favelas and peripheries has become the new frontier of contemporary financialisation, reconfiguring spoliation and the political-territorial dimension of popular territories.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.126690",
+     "doi": "10.15446/bitacora.v36n3.126690",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.126266",
+     "titulo": "Defender la propiedad, castigar la informalidad: gobierno de los asentamientos informales en Chile",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Valentina Jeria Arias",
+       "orcid": "https://orcid.org/0009-0003-3806-7606"
+      },
+      {
+       "nombre": "Valentina Abufhele Milad",
+       "orcid": "https://orcid.org/0000-0002-1824-464X"
+      }
+     ],
+     "resumen": "This article examines how the parliamentary debate surrounding Law N. 21.633, known as the Anti-Usurpation Law, reconfigures the government of informal settlements in Chile. Drawing on Foucault’s (2006) perspective on governmentality, it argues that the law superimposes a securitarian rationality onto a financialized rationality historically embedded in housing policy. Methodologically, the study develops a qualitative strategy based on Critical Discourse Analysis of 13 parliamentary sessions held between 2021 and 2023. The findings show that private property is elevated to the status of a human right and that informal settlements are increasingly inscribed within the registers of crime and threat. At the same time, housing subsidies and mortgage credit are reaffirmed as legitimate pathways to housing, while mechanisms of eviction and penal sanction are expanded. The article concludes that the law reconfigures the government of informal settlements by incorporating a securitarian rationality that reinforces, through control and penalization, a housing order previously structured by financialization.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.126266",
+     "doi": "10.15446/bitacora.v36n3.126266",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.126290",
+     "titulo": "Finanças e servidão logística: incorporação sem remoção e informalidade no Jd. Panorama",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Joaquim Bührer Campolim",
+       "orcid": "https://orcid.org/0009-0001-9322-1077"
+      }
+     ],
+     "resumen": "This article examines the dynamics and consequences of the expansion of the Parque Cidade Jardim over the area occupied by the Favela do Jardim Panorama, in the southwestern quadrant of São Paulo. Data was gathered through semi-structured interviews and ethnographic incursions conducted between 2019 and 2021, in addition to primary and secondary sources. The analysis of the process — carried out through an intricate network of agents and hierarchies both internal and external to the favela — seeks to demonstrate how the informal land market constitutes, in contemporary times, a fundamental element for circumventing the barriers to real estate incorporation and enabling the dynamics of space reproduction. Among the dimensions and consequences of the process, we also discuss how the agents involved compose an important part of a precarity management device that has been spreading across metropolitan peripheries since the 1990s. The arrangement presented operates so as to enable an expanded incorporation, involving land and the associated demographic contingent, in turn linked to a specific form of marginal economy that we term logistical servitude: the integration of the community into the most precarious positions of the value chain of neighboring developments, while it remains as available real estate stock.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.126290",
+     "doi": "10.15446/bitacora.v36n3.126290",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.126310",
+     "titulo": "Frontera como negocio en Bogotá: renta y violencia (1990–2021)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Carlos Andrés Escobar Moyano",
+       "orcid": "https://orcid.org/0000-0001-5277-2334"
+      }
+     ],
+     "resumen": "This article examines the formal/informal frontier not as a condition to be overcome but as an active rent extraction device in Bogotá’s periphery. The central argument holds that illegal land markets, informal rents, and rent extraction mechanisms are not anomalies of semi-peripheral urban capitalism: they constitute its functional infrastructure. Through the concept of frontier urbanism, the article analyses the extraction chain linking popular self-construction, armed violence, selective state tolerance, and instrumental legalisation into an integrated accumulation regime. The research combines historical documentary analysis, 47 in-depth interviews, and multi-sited ethnographic observation (2022–2025). Three interrelated processes are reconstructed: the operation of tierreros (informal land brokers) as agents of the illegal land market (1990–2005); paramilitary territorial control as a frontier stabiliser and rent capture device; and neighbourhood legalisation as a mechanism for transferring value from popular self-construction to formal real estate capital. The Bogotá case suggests that a definancialisation policy that does not intervene in the formal/informal frontier tends to reproduce the regime it seeks to correct.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.126310",
+     "doi": "10.15446/bitacora.v36n3.126310",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.120211",
+     "titulo": "La Torre del Cable: de infraestructura a símbolo",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Yeimy Paola Delgado Arcila",
+       "orcid": "https://orcid.org/0000-0002-7723-7394"
+      },
+      {
+       "nombre": "Diego Andrés Álvarez Marín",
+       "orcid": "https://orcid.org/0000-0002-7076-2727"
+      }
+     ],
+     "resumen": "This article explores the historical and heritage trajectory of Tower 20, a unique wooden structure from the former Mariquita–Manizales Cableway system, which today serves as an iconic symbol of Manizales. The research examines its historical, architectural, cultural, and social significance, tracing its evolution from a functional infrastructure component to a National Monument and regional landmark. Using a qualitative approach, we triangulated data from literature reviews, archival sources, semi-structured interviews, and oral history accounts. The findings reveal that its unusual 1919 construction using native timber was a technological adaptation prompted by World War I. Following decades of operation and subsequent neglect, combined academic and civic efforts culminated in its complex documentation, dismantling, relocation, and restoration between 1981 and 1984, preventing its irreversible loss. This rescue process was instrumental in establishing the tower as a ‘place of memory’ and a symbol of local progress and resilience. Ultimately, the Cable Tower represents far more than an industrial relic; it is a living heritage continually reinterpreted by the community—particularly youth—as a central public space, underscoring the social construction of heritage and its dynamic role in shaping contemporary urban identity.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.120211",
+     "doi": "10.15446/bitacora.v36n3.120211",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.122500",
+     "titulo": "Proyectar en contextos frágiles de la Amazonía brasileña. Experimentación con arquitecturas ribereñas en Manacapuru (AM)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Silvana Rodrigues de Oliveira",
+       "orcid": "https://orcid.org/0000-0001-7621-9234"
+      },
+      {
+       "nombre": "Rodrigo Carbajal Ballell",
+       "orcid": "https://orcid.org/0000-0002-0506-2150"
+      },
+      {
+       "nombre": "Célia Regina Moretti Meirelles",
+       "orcid": "https://orcid.org/0000-0002-4477-3895"
+      },
+      {
+       "nombre": "Jair Antônio de Oliveira Junior",
+       "orcid": "https://orcid.org/0000-0002-7424-1419"
+      },
+      {
+       "nombre": "Eunice Helena Sguizzardi Abascal",
+       "orcid": "https://orcid.org/0000-0002-7721-220X"
+      }
+     ],
+     "resumen": "In the context of teaching “Architectural Projects,” it is essential to address the environmental impacts associated with the design and construction process, as well as to consider the socio-environmental conditions of the territory, local materials, and the ways of life of the communities. This article presents an experimental teaching activity developed in the “Projects-2” course at the Higher Technical School of Architecture in Seville, within the framework of the CAPES-PrInt “Institutional Internationalization Program.” The activity was applied to the context of vernacular riverside constructions, which had previously been studied by postdoctoral researchers at the Mackenzie School of Architecture and Urbanism in São Paulo. The methodology was based on case studies and problem-solving through the analysis of the territory and its constraints, as well as housing typologies and their construction systems. This process allowed students to engage with the challenges faced by vulnerable communities in riverine contexts and to apply vernacular principles to the development of architectural proposals. The results indicate that the students acquired methodological skills to interpret these principles, recognize their construction systems, and propose sustainable solutions adaptable to local conditions, highlighting the potential of riverside architecture as an educational model for teaching architecture.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.122500",
+     "doi": "10.15446/bitacora.v36n3.122500",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.126019",
+     "titulo": "Redistribuir valor en la ciudad financiarizada: planeamiento y vivienda protegida en Barcelona",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Lucia Cerrada Morato",
+       "orcid": "https://orcid.org/0000-0002-5018-4042"
+      }
+     ],
+     "resumen": "This article examines the possibilities and limits of urban planning to produce and distribute affordable housing within a financialised housing system. Focusing on the requirement introduced in Barcelona in 2018 to allocate 30% of the residential floor area of certain developments on consolidated urban land to affordable housing, it examines what happens when the regulation of property transformation is mobilised for redistributive purposes. Through a qualitative case study based on documentary and regulatory analysis, secondary data and interviews, the article distinguishes three dimensions of planning’s redistributive capacity: capture, materialisation and spatial distribution. The case shows that these dimensions diverge: an obligation may remain in place without being fully materialised, while mechanisms facilitating implementation preserve the quantitative contribution while altering its geography. These dimensions reveal different frontiers of planning capacity within a financialised system. Planning redefines the conditions of property transformation and links them to collective objectives, but does not fully control their materialisation or spatial distribution. The frontiers of financialisation thus emerge as mobile and contested institutional and spatial limits to public capacity to govern urban transformation.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.126019",
+     "doi": "10.15446/bitacora.v36n3.126019",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15446/bitacora.v36n3.124045",
+     "titulo": "Satisfacción residencial posreasentamiento de hábitats informales: determinantes y moderación del contexto en dos ciudades latinoamericanas",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Juan Carlos Marín-Villegas",
+       "orcid": "https://orcid.org/0000-0002-3617-8631"
+      },
+      {
+       "nombre": "Francisco Gatica-Neira",
+       "orcid": "https://orcid.org/0000-0002-1968-9384"
+      }
+     ],
+     "resumen": "In Latin America, there remains a limited understanding of the factors influencing residential satisfaction among people resettled after leaving informal habitats to move into social housing, as well as of the potential variations in the relative importance of these factors across different countries in the region. This study addresses this gap through a quantitative analysis of two cases in the intermediate cities of Manizales (Colombia) and Concepción (Chile). Based on survey data and using Partial Least Squares Structural Equation Modeling (PLS-SEM), it evaluates the effects of social, spatial, environmental, economic, and housing trajectory factors on residential satisfaction, along with the moderating role of the urban-national context. The results show that perceived safety and acoustic comfort positively influence satisfaction, while lighting comfort has a negative effect and housing trajectory a positive one, contrary to expectations. The context moderates some of these relationships: in Manizales, perceived safety and housing trajectory have a stronger impact on satisfaction, whereas in Concepción, social cohesion and lighting comfort show greater influence, underscoring the need for housing policies adapted to the specific characteristics of each territory.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.15446/bitacora.v36n3.124045",
+     "doi": "10.15446/bitacora.v36n3.124045",
+     "paginas": null,
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v36-n2-2026",
    "volumen": "36",
@@ -853,497 +1064,6 @@
      "url": "https://doi.org/10.15446/bitacora.v36n1.120182",
      "doi": "10.15446/bitacora.v36n1.120182",
      "paginas": "233-247",
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v35-n3-2026",
-   "volumen": "35",
-   "numero": "3",
-   "anio": 2026,
-   "fecha": "2026-01-19",
-   "etiqueta": "Vol. 35, núm. 3 (2026)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.15446/bitacora.v35n3.124501",
-     "titulo": "La crítica, otra manera de pensar la vivienda",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Marco Ernesto Cortés Díaz",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.124501",
-     "doi": "10.15446/bitacora.v35n3.124501",
-     "paginas": "9-13",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122465",
-     "titulo": "De ciudadelas a microapartamentos: Vivienda de Interés Social en Bogotá 2005-2022",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Juan G. Yunda",
-       "orcid": "https://orcid.org/0000-0002-3459-6880"
-      },
-      {
-       "nombre": "David E. Baumgärtner",
-       "orcid": "https://orcid.org/0009-0002-7288-1460"
-      }
-     ],
-     "resumen": "La política de Vivienda de Interés Social (VIS) en Bogotá ha sido criticada por áreas de apartamentos cada vez más reducidas y altos precios por metro cuadrado. Para entender esto se realizó un seguimiento a la política entre 2005 y 2022 a través de una revisión de legislación y programas de gobierno; junto al análisis de una base de datos georreferenciada de proyectos VIS y sus características. Los resultados muestran que hubo una transición de macroproyectos periféricos hacia microapartamentos en áreas centrales, evidenciando tensiones entre inclusión social y dinámica de mercado. Inicialmente, los macroproyectos redujeron el déficit habitacional, pero también generaron segregación espacial y proyectos en zonas carentes de servicios. Con el aumento de los topes de precio y flexibilizaciones normativas, los desarrollos se trasladaron al centro, pero en microapartamentos con altos precios por metro cuadrado, lo que suscitó críticas sobre la pérdida del sentido social de la VIS. En conclusión, el reto consiste en garantizar viviendas accesibles, dignas y bien localizadas, evitando que la VIS se convierta en un simple producto inmobiliario sin impacto real en la equidad urbana.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122465",
-     "doi": "10.15446/bitacora.v35n3.122465",
-     "paginas": "14-27",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122787",
-     "titulo": "Concentración de capital para la producción de vivienda en el Borde Metropolitano de Bogotá: un enfoque multiescalar del oligopolio inmobiliario",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Alejandro Guerrero Hurtado",
-       "orcid": "https://orcid.org/0000-0002-5150-3121"
-      }
-     ],
-     "resumen": "El artículo se propone analizar la relación entre el acelerado proceso de concentración de capital financiero-inmobiliario y el auge de la producción habitacional en el Borde Metropolitano de Bogotá entre 2001 y 2015. Para esto, se hizo seguimiento de tres dimensiones de estudio: la relación entre promotores inmobiliarios, sistema de crédito y Estado en la producción del espacio edificado; las implicaciones de la consolidación de una estructura de mercado oligopólica sobre el volumen de producción de vivienda, y la forma de estructuración territorial que resultó del incremento de la escala de producción, la diferenciación espacial de tipologías de vivienda y la generalización del conjunto habitacional cerrado. El estudio adoptó un enfoque cuantitativo orientado a determinar el grado de concentración en dos ámbitos: la escala de las operaciones constructivas y la participación por empresa en la producción habitacional. Dichos datos fueron clasificados por segmentos inmobiliarios y georreferenciados para hallar tendencias de distribución espacial. El enfoque multiescalar permitió caracterizar la serie temporal como un período de transición desde monopolios locales espacialmente dispersos hacia un régimen habitacional desigualmente desarrollado y subsumido a un oligopolio inmobiliario metropolitano.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122787",
-     "doi": "10.15446/bitacora.v35n3.122787",
-     "paginas": "28-42",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120152",
-     "titulo": "Habitar el borde: políticas públicas y segregación socioespacial",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Adriana María Rangel Arenas",
-       "orcid": "https://orcid.org/0000-0002-4139-9076"
-      },
-      {
-       "nombre": "Juan Eduardo Chica Mejía",
-       "orcid": "https://orcid.org/0000-0003-3666-9470"
-      },
-      {
-       "nombre": "Andrés Felipe Rueda Téllez",
-       "orcid": "https://orcid.org/0009-0004-2975-1251"
-      }
-     ],
-     "resumen": "La producción de vivienda social en los bordes urbanos revela tensiones estructurales entre políticas habitacionales centradas en la reducción de costos y estandarización de diseños, estrategias de mitigación del riesgo en áreas ambientalmente sensibles y la persistencia de la segregación socioespacial, asociada a la ausencia de una planificación urbana integral de estas políticas, basada en la proximidad a servicios y equipamientos. Este estudio analiza el caso de Rincón de Bolonia (Usme, Bogotá) mediante revisión de documentos de política pública y una encuesta aplicada a residentes sobre percepciones de habitabilidad, entorno y relaciones funcionales con el territorio. Los resultados evidencian que, pese a los instrumentos de política pública de vivienda social, persisten déficits cualitativos de la experiencia urbana, expresados en baja calidad de servicios, conectividad limitada, inseguridad percibida y condiciones inadecuadas de la vivienda, que reproducen procesos de segregación e inequidad espacial. Se requieren políticas públicas que equilibren el mercado de producción de vivienda con derechos fundamentales, priorizando ubicaciones más centrales y calidad habitacional, para transformar la vivienda social en un instrumento efectivo de equidad urbana.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120152",
-     "doi": "10.15446/bitacora.v35n3.120152",
-     "paginas": "43-58",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.119773",
-     "titulo": "El Macroproyecto de Interés Social Nacional Buenaventura: disputas territoriales y urbanas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Yair Alejandro Parada Diaz",
-       "orcid": "https://orcid.org/0000-0002-4429-6910"
-      }
-     ],
-     "resumen": "Este artículo analiza los impactos del Macroproyecto de Interés Social Nacional (MISN) San Antonio sobre la autonomía territorial del distrito de Buenaventura entre 2008 y 2020. El estudio se basó en una revisión de marcos normativos y planes de desarrollo y ordenamiento, complementada con análisis espacial mediante Sistemas de Información Geográfica (SIG). Los resultados muestran que el MISN debilitó la autonomía institucional local, intensificó la fragmentación urbana y produjo afectaciones socioeconómicas y culturales sobre comunidades afrodescendientes reubicadas. Se concluye que el MISN operó como un dispositivo de reordenamiento funcional al modelo logístico-portuario nacional, lo que plantea la necesidad de repensar la planificación urbana en territorios étnicos y estratégicos desde enfoques de justicia territorial y autonomía local.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.119773",
-     "doi": "10.15446/bitacora.v35n3.119773",
-     "paginas": "59-73",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122534",
-     "titulo": "La vivienda como artefacto socio-material en Manizales: aspiraciones, apropiación y mercado",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Gregorio Hernández Pulgarín",
-       "orcid": "https://orcid.org/0000-0002-9659-4063"
-      },
-      {
-       "nombre": "Geraldine Buitrago Rodas",
-       "orcid": "https://orcid.org/0009-0009-4534-5823"
-      }
-     ],
-     "resumen": "Este artículo presenta una perspectiva integradora que analiza los valores simbólicos, de uso y de cambio de la vivienda en Manizales, Colombia. Busca comprender cómo los aspirantes y propietarios de sectores medios y populares negocian las tensiones entre los horizontes significativos y aspiracionales, las prácticas de apropiación del espacio doméstico y las restricciones del mercado financiarizado. Se utilizó una metodología cualitativa y documental que incluyó la revisión de fuentes gremiales e institucionales y entrevistas semiestructuradas a personas con aspiraciones de vivienda y a propietarios. Los resultados revelan que la vivienda trasciende su papel económico y material para convertirse en un elemento fundamental para el bienestar, la identidad y el sentido de pertenencia. Las restricciones al acceso a la vivienda configuran su valor de cambio; a pesar de esto, ella preserva su condición de un artefacto que representa estatus, herencia, deuda moral y triunfo, al tiempo que es un bien que ofrece seguridad, comodidad y privacidad.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122534",
-     "doi": "10.15446/bitacora.v35n3.122534",
-     "paginas": "74-85",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122005",
-     "titulo": "Deuda habitacional como mecanismo socioespacial. Aprendizajes desde Solanda y Carapungo",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Marco Lenin Lara Calderón",
-       "orcid": "https://orcid.org/0000-0002-8395-9932"
-      },
-      {
-       "nombre": "Andrea Cecilia Pacheco Barzallo",
-       "orcid": "https://orcid.org/0000-0002-0930-5148"
-      }
-     ],
-     "resumen": "Desde la década de 1970, varios planes estatales en Ecuador buscaron mitigar el déficit habitacional mediante proyectos de vivienda social para poblaciones de bajos recursos. Este estudio analiza la relación entre deuda y producción del espacio urbano en dos casos emblemáticos: Solanda y Carapungo, ubicados en los extremos sur y norte de Quito. A través de una metodología cualitativa e inductiva basada en entrevistas semiestructuradas a los primeros residentes y deudores, se indaga en los mecanismos utilizados para construir las viviendas y afrontar el endeudamiento. Los hallazgos revelan que, pese a la planificación inicial, las viviendas presentaron serias limitaciones materiales y funcionales, lo que condujo a procesos generalizados de autoconstrucción. La deuda no solo aparece como medio de acceso a la vivienda, sino también como factor configurador del territorio, articulando prácticas de autogestión barrial ante la insuficiencia de respuestas institucionales. El estudio aporta a una lectura crítica del rol de la deuda en la urbanización popular",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122005",
-     "doi": "10.15446/bitacora.v35n3.122005",
-     "paginas": "86-98",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122452",
-     "titulo": "Mercado de aluguéis e acessibilidade habitacional em Curitiba (2014-2025)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Giovanna Kapasi Tramujas",
-       "orcid": "https://orcid.org/0009-0005-8352-8779"
-      },
-      {
-       "nombre": "Madianita Nunes da Silva",
-       "orcid": "https://orcid.org/0000-0003-3648-6797"
-      }
-     ],
-     "resumen": "O acesso à habitação adequada em áreas centrais e bem localizadas tem se tornado cada vez mais limitado em razão do aumento dos preços dos aluguéis nos centros urbanos. Este artigo examina a dinâmica do mercado de locação em Curitiba entre 2014 e 2025, destacando a escalada de preços e seus reflexos na acessibilidade habitacional. Com base em dados secundários e técnicas de web scraping, demonstra-se que a narrativa da insuficiência de estoque de imóveis, utilizada para explicar a elevação dos aluguéis, apresenta inconsistências, uma vez que os elevados níveis de vacância expõem um mercado voltado prioritariamente à demanda solvente. Argumenta-se que a valorização imobiliária decorre de mecanismos estruturais ligados à lógica neoextrativista, que em algumas cidades assumem contornos de financeirização. Essa dinâmica se expressa tanto na concentração de ofertas em áreas tradicionalmente mais valorizadas, quanto na expansão do mercado para regiões populares. Conclui-se que, na atualidade, o aluguel exerce papel central na inacessibilidade habitacional, sendo fundamental avançar em políticas habitacionais que questionem os paradigmas vigentes, incluindo a regulação do mercado de aluguéis e a implementação de programas de locação social, a fim de enfrentar a desigualdade no acesso à moradia e assegurar o direito à cidade.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122452",
-     "doi": "10.15446/bitacora.v35n3.122452",
-     "paginas": "99-113",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122418",
-     "titulo": "Renta inmobiliaria y negación del derecho a la vivienda: el caso del estado de Morelos (México)",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Josemanuel Luna-Nemecio",
-       "orcid": "https://orcid.org/0000-0002-6850-3443"
-      }
-     ],
-     "resumen": "El presente estudio analiza la negación del derecho a la vivienda derivada de la expansión urbana en el estado de Morelos durante el periodo 2018–2025. Se observa que este proceso responde a dinámicas de acumulación de capital propias del neoliberalismo, sustentadas en la captura de renta inmobiliaria por actores privados. El problema de investigación se centró en explicar cómo diversas ciudades morelenses han sido transformadas en activos financieros mediante políticas urbanas, cambios normativos y mecanismos de subsidio que operan como dispositivos al servicio del capital inmobiliario. Para ello se desarrolló un análisis espacial y documental que integró datos georreferenciados, licencias de construcción, indicadores de edificación y registros de inversión pública asociados a proyectos de vivienda vertical en zonas de alto valor inmobiliario y marcada precariedad habitacional. Los resultados muestran un patrón de urbanización intensiva caracterizado por la especulación sobre el espacio construido, la concentración de desarrollos de alto impacto y una reconfiguración del acceso a la vivienda mediada por lógicas de valorización privada. Se concluye que estas dinámicas se vinculan con transformaciones estructurales en el financiamiento habitacional bajo el neoliberalismo mexicano, generando tensiones entre producción urbana, apropiación del suelo y disputas sociales por el territorio.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122418",
-     "doi": "10.15446/bitacora.v35n3.122418",
-     "paginas": "114-126",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122529",
-     "titulo": "Vivienda, trabajo y reproducción social en la urbanización popular. Hacer ciudad y sostener la vida",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "María del Pilar Isla",
-       "orcid": "https://orcid.org/0009-0001-2197-9145"
-      }
-     ],
-     "resumen": "En este artículo se argumenta que la cuestión habitacional en América Latina no puede reducirse al déficit de vivienda ni a parámetros técnicos, sino que debe comprenderse en su vínculo con el trabajo y la reproducción social. El enfoque teórico se apoya en tres campos: la tradición marxista sobre vivienda y cuestión urbana, los aportes feministas sobre reproducción social y economías populares y los debates latinoamericanos en torno a la urbanización popular. El análisis se organiza en torno a la categoría central de estrategias de mejora habitacional, abordando tres dimensiones analíticas: la integración entre actividades productivas y reproductivas en la vivienda; las redes comunitarias y disputas territoriales; y el vínculo con políticas públicas de mejoramiento del hábitat. La estrategia metodológica es cualitativa y consiste en combinar herramientas conceptuales y empíricas a través del estudio de tres trayectorias habitacionales en dos barrios populares de Mar del Plata (Provincia de Buenos Aires, Argentina). Los resultados obtenidos permiten avanzar más allá de la noción de informalidad y aportan evidencia para sostener que los procesos de urbanización popular son prácticas de producción del espacio-tiempo donde la reproducción de la vida demanda una reposición cotidiana de las condiciones materiales del hábitat.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122529",
-     "doi": "10.15446/bitacora.v35n3.122529",
-     "paginas": "127-140",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120130",
-     "titulo": "Habitar como cuidar. Espacialidades relacionales en un asentamiento informal de Coquimbo, Chile",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Andrés Hurtado",
-       "orcid": "https://orcid.org/0000-0001-9117-7052"
-      },
-      {
-       "nombre": "Walter Imilan",
-       "orcid": "https://orcid.org/0000-0002-2478-8176"
-      }
-     ],
-     "resumen": "En Chile, durante los últimos años, ha aumentado la diversidad de asentamientos informales que, pese a las oportunidades que abren a sus habitantes, siguen siendo leídos como espacios residenciales transitorios marcados por la marginalidad urbana. Sin embargo, muchos de ellos hoy se proyectan como hábitats residenciales definitivos, en los que convergen trayectorias, saberes y prácticas diversas. Con una perspectiva etnográfica, estudiamos cómo, en un campamento con más de 10 años de historia en la ciudad de Coquimbo, el proceso de configuración espacial y sociomaterial se articula en torno a relaciones afectivas, sensibilidades ecológicas y aspiraciones que producen ambientes de vida. El texto presenta tres relatos construidos a partir de experiencias de habitantes del campamento, que permiten identificar una espacialidad basada en relaciones que, de forma amplia, pueden ser entendidas desde los cuidados. En la historia de sus habitantes, el campamento deviene una infraestructura que sostiene la vida, un proceso inacabado y permanente. El artículo contribuye a los debates sobre informalidad urbana al mostrar cómo los cuidados se configuran como una dimensión clave en la consolidación socioespacial de asentamientos con vocación de permanencia.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120130",
-     "doi": "10.15446/bitacora.v35n3.120130",
-     "paginas": "141-154",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122565",
-     "titulo": "Vivienda adecuada e interseccionalidad en México. Etnicidad y género en zonas urbanas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Carmen Elena Arroyo Rodríguez",
-       "orcid": "https://orcid.org/0000-0001-5389-8174"
-      },
-      {
-       "nombre": "Alba Eritrea Gámez Vázquez",
-       "orcid": "https://orcid.org/0000-0002-4324-0384"
-      }
-     ],
-     "resumen": "En este artículo se analizan el hábitat y las políticas urbanas centradas en el derecho humano a la vivienda adecuada en México desde una perspectiva interseccional que articula género y etnicidad. Con base en estadísticas oficiales, el marco constitucional mexicano, políticas públicas vigentes y un estudio de caso, se discute la periferización de grupos poblacionales en condición de vulnerabilidad por género y los obstáculos de quienes padecen discriminación étnica, comprometiendo su habitar la ciudad. Los resultados muestran que, pese al reconocimiento constitucional de ese derecho, mujeres y población indígena en condición de vulnerabilidad, menos aún cuando comparten ambos rasgos, no disfrutan en plenitud su derecho humano a la vivienda. El enfoque interseccional aplicado al derecho a la vivienda en el ámbito de los estudios urbano-territoriales evidencia la invisibilización de un grueso de la población urbanizada, sobre la que son escasos los datos desagregados y la manifestación de su voz; así como la necesidad de una política del hábitat que rescate la dignidad como fundamento del derecho a vivienda, desde su planteamiento filosófico y jurídico.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122565",
-     "doi": "10.15446/bitacora.v35n3.122565",
-     "paginas": "155-165",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122210",
-     "titulo": "Financiarización habitacional: hacia una economía política del hábitat y la justicia socioespacial en América Latina",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Fernando A. Ramos-Zaga",
-       "orcid": "https://orcid.org/0000-0001-6301-9460"
-      },
-      {
-       "nombre": "Andherson J. Aguirre-Lanegra",
-       "orcid": "https://orcid.org/0009-0005-4201-1220"
-      }
-     ],
-     "resumen": "La financiarización habitacional se ha consolidado como una de las transformaciones estructurales más profundas del capitalismo contemporáneo, al subordinar la vivienda a la lógica del capital financiero y convertirla en instrumento de control social. Este estudio analiza críticamente la financiarización habitacional como un régimen de acumulación, poder y gobierno que reconfigura la acción estatal y la gobernanza urbana en América Latina, proponiendo estrategias de desmercantilización orientadas a la justicia socioespacial. Los resultados muestran que la vivienda opera como eje central de un modelo de acumulación por desposesión basado en deuda, propiedad y territorialización desigual, sostenido por un Estado que actúa como mediador del capital rentista. Sin embargo, emergen alternativas como el cooperativismo y el crédito público, que expresan formas de gestión solidaria. Se concluye que la transición hacia una economía política del espacio justa requiere recuperar la función social del hábitat, fortalecer la fiscalidad progresiva y democratizar la gobernanza territorial.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122210",
-     "doi": "10.15446/bitacora.v35n3.122210",
-     "paginas": "166-177",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.123123",
-     "titulo": "Financiarización de la vivienda y plataformas digitales en México: de la propiedad al alquiler",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Luis Alberto Salinas Arreortua",
-       "orcid": "https://orcid.org/0000-0002-0983-3629"
-      },
-      {
-       "nombre": "María Barrero Rescalvo",
-       "orcid": "https://orcid.org/0000-0002-5013-7553"
-      }
-     ],
-     "resumen": "La creciente vinculación entre los sectores financiero, tecnológico e inmobiliario está transformando ampliamente el mercado de la vivienda en América Latina. La propiedad, como elemento central para el acceso en el mercado formal de vivienda, coexiste con la cada vez mayor oferta de vivienda en alquiler. Esta situación se produce en el contexto de la financiarización del mercado inmobiliario, dinamizado de manera importante mediante plataformas digitales y tecnologías inmobiliarias (Proptech). En México, Airbnb concentra y monopoliza el mercado del alquiler (mayoritariamente temporal), en donde opera un amplio abanico de actores, desde pequeños propietarios hasta grandes fondos de inversión internacionales, que despliegan diferentes estrategias ante las perspectivas de regulación. El objetivo del presente trabajo se centra en articular de forma reflexiva la financiarización de la vivienda en alquiler y la expansión de las plataformas de alquiler temporal, poniendo de ejemplo el caso de la Ciudad de México. Para ello, se realiza una revisión de literatura existente y de fuentes secundarias. Finalmente, se destaca que en los últimos años se ha intensificado el conflicto, la competencia y la actividad política de las diferentes facciones vinculadas a la financiarización de la vivienda en alquiler, un reflejo del auge e importancia de este fenómeno.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.123123",
-     "doi": "10.15446/bitacora.v35n3.123123",
-     "paginas": "178-189",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.122521",
-     "titulo": "Nuestras viviendas en sus carteras de inversión. Centralización socioespacial del stock de Airbnb en Medellín",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Luis Daniel Santana Rivas",
-       "orcid": "https://orcid.org/0000-0003-4855-5710"
-      },
-      {
-       "nombre": "Alejandro Aristizábal Silva",
-       "orcid": "https://orcid.org/0000-0001-5484-6106"
-      }
-     ],
-     "resumen": "Uno de los elementos constitutivos del actual proceso turistificador que se da en Medellín es un activo mercado de inmuebles de rentas cortas, que ha ampliado las esferas de la reproducción de capitales financiero-inmobiliarios. Esa irrupción, rápida en términos temporales y extensiva espacialmente, se ha dado bajo dos modalidades: la conversión de inmuebles del parque habitacional en residencias turísticas y el desarrollo de nuevos productos inmobiliarios ah hoc. Así, el objetivo del artículo es indagar qué tan centralizada está la propiedad o gestión de viviendas transformadas en activos transados en la plataforma Airbnb -sobre todo del primer tipo- y cómo se distribuyen espacialmente en el territorio medellinense. A partir de la identificación de la cantidad y tipo de inmuebles asociados a los ‘hosts’ se identificaron diferentes agentes, sus posiciones en el mercado y la disposición espacial de sus activos. Se evidencia que, a diferencia del imaginario de un mercado descentralizado, se presentan tendencias monopólicas que sugieren que buena parte del stock de Airbnb corresponde a carteras de inversión con una planificación espacial selectiva en la localización de sus activos, con un gran impacto concreto y potencial en la geografía social de la ciudad.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.122521",
-     "doi": "10.15446/bitacora.v35n3.122521",
-     "paginas": "190-203",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120146",
-     "titulo": "La relación centro-periferia en la planeación regional antioqueña",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Olga Lucía Zapata Cortés",
-       "orcid": "https://orcid.org/0000-0001-7559-5035"
-      }
-     ],
-     "resumen": "Aprovechando los lineamientos que desde el ámbito internacional se desplegaron para la intervención de los territorios atrasados, el gobierno antioqueño se propuso equilibrar el desarrollo territorial del departamento a partir de la definición de un centro y una periferia, y de la relación entre estos. Parte de la forma como estos espacios se construyeron y relacionaron han sido divulgados en los planes de desarrollo formulados para el departamento de Antioquia durante el periodo 1963-2020. En este sentido, este texto pretende reflexionar sobre sobre la relación centro-periferia y la forma como se ha producido y movilizado en la planificación regional antioqueña, a partir de una aproximación conceptual circunscrita a los imaginarios geográficos y las narrativas de la planificación territorial. La principal línea de reflexión descansa en las diferentes asociaciones que se produjeron de la periferia, en contraste con las del centro. Sobresale el imaginario de la macrocefalia del centro, el cual se ha mantenido hasta la actualidad.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120146",
-     "doi": "10.15446/bitacora.v35n3.120146",
-     "paginas": "204-217",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120142",
-     "titulo": "Densificación urbana en ciudades intermedias de zonas áridas. Interacciones forma-temperatura en el área metropolitana de Mendoza",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "María Belén Sosa",
-       "orcid": "https://orcid.org/0000-0002-0141-442X"
-      },
-      {
-       "nombre": "Erica Norma Correa",
-       "orcid": "https://orcid.org/0000-0003-1690-076X"
-      }
-     ],
-     "resumen": "Un tercio de la población mundial habita en urbes con climas cálidos y áridos, cuyas condiciones para bioclimatizar los espacios exteriores e interiores son demandantes. En este contexto, la evaluación de los efectos de la forma urbana sobre el microclima resulta fundamental para el desarrollo urbano sostenible. El presente estudio persigue analizar y cuantificar las interacciones forma-temperatura del aire exterior, en el contexto de una ciudad árida y cálida en proceso de expansión y densificación. Para ello, se realiza una evaluación del impacto térmico del cambio de la densidad edilicia y la compacidad considerando diversas formas de tramas a escala de barrio. Se modela y ajusta el comportamiento microclimático de 3 barrios utilizando el software ENVI-met. Los resultados muestran que, el aumento de la densidad no necesariamente compromete el desempeño térmico, y que mantener un valor constante de compacidad disminuye el impacto térmico dentro de un barrio. Este estudio busca promover la evaluación y el diagnóstico microclimático en áreas urbanas consolidadas y en desarrollo, como herramienta clave para definir estrategias que reduzcan los efectos de la urbanización sobre el clima, el consumo energético, la salud y calidad de vida de los ciudadanos.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120142",
-     "doi": "10.15446/bitacora.v35n3.120142",
-     "paginas": "218-230",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120125",
-     "titulo": "Modelo habitacional participativo para comunidades kichwas amazónicas",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Karina Alexandra Chérrez Rodas",
-       "orcid": "https://orcid.org/0000-0001-6330-3955"
-      },
-      {
-       "nombre": "Leonardo Francisco Coloma Casañas",
-       "orcid": "https://orcid.org/0009-0009-8643-4566"
-      }
-     ],
-     "resumen": "Este estudio analiza las dinámicas habitacionales y territoriales de comunidades kichwas en las periferias urbanas amazónicas de Tena, Ecuador, enfocándose en la producción social del hábitat desde metodologías participativas. Ante la invisibilización histórica de estas comunidades en las políticas públicas, se propone una alternativa a los modelos estandarizados de vivienda estatal mediante la construcción del modelo de Comunidad Productiva Amazónica (CPA). El enfoque metodológico cualitativo se sustentó en herramientas como cartografías sociales, entrevistas y talleres participativos, permitiendo identificar tres dimensiones clave: la organización social basada en familias extensas, la economía sustentada en actividades productivas tradicionales (chacra, artesanías, cría de animales, medicina natural), y las carencias habitacionales que no responden a las formas culturales de habitar. La propuesta CPA integra vivienda, espacios productivos y de gestión comunitaria, articulados desde la cosmovisión kichwa. La propuesta de programa habitacional incluye lotes para vivienda unifamiliar y terrenos colectivos para actividades culturales y agrícolas, promoviendo sostenibilidad, apropiación e identidad cultural. Este trabajo busca incidir en políticas públicas para construir soluciones habitacionales interculturales y contextualizadas, reconociendo a las periferias amazónicas como territorios estratégicos en la planificación urbana.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120125",
-     "doi": "10.15446/bitacora.v35n3.120125",
-     "paginas": "231-245",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.120138",
-     "titulo": "Inteligencia híbrida e innovación urbana. Análisis de Casos",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Ricardo García Vegas",
-       "orcid": "https://orcid.org/0000-0001-9805-5410"
-      },
-      {
-       "nombre": "Pedro Marcos García López",
-       "orcid": "https://orcid.org/0009-0000-2181-3076"
-      }
-     ],
-     "resumen": "Este artículo analiza el potencial transformador de la inteligencia híbrida —entendida como la combinación de inteligencia humana, colectiva y artificial— en los procesos de innovación urbana. A partir de una metodología cualitativa basada en el estudio de casos, se examinan tres experiencias internacionales que ilustran cómo esta articulación de inteligencias permite configurar nuevas formas de acción pública orientadas a la resolución de desafíos sociales complejos en las ciudades. Los casos analizados muestran que la incorporación de tecnologías de inteligencia artificial, combinadas con la participación ciudadana y la colaboración multisectorial, puede ampliar las capacidades de los gobiernos locales en términos de innovación, análisis de datos, toma de decisiones y diseño de políticas públicas más inclusivas. El artículo identifica cuatro dimensiones clave que emergen de estas experiencias: empoderamiento digital, sinergia entre inteligencias, colaboración intersectorial y uso estratégico de las narrativas.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.120138",
-     "doi": "10.15446/bitacora.v35n3.120138",
-     "paginas": "246-257",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15446/bitacora.v35n3.119756",
-     "titulo": "Dynamics of rural land conversion to urban land. Territorial analysis and prospective",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "María F. Cárdenas",
-       "orcid": "https://orcid.org/0000-0002-1804-6280"
-      },
-      {
-       "nombre": "Jhon F. Escobar",
-       "orcid": "https://orcid.org/0000-0002-6826-6222"
-      }
-     ],
-     "resumen": "Cities are the result of complex relationships within various actors in a territory. Understanding and predicting their growth can be challenging, but prospective techniques, and long-term planning, may help mitigate uncertainty. This article analyzes the factors that determine urban growth in Montería, Colombia, and proposes prospective scenarios by the year 2033. Geographic information and secondary data were used to identify transformations, along with expert analysis and structural equation techniques, which helped consolidate growth factors. The results show that there are factors that trigger and drive urban growth, often unexpected or less intuitive. They also offer a new perspective on the articulation of territorial foresight techniques, since structural equations made it possible to identify the significance and direction of the variables' influences within and between macrocategories. This facilitates expert consultation and the construction of prospective scenarios. Understanding the factors of urban growth and prospective scenarios, which do not always coincide with the desired and planned scenarios, provides decision-makers with tools to correct and reorient urban development.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.15446/bitacora.v35n3.119756",
-     "doi": "10.15446/bitacora.v35n3.119756",
-     "paginas": "258-271",
      "fuente": "Crossref"
     }
    ]

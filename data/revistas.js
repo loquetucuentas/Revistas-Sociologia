@@ -1,7 +1,7 @@
 // Copia de revistas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas.json"] = {
  "version": 1,
- "generado": "2026-11-02T05:12:34+00:00",
+ "generado": "2026-11-09T05:18:06+00:00",
  "es_prueba": false,
  "fuentes": [
   "DOAJ",
@@ -11,7 +11,7 @@
  "idiomas_incluidos": [
   "es"
  ],
- "total": 47,
+ "total": 48,
  "revistas": [
   {
    "id": "2448-850X",
@@ -244,7 +244,7 @@
    "descripcion": null,
    "fuente_ficha": "DOAJ",
    "archivo": "revistas/2027-145X.json",
-   "ultimo_numero": "Vol. 36, núm. 2 (2026)",
+   "ultimo_numero": "Vol. 36, núm. 3 (2026)",
    "fuente_numeros": "Crossref"
   },
   {
@@ -555,6 +555,52 @@
    "fuente_numeros": "Crossref"
   },
   {
+   "id": "2532-6732",
+   "titulo": "Funes",
+   "idioma_titulo": null,
+   "titulo_alternativo": "Journal of Narratives and Social Sciences",
+   "idioma_titulo_alternativo": "en",
+   "idiomas": [
+    "es",
+    "it",
+    "fr",
+    "en"
+   ],
+   "issn_impreso": null,
+   "issn_electronico": "2532-6732",
+   "editorial": "Università di Napoli Federico II",
+   "pais": "IT",
+   "materias": [
+    "Ethnology. Social and cultural anthropology",
+    "Communication. Mass media",
+    "Literature (General)",
+    "Sociology (General)",
+    "Social sciences (General)"
+   ],
+   "palabras_clave": [
+    "narratives",
+    "sociology",
+    "media",
+    "cultural studies",
+    "anthropology",
+    "social sciences"
+   ],
+   "licencias": [
+    {
+     "nombre": "CC BY 4.0",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "url": "https://serena.sharepress.it/index.php/funes/about",
+   "url_doaj": "https://doaj.org/toc/2532-6732",
+   "descripcion": null,
+   "fuente_ficha": "DOAJ",
+   "oai": "https://serena.sharepress.it/index.php/funes/oai",
+   "archivo": "revistas/2532-6732.json",
+   "ultimo_numero": "Vol. 9 (2026)",
+   "fuente_numeros": "OAI-PMH"
+  },
+  {
    "id": "2391-9485",
    "titulo": "Horyzonty Wychowania",
    "idioma_titulo": null,
@@ -792,6 +838,47 @@
    "archivo": "revistas/1984-9230.json",
    "ultimo_numero": "Vol. 33, núm. 116 (2026)",
    "fuente_numeros": "Crossref"
+  },
+  {
+   "id": "2280-4110",
+   "titulo": "Pagine Inattuali",
+   "idioma_titulo": null,
+   "titulo_alternativo": null,
+   "idioma_titulo_alternativo": null,
+   "idiomas": [
+    "it",
+    "en",
+    "es"
+   ],
+   "issn_impreso": null,
+   "issn_electronico": "2280-4110",
+   "editorial": "FedOA - Federico II University Press",
+   "pais": "IT",
+   "materias": [
+    "Philosophy (General)",
+    "Sociology (General)"
+   ],
+   "palabras_clave": [
+    "philosophy",
+    "history of philosophy",
+    "literature",
+    "history of literature",
+    "sociology"
+   ],
+   "licencias": [
+    {
+     "nombre": "CC BY 4.0",
+     "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "url": "http://www.serena.unina.it/index.php/pagineinattuali/index",
+   "url_doaj": "https://doaj.org/toc/2280-4110",
+   "descripcion": null,
+   "fuente_ficha": "DOAJ",
+   "oai": "http://www.serena.unina.it/index.php/pagineinattuali/oai",
+   "archivo": "revistas/2280-4110.json",
+   "ultimo_numero": "núm. 12 (2025)",
+   "fuente_numeros": "OAI-PMH"
   },
   {
    "id": "2314-0208",
@@ -1181,46 +1268,6 @@
    "fuente_numeros": "Crossref"
   },
   {
-   "id": "2525-1635",
-   "titulo": "Revista Latinoamericana de Estudios Rurales",
-   "idioma_titulo": null,
-   "titulo_alternativo": null,
-   "idioma_titulo_alternativo": null,
-   "idiomas": [
-    "es"
-   ],
-   "issn_impreso": null,
-   "issn_electronico": "2525-1635",
-   "editorial": "Asociación Latinoamericana de Sociología Rural ; CEIL-CONICET",
-   "pais": "AR",
-   "materias": [
-    "Rural industries",
-    "Sociology (General)",
-    "Social sciences (General)"
-   ],
-   "palabras_clave": [
-    "rural studies",
-    "sociology",
-    "rural sociology",
-    "environment",
-    "latin america"
-   ],
-   "licencias": [
-    {
-     "nombre": "CC BY-NC-SA",
-     "url": null
-    }
-   ],
-   "url": "http://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/index",
-   "url_doaj": "https://doaj.org/toc/2525-1635",
-   "descripcion": null,
-   "fuente_ficha": "DOAJ",
-   "oai": "https://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/oai",
-   "archivo": "revistas/2525-1635.json",
-   "ultimo_numero": "Vol. 11, núm. 21 (2026)",
-   "fuente_numeros": "OAI-PMH"
-  },
-  {
    "id": "2236-9473",
    "titulo": "Revista Pós Ciências Sociais",
    "idioma_titulo": "pt",
@@ -1574,7 +1621,7 @@
    "fuente_ficha": "DOAJ",
    "oai": "https://ojs.unsj.edu.ar/index.php/tramassociales/oai",
    "archivo": "revistas/2683-8095.json",
-   "ultimo_numero": "Vol. 7, núm. 7 (2025)",
+   "ultimo_numero": "Vol. 8, núm. 8 (2026)",
    "fuente_numeros": "OAI-PMH"
   },
   {

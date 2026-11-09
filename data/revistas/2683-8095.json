@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-02T05:12:34+00:00",
+ "generado": "2026-11-09T05:18:06+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2683-8095",
@@ -40,10 +40,305 @@
   "fuente_ficha": "DOAJ",
   "oai": "https://ojs.unsj.edu.ar/index.php/tramassociales/oai",
   "archivo": "revistas/2683-8095.json",
-  "ultimo_numero": "Vol. 7, núm. 7 (2025)",
+  "ultimo_numero": "Vol. 8, núm. 8 (2026)",
   "fuente_numeros": "OAI-PMH"
  },
  "numeros": [
+  {
+   "id": "v8-n8-2026",
+   "volumen": "8",
+   "numero": "8",
+   "anio": 2026,
+   "fecha": "2026-11-03",
+   "etiqueta": "Vol. 8, núm. 8 (2026)",
+   "fuente": "OAI-PMH",
+   "articulos": [
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1551",
+     "titulo": "Aportes de las Ciencias Sociales para comprender las problemáticas del agua en San Juan (Argentina)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Dona Lopez, Mauro Jesus",
+       "orcid": null
+      },
+      {
+       "nombre": "Rojas, Johana Rocío Marisel",
+       "orcid": null
+      }
+     ],
+     "resumen": "El artículo tiene como objetivo sistematizar los principales aportes de la historia ambiental, la ecología política y la geografía ambiental-territorial para comprender las problemáticas del agua en la provincia de San Juan (Argentina), un territorio árido atravesado por problemas vinculados a la escasez hídrica, y articularlos en un marco analítico integrado. A partir de una estrategia cualitativa de revisión documental y análisis comparado de enfoques, se analizaron dos corpus: antecedentes históricos y técnicos sobre el agua en San Juan y literatura sobre estudios sociales del agua. Los resultados muestran que la historia ambiental permite comprender la configuración sociohistórica de los sistemas de riego y la construcción de discursos sobre la escasez; la ecología política aporta herramientas para analizar las relaciones de poder, la gestión del agua y las desigualdades hídricas; y la geografía ambiental-territorial permite interpretar la territorialización y la multiescalaridad de los procesos hídricos. En conjunto, se propone un marco analítico que concibe el agua como un proceso socionatural, históricamente configurado, atravesado por relaciones de poder y territorializado. Por tratarse de una propuesta teórico-documental, su aplicación al caso sanjuanino requiere trabajo empírico posterior, para el cual se plantea una agenda de investigación.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1551",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1253",
+     "titulo": "Cine para San Juan, un mapeo provincial del cine pasado",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Rodriguez Romero, Matias German",
+       "orcid": null
+      }
+     ],
+     "resumen": "El cine fue, durante todo el siglo pasado, un espectáculo de gran jerarquía en la provincia de San Juan: un verdadero espacio de socialización y un activo cultural. La década del sesenta marcó su época de oro, cuando las salas comerciales, los cines de barrio y las proyecciones en clubes y espacios deportivos eran el entretenimiento predilecto de las familias sanjuaninas. En este trabajo, tras un profundo relevamiento en toda la provincia, recopilamos fuentes documentales y periodísticas, relatos orales e incluso textos artísticos con el fin de producir el primer mapeo histórico del cine en San Juan. El trabajo se divide en dos secciones: primero, los cines de la capital; luego, los del Gran San Juan y la periferia. Para los primeros, relevamos archivos periodísticos sobre los cines habilitados, investigaciones posteriores y relatos orales. Para la periferia, además de un relevamiento presencial, compilamos trabajos regionales de publicación limitada y testimonios de los habitantes de cada departamento. Con esta propuesta esperamos presentar al menos un fotograma, si bien actualizable, de este fenómeno en la provincia.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1253",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1547",
+     "titulo": "Desplazar la voz prestada por la voz propia: Percepciones de trabajadoras y trabajadores sexuales sobre el trabajo sexual",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Manzur Castronovo, Victoria Hessen",
+       "orcid": null
+      },
+      {
+       "nombre": "Martin Briceño, Héctor Manuel",
+       "orcid": null
+      }
+     ],
+     "resumen": "El presente artículo, elaborado en el marco de una práctica de investigación de la cátedra de Investigación Social II de la Licenciatura y el Profesorado en Sociología de la Facultad de Ciencias Sociales de la Universidad Nacional de San Juan, analiza las percepciones de trabajadoras y trabajadores sexuales en la provincia de San Juan, con el objetivo de comprender cómo perciben y vivencian el trabajo sexual. Bajo la perspectiva teórico-epistemológica de la Teoría Fundamentada en los Datos, se realizaron entrevistas semiestructuradas a trabajadoras y trabajadores sexuales independientes e integrantes de asociaciones como AMMAR (Asociación de Mujeres Meretrices de Argentina) y ATTTA (Asociación de Travestis, Transexuales y Transgéneros de Argentina). Las interpretaciones y consideraciones que se presentan se nutren de experiencias de todo tipo: íntimas, organizativas, políticas y afectivas, aportando a la comprensión y reconocimiento del trabajo sexual desde la voz de quienes lo ejercen.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1547",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1552",
+     "titulo": "Economía política internacional y decisiones de inserción económica",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Jotayan, Yanina",
+       "orcid": null
+      }
+     ],
+     "resumen": "El presente documento de cátedra introduce los principales conceptos de la Economía Política Internacional (EPI) con el objetivo de analizar las condiciones bajo las cuales los Estados definen su inserción en la economía global. Desde esta perspectiva, la economía internacional no se concibe como un ámbito neutral o exclusivamente técnico, sino como un espacio de interacción política en el que los intercambios económicos generan efectos distributivos diferenciados, configurando ganadores y perdedores y dando lugar a conflictos de intereses. En primer lugar, se presenta el posicionamiento conceptual de la Economía Política Internacional, destacando su carácter interdisciplinario y su cuestionamiento a la separación entre lo económico y lo político, así como entre los niveles nacional e internacional. En este marco, se propone una definición de trabajo centrada en la relación entre intereses sociales, instituciones políticas y decisiones de política económica externa. A continuación, se analiza la globalización como un proceso políticamente construido que intensifica las interdependencias y reconfigura la acción estatal. Las decisiones de apertura económica resultan de la interacción entre presiones externas, instituciones internacionales y dinámicas de la política doméstica. Finalmente, se examinan los efectos distributivos del comercio, la formación de coaliciones de intereses y el papel del Estado frente a la inversión extranjera directa y sus implicancias para la autonomía de la política pública. En primer lugar, se presenta el posicionamiento conceptual de la EPI, destacando su carácter interdisciplinario y su cuestionamiento a la separación entre lo económico y lo político, así como entre los niveles nacional e internacional. En este marco, se propone una definición de trabajo centrada en la relación entre intereses sociales, instituciones políticas y decisiones de política económica externa. A continuación, se analiza la globalización como un proceso políticamente construido que intensifica las interdependencias y reconfigura la acción estatal. Las decisiones de apertura económica resultan de la interacción entre presiones externas, instituciones internacionales y dinámicas de la política doméstica. Finalmente, se examinan los efectos distributivos del comercio, la formación de coaliciones de intereses y el papel del Estado frente a la inversión extranjera directa y sus implicancias para la autonomía de la política pública.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1552",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1391",
+     "titulo": "Elegir una carrera : Mandatos de género y expectativas de clase en la educación superior de científicas sociales argentinas",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Guizardi, Menara",
+       "orcid": null
+      },
+      {
+       "nombre": "Marroquín, Natalia",
+       "orcid": null
+      }
+     ],
+     "resumen": "El artículo presenta un estudio cualitativo que analiza los relatos de 20 mujeres que ejercen como docentes superiores y/o investigadoras de las ciencias sociales en Argentina sobre sus procesos de elección de sus carreras universitarias durante sus juventudes. Su objetivo es analizar los factores que incidieron en sus decisiones, profundizando en los impactos que los mandatos de género y las expectativas de clase de sus familias tuvieron para ellas en la transición entre la formación secundaria y la superior. Para mostrar esta correlación, partiremos situando los debates teóricos que respaldan el estudio, y describiendo su metodología y perfil muestral. Adentrando al análisis, trabajaremos los relatos de las entrevistadas sobre cómo los mandatos de género impactaron sus elecciones de carrera. Luego, investigaremos las expectativas de clase de sus familias, el papel de figuras del entorno social que las ayudaron a configurar sus decisiones y mostraremos cómo varias mujeres debieron conciliar funciones productivas remuneradas con sus estudios superiores –lo que denota los esfuerzos familiares y personales en la educación universitaria–. Finalizamos apuntando tres conclusiones del estudio.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1391",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1774",
+     "titulo": "La construcción de la feminidad y la masculinidad en familias de una zona rural: La Falda, Pampa Vieja, Departamento Jáchal, Provincia de San Juan (2022-2023)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Dacuña, Roberto",
+       "orcid": null
+      }
+     ],
+     "resumen": "La tesis de Gerardo Pérez analiza la construcción de feminidad y masculinidad en familias rurales de La Falda (Jáchal, San Juan) durante 2022-2023, a partir de los principios de división social y de género que organizan la vida cotidiana rural. Desde una perspectiva histórico-relacional y socioantropológica, concibe las prácticas como parte de sistemas de relaciones estructurados, superando las lecturas esencialistas del género. Las unidades domésticas son el núcleo analítico, entendidas como cuerpo (que despliega estrategias de reproducción) y como campo (espacio de relaciones de fuerza donde se disputan posiciones y sentidos legítimos). El análisis muestra que los principios de clasificación de género no son fijos: en algunas familias persisten esquemas tradicionales, con una división sexual del trabajo que separa lo productivo de lo doméstico y legitima jerarquías simbólicas; en otras, la diversificación económica, el empleo extra agrario y la mayor escolarización tensionan esos esquemas y habilitan nuevas articulaciones entre reproducción material y simbólica. La investigación permite comprender cómo las disputas por definir masculinidad y feminidad se inscriben en la historicidad de la diferenciación social rural, y se suma a los escasos estudios empíricos sobre ruralidad y género de la sociología local basados en trabajo de campo prolongado.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1774",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1396",
+     "titulo": "Planificación estatal y conflictividades sociales: El «Plan de Activación Económica» en La Rioja (1949-1952)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Truccone, Marilina",
+       "orcid": null
+      }
+     ],
+     "resumen": "Durante los dos primeros gobiernos peronistas se llevó adelante un proceso de planificación estatal que puso de manifiesto la intervención del Estado nacional en materia de derechos sociales. Por tanto, se observa una presencia inusitada del aparato estatal no solo en términos de ampliación de estos derechos, sino también de la refundación del lazo Estado-sociedad. A partir de ello nos preguntamos, ¿cuáles fueron las dinámicas conflictivas que el Estado provincial visibilizó en la implementación del Plan de Activación Económica en La Rioja? En este sentido, el presente artículo pretende analizar las discursividades sobre los mecanismos de planificación estatal en La Rioja en el marco de la implementación del Plan de Activación Económica durante los años 1949-1952. Teniendo en cuenta las consideraciones analíticas de la perspectiva discursiva de lo social, se apela a la problematización como una herramienta metodológica para el análisis de determinadas dinámicas conflictivas situadas en La Rioja y que se visibilizaron en los procesos de toma de decisión pública por parte del Estado provincial.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1396",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1728",
+     "titulo": "Producción sociológica feminista y memoria situada desde San Juan",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Córdoba, María Dolores",
+       "orcid": null
+      }
+     ],
+     "resumen": "Esta reseña aborda Del silencio a las revueltas. Contribuciones sociológicas a los estudios de género, coordinado y compilado por Yanina Edith Iturrieta, a partir de las condiciones de producción, preservación y circulación de una sociología feminista situada en San Juan. La lectura pone en relación el prólogo de Josefina Brown, la genealogía de los feminismos y de la producción académica local reconstruida en la introducción y las cinco investigaciones surgidas de tesis de grado que integran el volumen. Se examina especialmente el modo en que experiencias vinculadas con el aborto, la violencia obstétrica, la defensa del territorio y el agua, el trabajo, los cuidados y las políticas feministas llegan a constituirse en problemas sociológicos. La reseña considera, asimismo, la publicación como una intervención en la construcción y preservación de las memorias de los feminismos locales y de la producción de conocimiento en la Universidad Nacional de San Juan. Desde esta perspectiva, producir, preservar y hacer circular conocimiento desde un territorio aparecen como dimensiones articuladas del aporte del libro y de su inscripción en debates sociológicos y feministas más amplios.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1728",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1739",
+     "titulo": "Reconstrucción de la historia y trayectoria del Consejo de Desarrollo Comunitario (CDC) de La Bebida – Marquesado (2012 – 2025) y aportes para futuras líneas de acción",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Alvarez, Anibal",
+       "orcid": null
+      },
+      {
+       "nombre": "Climent, Andrea Cristina",
+       "orcid": null
+      },
+      {
+       "nombre": "Pérez, Luciana Belén",
+       "orcid": null
+      }
+     ],
+     "resumen": "La presente reseña aborda los avances del proyecto de investigación interno, titulado «Reconstrucción de la historia y trayectoria del Consejo de Desarrollo Comunitario (CDC) de La Bebida – Marquesado (2012 – 2025) y aportes para futuras líneas de acción» del equipo de trabajo perteneciente al Programa de Investigación y Extensión en Desarrollo Territorial y Economía Social (PROINDES) con sede en el Instituto de Investigaciones Socioeconómicas de la Facultad de Ciencias Sociales de la Universidad Nacional de San Juan. El objetivo central del mismo es analizar, mediante un enfoque cualitativo e interpretativo de Investigación – Acción Participativa (IAP) y de historia oral, la evolución socio-organizativa de esta articulación multiactoral entre: el sector privado, el Estado y la sociedad civil. A partir del análisis de documentos institucionales y entrevistas semiestructuradas a informantes clave, se ha validado parte de la reconstrucción de la historia del Consejo de Desarrollo Comunitario (en adelante CDC), junto a los protagonistas en territorio (referentes barriales, de uniones vecinales, bibliotecas y sujetos líderes de sus comunidades). En el marco del proyecto, se sistematizan las dinámicas de articulación territorial, las fortalezas y debilidades del CDC frente al retraimiento estatal, proponiendo insumos reflexivos para fortalecer la trama asociativa y el desarrollo local en dos de los distritos más importantes y complejos del departamento Rivadavia: La Bebida y Marquesado. .",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1739",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1773",
+     "titulo": "Restos de lo común: Promesas de la democracia que aún podemos sostener",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Wegelin, Lucía",
+       "orcid": null
+      },
+      {
+       "nombre": "Krause, Mercedes",
+       "orcid": null
+      },
+      {
+       "nombre": "Climent, Andrea",
+       "orcid": null
+      },
+      {
+       "nombre": "Iturrieta, Yanina Edith",
+       "orcid": null
+      }
+     ],
+     "resumen": "El día 2 de octubre de 2026, en el marco de las V Jornadas de Sociología del Departamento de Sociología de la FACSO-UNSJ, nos reunimos con Dra. Lucía Wegelin y la Dra. Mercedes Krause para conversar sobre las múltiples crisis contemporáneas. Tomando como punto de partida los efectos en la contemporaneidad de la ruptura del vínculo entre capitalismo y democracia forjado en la segunda posguerra, el diálogo gravitó en torno a las dinámicas neoliberales que individualizan y responsabilizan a los sujetos de su propio destino y desplazan así las causas estructurales del malestar social desde el capitalismo hacia la democracia, afectando el modo en que esta es valorada. En este contexto, las investigadoras señalaron, Wegelin desde la teoría crítica y Krause desde la fenomenología social, las dificultades para percibir y sostener lo común, es decir, para reconocer al otro/a y a las relaciones de interdependencia que sostienen nuestra vida social. Sin embargo, también destacaron las enseñanzas de los feminismos, el papel de la academia y los desafíos de la política para construir en y desde nuestras diferencias espacios compartidos donde revincular la experiencia individualizada con sus condiciones de constitución y, desde allí, ensayar una salida política hacia un mejor futuro.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1773",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1585",
+     "titulo": "Trabajo de reparto y precariedades digitales en San Juan",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Favieri, Francisco Nicolás",
+       "orcid": null
+      }
+     ],
+     "resumen": "Esta tesis analiza las condiciones y valoraciones del trabajo de reparto en plataformas digitales —principalmente Pedidos Ya— en el Gran San Juan durante el período 2023-2025. A través de una metodología mixta que combina análisis estadístico de la Encuesta Permanente de Hogares (EPH) y doce entrevistas en profundidad, los autores describen un mercado laboral local donde el trabajo en plataformas opera como una \"ocupación refugio\": una salida ante la falta de empleo formal que, sin embargo, reproduce condiciones de precariedad, jornadas extensas y control algorítmico. Los hallazgos evidencian que, pese a la autonomía percibida, los repartidores son gestionados de manera indirecta por la lógica de los algoritmos, con escaso acceso a derechos laborales y nulas garantías de estabilidad.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1585",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.pkp.sfu.ca:article/1548",
+     "titulo": "“Veo violencia en todas partes”: Las afectaciones entre lo personal, lo profesional y lo político en el trabajo con hombres que ejercieron violencia contra las mujeres",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "de Stéfano Barbero, Matías",
+       "orcid": null
+      }
+     ],
+     "resumen": "Este artículo, basado en un trabajo de campo etnográfico y 8 entrevistas en profundidad, analiza las experiencias de quienes trabajan con hombres que ejercieron violencia en Argentina, y las formas en las que las dimensiones de lo personal, lo profesional y lo político pueden afectarse mutuamente. Los resultados muestran que el trabajo puede suponer experiencias dinámicas, intensas y diversas, tanto conflictivas como transformadoras, e impactar en cómo viven las relaciones de género, afectivas y familiares, en el sentido que ocupa la violencia en sus propias vidas y en cómo ejercen su trabajo. Se sugiere la importancia de reconocer y analizar este tipo de experiencias en las capacitaciones y en los espacios de supervisión para favorecer la reflexividad y la ética profesional entre los y las trabajadoras del campo de la violencia.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1548",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    }
+   ]
+  },
   {
    "id": "v7-n7-2025",
    "volumen": "7",
@@ -539,256 +834,6 @@
       "url": null
      },
      "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1187",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    }
-   ]
-  },
-  {
-   "id": "v5-n05-2023",
-   "volumen": "5",
-   "numero": "05",
-   "anio": 2023,
-   "fecha": "2024-02-08",
-   "etiqueta": "Vol. 5, núm. 05 (2023)",
-   "fuente": "OAI-PMH",
-   "articulos": [
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1004",
-     "titulo": "Campo político y capital social. La creación del “Club Social” en la provincia de San Juan",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Luna, Claudio",
-       "orcid": null
-      }
-     ],
-     "resumen": "El presente artículo recorre socio-históricamente el momento de creación del Club Social de San Juan, analizando el contexto institucional, social y político que lo hizo posible. La reconstrucción de los procesos que confluyen en la creación de este Club, el primero de su tipo en la provincia y de los primeros de Argentina, se realizó mediante el rastreo y análisis de diferentes registros histórico-documentales que refieren a su creación, funcionamiento y vida institucional desde su fundación en 1888 hasta la primera década del siglo XX. Para ello se instrumentó una estrategia cualitativa que se considera adecuada al enfoque socio-histórico adoptado: el análisis sociológico del discurso. El periodo abordado puede caracterizarse como una etapa en la que los sectores dominantes de la provincia de San Juan comienzan a experimentar la “sociabilidad burguesa”. Periodo en el que, además, este sector del espacio social se orienta a la acumulación de capital social.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1004",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1005",
-     "titulo": "Características y Externalidades del Turismo Rural en Barreal, San Juan, Argentina, Proyecto de Investigación ejecutado en IISE-FACSO-UNSJ durante los años 2020-2022",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "De Cara, Graciela Beatriz",
-       "orcid": null
-      },
-      {
-       "nombre": "Aciar, Enzo Leonardo",
-       "orcid": null
-      },
-      {
-       "nombre": "Tomisg, Gabriela Paola",
-       "orcid": null
-      },
-      {
-       "nombre": "Riveros, Martín Alberto",
-       "orcid": null
-      },
-      {
-       "nombre": "Caif López, María Florencia",
-       "orcid": null
-      }
-     ],
-     "resumen": "El proyecto “Características y Externalidades del Turismo Rural en Barreal, San Juan, Argentina”(2020-2022), es parte de la producción de conocimiento científico en la línea de trabajo de la Sociología Rural, desarrollada por el Grupo de Investigación del Sector Socio Agropecuario (GISSA), en el Instituto de Investigaciones Socio Económicas de la Facultad de Ciencias Sociales (FACSO), Universidad Nacional de San Juan (UNSJ). Este grupo de investigación tiene trayectoria en proyectos como:“Cambios en la tenencia de la tierra como consecuencia de la instalación de los diferimientos impositivos”(2011-2013) que estuvo destinado a observar los cambios en la estructura productiva de los departamentos de Zonda y Ullum, a partir de la instalación de los diferimientos impositivos y la situación de los pequeños y medianos productores, en su convivencia con los grandes capitalistas agrícolas.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1005",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1018",
-     "titulo": "Compromiso académico y conductas colectivas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Carelli, José María",
-       "orcid": null
-      }
-     ],
-     "resumen": "Un acercamiento al inicio del proceso editorial de revistas nos traslada al lejano siglo XVII. Precisamente, a partir de 1665 la Royal Society (Londres) publica Philosophical Transactions, y en esos años la Académie Royale des Science, (Francia), Journal de Sçavans. Publicaciones que suplantaron y concentraron los denominados correos de confianza diplomática, herramienta basadas en cartas que comunicaban los avances y descubrimientos que se realizaban en ambos lados del Canal de la Mancha",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1018",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1007",
-     "titulo": "Diálogo epistemológico: Reflexiones sobre la historia de la ciencia y las teorías del conocimiento",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Chousal Lizama, Paloma América",
-       "orcid": null
-      }
-     ],
-     "resumen": "En el marco de la Cátedra Epistemología de las Ciencias Sociales de la Carrera de Sociología de la Universidad Nacional de San Juan se invitó a la docente: Lic. Alicia Russo -anterior titular de la cátedra- a dar una Clase Abierta sobre ciencia y teorías del conocimiento. La actividad realizada en primavera de 2022, fue promovida por la actual profesora titular: Lic. Sandra Lambiase y la docente Adjunta: Lic. Paloma Chousal Lizama. Por medio de un lenguaje ameno, producto del diálogo entre la docente invitada y estudiantes de la Facultad de Ciencias Sociales, el documento de cátedra plantea un recorrido amplio partiendo de los elementos de la cultura griega hasta los planteos epistemológicos transdisciplinares contemporáneos. A partir de lo que se entiende por epistemología y la discusión acerca de la definición de ciencia, se señalan las concepciones que las distintas escuelas de pensamiento ponen en tensión. Se identifican diferentes momentos de la historia del conocimiento con la intención de aclarar y profundizar la necesaria contextualización de las discusiones epistemológicas en sus continuidades y discontinuidades. Para este propósito, se incorpora una aclaración cronológica (años de nacimiento y fallecimiento de cada autor), para facilitar el ordenamiento temporal de las ideas presentadas.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1007",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1000",
-     "titulo": "Experiencias y voces de discapacidad en la universidad",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Muñoz Rubia, Idania Macarena",
-       "orcid": null
-      }
-     ],
-     "resumen": "Las experiencias, voces y sentires de las personas con discapacidad fueron dejadas históricamente de lado, o directamente fueron negadas por las perspectivas teóricas biologicistas y materialistas, tanto del modelo médico como del modelo social respectivamente. En esta investigación, se pretende analizar las experiencias de personas con discapacidad de la Universidad Nacional de San Juan (UNSJ) a partir de las significaciones que les otorgan a sus propias vivencias. Los objetivos específicos buscan caracterizar y problematizar los principales aportes del modelo médico y modelo social en relación a las experiencias vividas desde la dimensión corporal de las personas con discapacidad, también, relevar experiencias de estudiantes con discapacidad de la UNSJ y reconstruir e interpretar los supuestos presentes en los relatos vivenciales de las experiencias relevadas. La metodología utilizada es de tipo cualitativa con carácter exploratorio-descriptivo, basado en técnicas de reconstrucción bibliográfica-documental, de recolección y análisis de datos, tal como es el caso de las entrevistas semi-estructuradas principalmente. Los resultados principales reflejan una constante conjunción de percepciones ligadas a diferentes formas de comprender y vivir la discapacidad que dan cuenta de la aún vigente lucha de las perspectivas de los modelos teóricos abordados en este trabajo, esto es, del modelo médico y social.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1000",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1002",
-     "titulo": "Innovación educativa y tecnologías. Aportes teóricos y reflexiones prácticas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Vila Costa, María José",
-       "orcid": null
-      },
-      {
-       "nombre": "Harracá, Mariano Andrés",
-       "orcid": null
-      }
-     ],
-     "resumen": "El objetivo de este escrito es aportar a una reflexión en torno al campo de la innovación educativa y su vínculo con las tecnologías educativas, centrándose en las prácticas docentes de Nivel Superior. Para esto se plantea un abordaje múltiple, que incluye tanto la revisión de literatura especializada como la reflexión en torno a fuentes diversas, otorgando una variedad de perspectivas que tiene como fin construir una complementariedad al momento de avanzar en la comprensión del fenómeno que observamos. Bajo este abordaje múltiple y diverso, el escrito puede pensarse bajo la figura del ensayo, en tanto no responde a una investigación documental como tal, sino más bien a una reflexión amplia que busca expandir interrogantes. Se recuperan algunas perspectivas de la filosofía, de la sociología del conocimiento; así como también, reflexiones sobre la propia práctica docente en el Nivel Superior que permiten problematizar y expandir el debate en torno a las “tecnologías educativas”, usualmente vinculadas a las TIC y al mundo digital. El artículo se propone desarrollar una mirada compleja con la intención de habilitar nuevos interrogantes que, a su vez, construyan una visión crítica acerca del modo en que se piensa la innovación educativas.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1002",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1003",
-     "titulo": "La palabra de la otredad en primera persona",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "González, Ricardo",
-       "orcid": null
-      },
-      {
-       "nombre": "Jaime, Natalia Yael",
-       "orcid": null
-      },
-      {
-       "nombre": "Quiles, Eliana Verónica",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este artículo es la construcción colectiva emergente del trabajo final realizado para el Seminario II “Otredad y otredades, reflexiones desde la filosofía existencial y la sociología cultural” correspondiente a la carrera Licenciatura en Sociología durante el ciclo lectivo 2020. En el marco de esta temática, como equipo de trabajo, nos dispusimos a indagar sobre la forma en que las/los sujetos desde su corporeidad “están” y desde su subjetividad “son” en territorios hospitalarios y no hospitalarios de acuerdo al lugar que se ocupa en la estructura social. Las decisiones metodológicas se basaron en el uso de la estrategia cualitativa de la historia de vida. La unidad de análisis fue una mujer trabajadora docente de 52 años oriunda del departamento de Caucete y un hombre trabajador informal de limpia parabrisas de 24 años, cuyo departamento de residencia es Rawson; ambos de la provincia de San Juan.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1003",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/1006",
-     "titulo": "Medio Siglo de la carrera de Sociología en San Juan. Un abordaje desde los Trabajos Finales de Grado. 1965 – 2018",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Carelli, José María",
-       "orcid": null
-      }
-     ],
-     "resumen": "La investigación aborda las Tesis de Grado de la Carrera de Sociología de la Universidad Nacional de San Juan, desde sus inicios en el año 1965, hasta el año 2018. En este periodo el trabajo desarrolla, a través de un minucioso y exhaustivo proceso de análisis documental, un cuerpo analítico que se destaca por su rigurosidad empírica, metodológica y teórica.",
-     "idioma_resumen": "es",
-     "licencia": null,
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/1006",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/909",
-     "titulo": "Mujeres y espacio público.: Enfoque epistémico metodológico de la investigación.",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Córdoba, María Virginia",
-       "orcid": null
-      }
-     ],
-     "resumen": "El presente trabajo desarrolla el enfoque epistémico-metodológico construido en el marco de una investigación para tesis de grado, cuyo tema es el espacio público en la vida cotidiana de mujeres que habitan barrios del Gran San Juan. Desde la perspectiva del derecho de las mujeres a la ciudad, la búsqueda se orienta a reconstruir la vida cotidiana de mujeres que comparten un espacio urbano delimitado, referida en particular al equipamiento, la movilidad y la seguridad. Además, se intenta indagar en las estrategias de resistencia de las mujeres para superar los condicionamientos de género que les impone la ciudad. La estrategia metodológica consta de observación del espacio socio-geográfico, compilación bibliográfica y documental, observación participante, entrevistas semiestructuradas, caminatas exploratorias y mapeo colectivo. Los principales hallazgos refieren a los condicionamientos sexo-genéricos más comunes en la vida cotidiana de las mujeres, siendo estos dedicación a las tareas de cuidado, situación socio-económica, distintas formas de violencia hacia las mujeres y configuración funcionalista de la ciudad, que separa espacios productivos y reproductivos. Se puede afirmar que las mujeres desarrollan estrategias de resistencia para superar tales condicionamientos, las cuales presentan diversos niveles de intencionalidad y organización.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "Derechos de autor 2023 María Virginia Córdoba",
-      "url": null
-     },
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/909",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/999",
-     "titulo": "Mulheres que ocupam: violência, despejos e resistência feministas_",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Sobrinho, Taiana",
-       "orcid": null
-      },
-      {
-       "nombre": "Dallalana Quintan, Mariana Trotta",
-       "orcid": null
-      }
-     ],
-     "resumen": "O presente artigo teve por objetivo analisar o processo de feminização do déficit habitacional, refletindo sobre a pobreza, a violência doméstica e o endividamento das mulheres a partir das suas interconexões com a questão da moradia. O trabalho se propôs a traçar uma corpografia das ocupações urbanas no Rio de Janeiro, o que entendemos por corporificar os seus sujeitos (sujeitas), que possuem classe, raça, gênero e sexualidade. Compostas majoritariamente por mulheres negras e mães solo, que lutam pelo direito à moradia adequada, as ocupações assumem o lugar de alternativa à crise da moradia, que foi ainda agravada com a crise sanitária de Covid-19. Fundamentando-se sobretudo na epistemologia feminista interseccional, o trabalho destaca como os despejos e remoções forçadas, enquanto iniciativa violenta de despossessão de moradia, se sobrepõem a outras violências estruturais e interseccionais que atravessam as mulheres brasileiras, especialmente as mulheres negras, consistindo, portanto, em uma forma de violência gendrada e racializada. A partir de experiências de campo na Ocupação Zumbi e Luiz Gama, localizadas na zona portuária e central da cidade, bem como na Ocupação Novo Horizonte, na cidade de Campos dos Goytacazes, Estado do Rio de Janeiro...",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "Derechos de autor 2024 Taiana Sobrinho & Mariana Trotta Dallalana Quinatan",
-      "url": null
-     },
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/t54",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.pkp.sfu.ca:article/908",
-     "titulo": "Participación Ciudadana desde el Vecinalismo en la Ciudad de San Juan, durante 2007/2015.",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Rossomando, María Gabriela",
-       "orcid": null
-      }
-     ],
-     "resumen": "El presente artículo pretende comunicar algunos resultados obtenidos en el trabajo de Investigación desarrollado como tesis de Maestría en Política y Planificación Social de la UNNCuyo, cursada por la autora. La experiencia de la autora en la práctica profesional dentro de la Municipalidad de la Ciudad de San Juan, despertó el interés por develar los procesos que suceden detrás del contacto con las problemáticas vecinales de los ciudadanos que se acercan al municipio en pos de encontrar respuestas a sus necesidades. Los centros, uniones u organizaciones vecinales, son la manifestación institucional que han encontrado los ciudadanos para darle vida a la democracia participativa en los barrios. Con relación a la estrategia metodológica que se utilizó, la misma responde a un diseño descriptivo, que combina técnicas cuantitativas y cualitativas; y el uso de fuentes primarias y secundarias. El propósito de este estudio es llenar el vacío de una línea de base para el diseño de políticas públicas en el municipio que incluya la participación ciudadana como eje. Se presenta una propuesta de algunos puntos sobresalientes a fin de perfilar futuras acciones que mejoren y optimicen el vínculo de las organizaciones vecinales y el municipio, en dirección a fortalecer los procesos democráticos.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "Derechos de autor 2023 María Gabriela Rossomando",
-      "url": null
-     },
-     "url": "https://ojs.unsj.edu.ar/index.php/tramassociales/article/view/908",
      "doi": null,
      "paginas": null,
      "fuente": "OAI-PMH"
