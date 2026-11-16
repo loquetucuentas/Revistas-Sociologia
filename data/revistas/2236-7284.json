@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
+ "generado": "2026-11-16T05:39:49+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2236-7284",
@@ -51,7 +51,7 @@
    "volumen": "71",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-09-25",
+   "fecha": "2026-11-05",
    "etiqueta": "Vol. 71 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -142,6 +142,81 @@
      "url": "https://doi.org/10.5380/rfdufpr.v71i1.100015",
      "doi": "10.5380/rfdufpr.v71i1.100015",
      "paginas": "e100015",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.5380/rfdufpr.v71i1.103691",
+     "titulo": "Entre o art. 68 e o art. 225: racismo ambiental e a negação constitucional dos direitos territoriais dos afrodescendentes e quilombolas no Brasil",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Victória Lisboa do Nascimento",
+       "orcid": "https://orcid.org/0009-0007-1793-3009"
+      },
+      {
+       "nombre": "Rodrigo Portela Gomes",
+       "orcid": "https://orcid.org/0000-0002-5179-6024"
+      }
+     ],
+     "resumen": "Este artigo demonstra que a falta de articulação entre direitos territoriais quilombolas (art. 68 do Ato das Disposições Constitucionais Transitórias) e o direito ao meio ambiente equilibrado (art. 225 da Constituição da República Federativa do Brasil) é uma persistência do racismo na hermenêutica constitucional brasileira. O método utilizado articula abordagens teóricas do direito e relações raciais e da geografia jurídica, combinadas com análise documental de cartas políticas, recomendações de movimentos sociais e diagnósticos técnicos. Apoiando-se no pressuposto de que direito e espaço são mutuamente constitutivos (o direito não apenas regula o território, mas o produz a partir de epistemologias situadas), defende-se que a territorialidade quilombola tem potencialidade de redefinir sentidos normativos. Na análise, os territórios quilombolas figuram entre as áreas mais preservadas do Brasil, com baixas taxas de desmatamento, altos estoques de carbono e elevada biodiversidade, mas seguem sob impactos climáticos desiguais. O protagonismo internacional de afrodescendentes é crescente, com impacto que gerou avanços na COP16 e na COP30, mas a morosidade estatal na garantia dos territórios quilombolas vulnerabiliza e inviabiliza seus modos de vida. Os resultados mostram que o constitucionalismo brasileiro mantém uma racionalidade que invisibiliza práticas ecológicas quilombolas e reproduz interpretações restritivas do conceito de “equilíbrio ecológico”. Conclui-se que o racismo está inscrito na interpretação e na aplicação dos dispositivos constitucionais ambientais sempre que estes excluem ou desconsideram saberes e práticas da territorialidade quilombola, de modo que a efetivação dos direitos territoriais quilombolas constitui condição decisiva para a construção de um constitucionalismo ecológico, plural e antirracista.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"
+     },
+     "url": "https://doi.org/10.5380/rfdufpr.v71i1.103691",
+     "doi": "10.5380/rfdufpr.v71i1.103691",
+     "paginas": "e103691",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.5380/rfdufpr.v71i1.103693",
+     "titulo": "“Se essa rua fosse minha”: pessoas em situação de rua e as disputas pelo espaço público em Curitiba e São Paulo",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Antonio Vitor Barbosa de Almeida",
+       "orcid": "https://orcid.org/0000-0001-8371-7880"
+      },
+      {
+       "nombre": "Leandro Franklin Gorsdorf",
+       "orcid": "https://orcid.org/0000-0001-9279-6269"
+      },
+      {
+       "nombre": "Matheus Mafra",
+       "orcid": "https://orcid.org/0000-0002-6525-7814"
+      }
+     ],
+     "resumen": "Neste artigo são analisadas as normas que regulamentam as ações de zeladoria urbana dirigidas à população em situação de rua em São Paulo e Curitiba, evidenciando a contradição entre a recente inserção desse grupo na esfera de proteção jurídica e a persistência de práticas institucionais de expulsão. A partir da geografia jurídica crítica, articulada à biopolítica de Foucault, à racionalidade neoliberal e às contribuições de Mary Douglas e Samira Kawash sobre sujeira e “corpo sem-teto”, examinam-se os decretos paulistanos de 2016 a 2020 e o Protocolo de Ação Integrada de Curitiba, de 2021. O estudo demonstra que o controle dos espaços públicos em face das pessoas em situação de rua, antes exercido majoritariamente pela criminalização de condutas historicamente associadas a essa população, deslocou-se para o direito administrativo-urbanístico, atualizando a lógica higienista sob o vocabulário da limpeza urbana. As operações de zeladoria resultam da articulação entre normas formais, aplicação discricionária de termos jurídicos abertos e práticas que se desenvolvem à margem da própria normativa, produzindo zonas de impossibilidade de permanência e de vida. O recolhimento de pertences, ao expor essas pessoas ao frio, à doença e à violência, expressa o “deixar morrer” biopolítico, enquanto a oposição entre “pessoas em desabrigo” e “munícipes” revela a primazia do sujeito domiciliado e produtivo. A ADPF 976/DF confirma esse diagnóstico, mas também expõe os limites da proteção jurídica. Conclui-se que essas práticas configuram injustiça espacial e que sua superação exige tomar a garantia do direito à moradia como política pública importante à superação da situação de vulnerabilidade nas ruas.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"
+     },
+     "url": "https://doi.org/10.5380/rfdufpr.v71i1.103693",
+     "doi": "10.5380/rfdufpr.v71i1.103693",
+     "paginas": "e103693",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.5380/rfdufpr.v71i1.103750",
+     "titulo": "Ocupações urbanas: protesto, performatividade e reivindicações espaciais de propriedade",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Carolina Amadeo",
+       "orcid": "https://orcid.org/0000-0001-7846-9771"
+      }
+     ],
+     "resumen": "Este artigo examina a ocupação como instrumento de luta de movimentos de moradia, investigando as implicações de seu uso para as relações de propriedade, para o espaço e para os sujeitos envolvidos. Seu método baseia-se numa perspectiva teórico-situada, que parte da análise das ocupações do Movimento Sem Teto da Bahia no Centro Histórico de Salvador – com as quais a autora mantém uma relação de assessoria no âmbito do Projeto Canteiro Modelo de Conservação Salvador, parceria entre a Faculdade de Arquitetura da Universidade Federal da Bahia e o Instituto do Patrimônio Histórico e Artístico Nacional. Em diálogo com o campo da geografia jurídica crítica, recorre mais especificamente à leitura pós-estruturalista do conceito de performatividade, que ajuda a desnaturalizar práticas e normas sociais tidas como dadas, explorando o processo por meio do qual tomam forma. Constrói, assim, uma reflexão sobre as ocupações para além da ideia de que seriam apenas parte do repertório de ação de movimentos já estabelecidos, tentando compreendê-las não como um mero instrumento destacado que o movimento escolhe por sua eficácia, mas, antes, como algo conectado à própria constituição da luta dos movimentos, bem como ao espaço e às normas que o regulam. Examina a formação e as dinâmicas inter-relacionais do espaço, das normas, do protesto e dos sujeitos, investigando como todas essas esferas são afetadas pelo evento da ocupação. Nesse sentido, formulando a ocupação como uma forma de reivindicação espacial de propriedade, reflete sobre sua compatibilidade com a norma jurídica estatal.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"
+     },
+     "url": "https://doi.org/10.5380/rfdufpr.v71i1.103750",
+     "doi": "10.5380/rfdufpr.v71i1.103750",
+     "paginas": "e103750",
      "fuente": "Crossref"
     },
     {

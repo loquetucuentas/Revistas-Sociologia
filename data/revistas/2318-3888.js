@@ -1,7 +1,7 @@
 // Copia de revistas/2318-3888.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2318-3888.json"] = {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
+ "generado": "2026-11-16T05:39:49+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2318-3888",
@@ -36,10 +36,464 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2318-3888.json",
-  "ultimo_numero": "Vol. 14, núm. 27 (2026)",
+  "ultimo_numero": "Vol. 14, núm. 28 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v14-n28-2026",
+   "volumen": "14",
+   "numero": "28",
+   "anio": 2026,
+   "fecha": "2026-11-14",
+   "etiqueta": "Vol. 14, núm. 28 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.21665/2318-3888.v14n28p7",
+     "titulo": "Editorial",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Beto Vianna",
+       "orcid": "https://orcid.org/0000-0002-7221-4943"
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p7",
+     "doi": "10.21665/2318-3888.v14n28p7",
+     "paginas": "7",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p9",
+     "titulo": "Dossiê",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Hugo Menezes Neto",
+       "orcid": "https://orcid.org/0000-0002-0902-9649"
+      },
+      {
+       "nombre": "Luciana de Oliveira Chianca",
+       "orcid": "https://orcid.org/0000-0002-9718-877X"
+      },
+      {
+       "nombre": "Leonardo Esteves",
+       "orcid": "https://orcid.org/0000-0003-3728-5575"
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p9",
+     "doi": "10.21665/2318-3888.v14n28p9",
+     "paginas": "9-14",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p15",
+     "titulo": "Em defesa da alegria",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Clara Maduell Gómez",
+       "orcid": "https://orcid.org/0000-0002-2883-0570"
+      }
+     ],
+     "resumen": "Historicamente marcado pela predominância masculina, o Carnaval brasileiro vem sendo transformado por meio da atuação de blocos feministas de rua que promovem a igualdade de gênero e o enfrentamento ao machismo. Este artigo analisa como esses coletivos são apropriados como espaços de reivindicação de direitos e de ocupação do espaço público nas cidades de Porto Alegre (RS) e Belo Horizonte (MG), configurando a festividade como prática política de resistência. A pesquisa adota uma abordagem qualitativa multissituada, fundamentada na etnografia e na observação participante “de perto e de dentro”, realizada entre setembro de 2023 e fevereiro de 2025. Os resultados indicam que os blocos atuam como dispositivos de transformação social e empoderamento, ao promover redes de apoio, fortalecer identidades feministas e ampliar a presença e a representatividade das mulheres na esfera pública. Ao tensionar normas de gênero e disputar o uso da cidade, essas experiências evidenciam o potencial do Carnaval de rua como território de ação política e produção de novas formas de sociabilidade e pertencimento. Submissão: 25 jun. 2026 ⊶ Aceite: 16 ago. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p15",
+     "doi": "10.21665/2318-3888.v14n28p15",
+     "paginas": "15-34",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p35",
+     "titulo": "A festa deslocada",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Karla Danielle Santos de Oliveira",
+       "orcid": "https://orcid.org/0009-0003-2799-5087"
+      },
+      {
+       "nombre": "Leonardo Esteves",
+       "orcid": "https://orcid.org/0000-0003-3728-5575"
+      }
+     ],
+     "resumen": "Neste texto, buscamos discutir as consequências, no âmbito do patrimônio imaterial, das alterações radicais em curso no centro do Recife. De modo particular, procuramos refletir sobre como o projeto de desenvolvimento e ocupação para a referida região e as mudanças na dinâmica do Carnaval do Recife parecem ter contribuído para deslocamentos espaciais em uma das atividades mais importantes para os segmentos de cultura popular do Carnaval: o Concurso de Agremiações Carnavalescas do Recife. O trabalho apresenta parte dos resultados de nossas pesquisas, respectivamente, sobre os impactos das mudanças em curso na região central do Recife e sobre os sentidos em torno do Concurso de Agremiações Carnavalescas na cidade. Com isso, chamamos a atenção para a relação de elementos da festa com uma determinada área do Recife e para os impactos mais imediatos do seu deslocamento. Submissão: 27 jul. 2026 ⊶ Aceite: 08 set. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p35",
+     "doi": "10.21665/2318-3888.v14n28p35",
+     "paginas": "35-54",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p55",
+     "titulo": "Produzir a cidade pela festa",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Luiz Eduardo Pinheiro Sarmento",
+       "orcid": "https://orcid.org/0000-0002-9077-5007"
+      }
+     ],
+     "resumen": "Este artigo analisa o papel desempenhado pelas práticas festivas no contexto do Movimento Ocupe Estelita, mobilizado em torno das disputas pelo destino do Cais José Estelita, no Recife. Argumenta-se que a festa ultrapassou a condição de estratégia de mobilização, constituindo-se como forma de produção do espaço público. Ao ocupar continuamente o território por meio de cortejos, apresentações artísticas, intervenções culturais, performances, sessões de cinema, shows e celebrações coletivas, diferentes atores produziram novas territorialidades, sociabilidades e imaginários urbanos, colocando em questão os modelos hegemônicos de produção da urbe. Portanto, mais do que reivindicar o direito à cidade, aquelas experiências produziram, ainda que provisoriamente, outras formas de cidade. É justamente nesse deslocamento que reside sua principal contribuição antropológica: compreender como a festa constitui uma tecnologia de produção da cidade, capaz de revelar as tensões, diferenças e possibilidades que atravessam a vida pública contemporânea. Submissão: 06 ago. 2026 ⊶ Aceite: 15 set. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p55",
+     "doi": "10.21665/2318-3888.v14n28p55",
+     "paginas": "55-76",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p77",
+     "titulo": "Brincadeiras e divertimentos do ciclo natalino em Maceió",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Ulisses Neves Rafael",
+       "orcid": "https://orcid.org/0000-0002-5339-917X"
+      }
+     ],
+     "resumen": "O presente artigo tem por objetivo analisar as transformação das festas populares em Maceió durante a Primeira República, tendo como cenário o bairro da Levada reduto de concentração das populações negras, pobres e periferizadas da cidade. A partir da etnografia de arquivo e do material obtido através dos periódicos, busca-se examinar as dinâmicas sociais, espaciais e culturais articuladas em torno de expressões como maracatus, quilombos e, principalmente, presépios e pastoris, comumente associados ao ciclo natalino na capital. O estudo demonstra como tais expressões, longe de constituírem meros desvios ou casos de polícia, funcionavam como sismógrafos das reações populares frente às políticas higienistas e autoritárias das elites, revelando estratégias cotidianas de resistência, sociabilidade e salvaguarda da memória ancestral frente aos sistemáticos silenciamentos impostos pelo Estado. Submissão: 13 ago. 2026 ⊶ Aceite: 18 set. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p77",
+     "doi": "10.21665/2318-3888.v14n28p77",
+     "paginas": "77-104",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p105",
+     "titulo": "Das Bandeirinhas de Touros às Donzelas de Lagolândia",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Vinícius Machado Luz",
+       "orcid": "https://orcid.org/0009-0000-2787-4953"
+      },
+      {
+       "nombre": "Rosana Maria Ribeiro Borges",
+       "orcid": "https://orcid.org/0000-0002-9848-2452"
+      }
+     ],
+     "resumen": "O artigo analisa aspectos do surgimento da Folia de São João em Lagolândia, distrito de Pirenópolis (GO), destacando a sua suposta origem e transição do grupo das Bandeirinhas de Touros (RN) para a constituição de uma tradição local marcada pelo protagonismo feminino, representado pelas chamadas “donzelas”, atuais “folioas”, da Folia de São João. No contexto local, considera-se ainda a influência simbólica de Santa Dica na formação das práticas culturais e religiosas da comunidade em Goiás. A pesquisa teve início no doutorado em Artes, Culturas e Tecnologias, cujos procedimentos metodológicos adotaram abordagem qualitativa de caráter exploratório e interpretativo, sendo que a pesquisa bibliográfica e documental e a observação participante foram os principais instrumentos de coleta, sistematização e análise dos dados. A análise articula memória, religiosidade e performances culturais, evidenciando processos de construção de identidades e de continuidade das tradições no contexto da cultura popular. Submissão: 15 ago. 2026 ⊶ Aceite: 17 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p105",
+     "doi": "10.21665/2318-3888.v14n28p105",
+     "paginas": "105-126",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p127",
+     "titulo": "Notas sobre os bastidores das tensões e disputas no carnaval de Olinda",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Akyla Alexandre Tavares Vicente Pessoa da Silva",
+       "orcid": "https://orcid.org/0009-0004-1930-8336"
+      },
+      {
+       "nombre": "Hugo Menezes Neto",
+       "orcid": "https://orcid.org/0000-0002-0902-9649"
+      }
+     ],
+     "resumen": "Este artigo analisa as tensões produzidas pelo crescimento dos blocos de samba no Carnaval de Olinda a partir de pesquisa etnográfica realizada junto às agremiações entre 2025 e 2026. Acompanhando ensaios, reuniões, grupos de WhatsApp, publicações em redes sociais e debates públicos, o trabalho examina como diferentes atores mobilizam concepções distintas sobre o que seria o Carnaval de Olinda e quais manifestações podem ser reconhecidas como parte legítima da festa. Argumenta-se que as controvérsias em torno das baterias de samba ultrapassam questões relacionadas à circulação dos cortejos, ao uso de carros de som ou à ocupação do espaço urbano. Em jogo estão disputas sobre a própria definição da olindalidade, entendida aqui como um repertório de classificações por meio do qual diferentes atores procuram definir o lugar do samba no Carnaval de Olinda. A análise demonstra que, ao mesmo tempo em que determinadas narrativas procuram situar o samba como elemento externo ou inadequado ao Carnaval da cidade, as próprias agremiações constroem formas de organização política e produção de reconhecimento. Nesse processo, os conflitos observados revelam transformações mais amplas no campo carnavalesco olindense e nas disputas em torno dos sentidos atribuídos à tradição. Submissão: 17 ago. 2026 ⊶ Aceite: 16 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p127",
+     "doi": "10.21665/2318-3888.v14n28p127",
+     "paginas": "127-151",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p153",
+     "titulo": "As interfaces do maracatu cearense",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Jailma Maria Oliveira",
+       "orcid": "https://orcid.org/0000-0003-3213-548X"
+      }
+     ],
+     "resumen": "Este artigo é parte da pesquisa de doutoramento, cujo objeto de estudo foi o maracatu do Ceará, manifestação que faz uma homenagem à coroação de reis negros africanos e que tem presença emblemática do carnaval de rua de Fortaleza. A pesquisa investigou as relações e significados de gênero na sua articulação com raça e classe nos grupos de maracatu do Ceará. Entretanto, os achados etnográficos foram evidenciando distintas interfaces sobre esta manifestação que estão para além das questões de gênero, o que sugeriu pensar que o maracatu é significado de diferentes maneiras e como tal se constitui no imaginário social. O texto apresenta esses diferentes usos, por assim dizer, que são feitos do maracatu cearense e como eles operam e perpassam a vida das pessoas que fazem parte dos grupos, os quais se situam entre a identidade negra, a visibilidade artística e o lugar de minorias sexuais. A investigação foi baseada no método etnográfico cuja técnica foi a observação participante com inserções em 2015 (de janeiro a março), em 2016 (de agosto a novembro) e em 2017 (setembro a novembro), incluindo observações de ensaios, eventos da cidade de Fortaleza que envolvem a manifestação, o desfile carnavalesco, entrevistas com integrantes e gestores da Secretaria de Cultura municipal e estadual, documentos das instituições estaduais de cultura e a produção dos folcloristas e memorialistas locais. Submissão: 17 ago. 2026 ⊶ Aceite: 06 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p153",
+     "doi": "10.21665/2318-3888.v14n28p153",
+     "paginas": "153-171",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p173",
+     "titulo": "Do Marco Zero a Chão de Estrelas",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Victor de Oliveira",
+       "orcid": "https://orcid.org/0009-0005-3000-3653"
+      }
+     ],
+     "resumen": "Este ensaio analisa a produção ambivalente do espaço urbano no Recife a partir da tensão entre a valorização institucional do maracatu-nação e a repressão territorial vivenciada por suas comunidades no cotidiano periférico. A partir do estudo de caso do Maracatu Nação Cambinda Estrela, sediado na comunidade de Chão de Estrelas, o trabalho investiga como a mesma prática cultural aclamada como patrimônio imaterial nos grandes palcos do centro da cidade é enquadrada como perturbação do sossego público e poluição sonora em seu próprio bairro. A fundamentação teórica articula as noções de espaço concebido e vivido, racismo cultural e a crítica ao mito da democracia racial no carnaval, combinadas à análise de registros patrimoniais e notificações normativas recentes. Argumenta-se que a aplicação descontextualizada da legislação do silêncio opera como uma linguagem velada de exclusão e racismo cultural, desconhecendo o maracatu como tecnologia de reconstrução territorial e afirmação ancestral da população negra. Conclui-se que o direito à cidade exige superar a lógica do espetáculo festivo para garantir condições materiais, segurança jurídica e permanência territorial para a reprodução contínua da cultura popular afro-brasileira. Submissão: 14 ago. 2026 ⊶ Aceite: 06 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p173",
+     "doi": "10.21665/2318-3888.v14n28p173",
+     "paginas": "173-193",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p195",
+     "titulo": "“Cadê o sorriso?!”",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Luiz Vinícius Maciel Silva",
+       "orcid": "https://orcid.org/0009-0006-9815-210X"
+      },
+      {
+       "nombre": "Jefferson Elias de Figueiredo",
+       "orcid": "https://orcid.org/0009-0008-4542-6554"
+      }
+     ],
+     "resumen": "O presente artigo busca discutir o Frevo enquanto integrante e contribuinte da pernambucanidade, a partir de uma noção construída historicamente ao longo do século 20 por redes de intelectuais e instituições das elites dirigentes baseadas em premissas da teoria da mestiçagem. Além disso, busca-se analisar como a memória canônica construída sobre a manifestação opera, hoje, nas experiências e na autoimagem de brincantes/passistas, muitas vezes, produzindo e reproduzindo apagamentos, contextos de precarização e fetichização. O desafio proposto aqui é desaprender: um convite a rasurar a estrutura hegemônica do Frevo a partir da visibilidade e das subjetividades dos seus fazedores e fazedoras. Submissão: 17 ago. 2026 ⊶ Aceite: 28 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p195",
+     "doi": "10.21665/2318-3888.v14n28p195",
+     "paginas": "195-217",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p219",
+     "titulo": "“Que tapuias são vocês?”",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Jessyca Barbosa Marins",
+       "orcid": "https://orcid.org/0000-0002-9959-8043"
+      }
+     ],
+     "resumen": "O presente artigo é resultado de uma investigação que venho realizando desde a graduação e que desencadeou na pesquisa de doutorado que estou desenvolvendo atualmente. Nessa pesquisa, busco compreender as relações e vinculações da expressão cultural Tribo Indígena de Carnaval com a história e a memória dos povos indígenas na Paraíba. A expressão popular em questão tem incidência mais marcante em três estados do Nordeste: Paraíba, Pernambuco e Rio Grande do Norte. Apesar de seus integrantes não se autodeclararem indígenas, a prática dessa expressão faz menção a este universo. Quanto às Tribos Indígenas da Paraíba, partimos da hipótese de que essa representação indígena se concentra mais fortemente em três dimensões, sendo elas: o toré (representado pela dança indígena), a religiosidade (representada na figura do feiticeiro) e a musicalidade (representada na gaita). O argumento central problematiza a posição marginal ocupada por essas manifestações tanto no circuito do Carnaval quanto na própria dinâmica urbana de João Pessoa. Parte-se da premissa de que a prática cultural das Tribos se territorializa nas periferias da cidade, emergindo como um espaço de tensionamento social, religioso e identitário. Assim, a representação indígena no ambiente urbano opera como uma linguagem de afirmação de grupos subalternizados, que encontram no exercício festivo formas de visibilidade e resistência simbólica. Submissão: 17 ago. 2026 ⊶ Aceite: 27 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p219",
+     "doi": "10.21665/2318-3888.v14n28p219",
+     "paginas": "219-239",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p241",
+     "titulo": "Festa e mercado",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "João Otávio Galbieri",
+       "orcid": "https://orcid.org/0000-0002-4551-836X"
+      },
+      {
+       "nombre": "Luiz Gustavo Simão",
+       "orcid": "https://orcid.org/0000-0002-7146-7471"
+      },
+      {
+       "nombre": "Cristiane Vilma de Melo",
+       "orcid": "https://orcid.org/0000-0003-2981-3155"
+      }
+     ],
+     "resumen": "No presente texto discutimos a política dos eventos festivos e da produção de seus públicos. A partir de uma abordagem etnográfica, cruzamos o acompanhamento de festas universitárias LGBTQIA+ em São Carlos, município do interior do estado de São Paulo, com os megaeventos de Madonna e Lady Gaga realizados no Rio de Janeiro, tomando-os como situações privilegiadas para observar transformações nas formas de organização, consumo e ocupação da cidade em uma leitura mais sistêmica. Argumentamos que esses eventos integram a paisagem urbana contemporânea e são simultaneamente espaços de consumo e acontecimentos públicos, com relações de interdependência. Embora incorporem práticas inclusivas, que envolvem o reconhecimento da democratização do acesso e das diferenças, a naturalização dos processos econômicos de profissionalização, empresarização e segmentação dos públicos para viabilização do lucro, rearticula desigualdades. Demonstramos que a ampliação do acesso dos públicos não elimina as diferenciações e hierarquias, que reaparecem nas formas de trabalho, nos modos de circulação das pessoas, nas possibilidades de consumo e nas dinâmicas dos espaços. Ao analisar essas diferentes escalas empíricas, buscamos conjugar interesses teóricos comuns na compreensão das relações entre mercado e diferenças sociais na produção de identidades coletivas, experiências e desigualdades. Submissão: 15 ago. 2026 ⊶ Aceite: 02 nov. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p241",
+     "doi": "10.21665/2318-3888.v14n28p241",
+     "paginas": "241-262",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p263",
+     "titulo": "“Nosso jeito de fazer São João”",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Elen Procópio",
+       "orcid": "https://orcid.org/0009-0005-3828-8614"
+      },
+      {
+       "nombre": "Frank Andrew Davies",
+       "orcid": "https://orcid.org/0000-0001-7340-627X"
+      }
+     ],
+     "resumen": "Este artigo analisa como o chamado “São João carioca” é produzido, reconhecido e reelaborado a partir de seu pedaço e dos circuitos festivos em que participa com suas apresentações. Este trabalho se baseia no acompanhamento etnográfico desenvolvido desde 2023 com grupos da Baixada Fluminense, com destaque à Araquém Forró Show, de Nilópolis. A pesquisa empreende trabalho de campo que articula observação de situações presenciais, conversas com participantes e acompanhamento de conteúdos e interações em plataformas digitais, compreendendo esses espaços como dimensões articuladas de um mesmo circuito. A análise percorre a produção territorial da prática, as diferenças entre as modalidades de dança de roça e salão, as disputas de classificação que emergem quando os grupos circulam por espaços metropolitanos e redes digitais, e as condições materiais e relacionais que atravessam a circulação nacional. Os resultados levam à compreensão de que o São João carioca não constitui uma tradição fixa que permanece apesar da circulação, mas uma prática cuja continuidade depende da capacidade de circular, estabelecer relações, incorporar referências e responder a classificações externas. Submissão: 17 ago. 2026 ⊶ Aceite: 19 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p263",
+     "doi": "10.21665/2318-3888.v14n28p263",
+     "paginas": "263-282",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p283",
+     "titulo": "Metamorfoses das festas juninas urbanas",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Josélio dos Santos Sales",
+       "orcid": "https://orcid.org/0000-0003-4231-9821"
+      },
+      {
+       "nombre": "Luciana de Oliveira Chianca",
+       "orcid": "https://orcid.org/0000-0002-9718-877X"
+      }
+     ],
+     "resumen": "Este artigo analisa as transformações das festas juninas no espaço urbano do Nordeste brasileiro, com foco no caso de Bananeiras (PB) e em sua relação com o modelo festivo de Campina Grande (PB). O estudo resulta de uma pesquisa de doutorado concluída em 2025, baseada em trabalho de campo de abordagem qualitativa, realizado entre 2022 e 2024. A pesquisa utilizou observação participante, conversas informais e entrevistas semiestruturadas com agentes públicos e privados. A análise demonstra que, a partir de 2006, Bananeiras adotou inicialmente o modelo do “São João Tradição”, voltado à valorização da memória coletiva, do espaço público e do forró “pé de serra”. Essa estratégia buscava superar restrições financeiras e estimular o turismo local. Ao longo dos anos, porém, essa configuração foi progressivamente substituída por um modelo orientado pela mercantilização e pela espetacularização. A exploração econômica da festa e a transferência do evento para espaços fechados, como estádios e parques de eventos, intensificaram formas de exclusão socioespacial por meio da segmentação dos públicos. O trabalho conclui que, embora os festejos juninos permaneçam como espaços de sociabilidade e produção de memória coletiva, também constituem campos de disputas simbólicas, políticas e econômicas nos quais o discurso da “tradição” é continuamente reelaborado e mobilizado por agentes públicos e privados para atender a diferentes interesses mercadológicos e justificar decisões políticas. Submissão: 15 ago. 2026 ⊶ Aceite: 08 nov. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p283",
+     "doi": "10.21665/2318-3888.v14n28p283",
+     "paginas": "283-305",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p307",
+     "titulo": "Quem pode pôr a festa na rua?",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Mesalas Ferreira Santos",
+       "orcid": "https://orcid.org/0009-0006-5072-6987"
+      }
+     ],
+     "resumen": "Este artigo examina como patrimonialização, institucionalização administrativa e judicialização redistribuíram a autoridade para organizar os Lambe-Sujos e Caboclinhos, dramatização pública realizada em Laranjeiras, Sergipe. A análise articula etnografia desenvolvida em vários momentos entre 2007 e 2026, conversas com mestres, brincantes e gestores, leitura de legislação patrimonial, estatuto associativo e documentos judiciais. Parte-se do conflito que, em 2024, impediu José Ronaldo de Menezes, conhecido como mestre Zé Rolinha, de sair às ruas comandando os Lambe-Sujos durante a data oficial. Argumenta-se que os dispositivos acionados produziram coletivizações concorrentes: a associação traduziu a mestria em presidência; a lei municipal converteu personagens rituais em posições administrativas; e o processo judicial transformou o pertencimento coletivo da manifestação em fundamento para a competência organizativa do Município. As categorias grupo, manifestação, evento oficial e patrimônio operam em escalas distintas, ampliando ou restringindo pertencimento, representação e responsabilidade. Propõem-se as noções de personagem-cargo, coletivização administrada e efeito-rua para compreender como o reconhecimento do mestre pode coexistir com a limitação jurídica de sua capacidade de organizar o cortejo. A festa emerge como realização distribuída, embora atravessada por poderes desiguais de autorizar presenças e interditar percursos. Submissão: 18 ago. 2026 ⊶ Aceite: 07 nov. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p307",
+     "doi": "10.21665/2318-3888.v14n28p307",
+     "paginas": "307-331",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p333",
+     "titulo": "A partição do ferro",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Ítalo de Freitas Andrade",
+       "orcid": "https://orcid.org/0000-0003-4023-1965"
+      }
+     ],
+     "resumen": "O artigo analisa o Batuque do Rio Grande do Sul como um sistema religioso afrodiaspórico dotado de elevada complexidade cosmológica e classificatória. A partir de pesquisa etnográfica, documentação litúrgica, tradições orais e revisão historiográfica vinculadas às nações Cabinda, Jeje, Oyó e Ijexá, investiga-se como diferentes matrizes africanas foram reorganizadas sob relativa unidade ritual. Sob o aporte teórico da sociologia clássica e da antropologia simbólica, examinam-se a classificação dos Orixás, as categorias rituais associadas ao exterior (liminaridade) e a segmentação do ferro entre Ogum Avagã e Ogum Olobedé. A análise demonstra que essas divisões operam como critérios de distribuição de autoridade e diferenciação litúrgica. Argumenta-se, por fim, que o Batuque não constitui mera reprodução periférica de modelos africanos, mas um sistema religioso autônomo, capaz de produzir formas próprias de territorialização do sagrado e administração cosmológica do axé. Submissão: 02 jun. 2026 ⊶ Aceite: 24 ago. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p333",
+     "doi": "10.21665/2318-3888.v14n28p333",
+     "paginas": "333-359",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p361",
+     "titulo": "Patrimônio cultural, memória e ação comunitária",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Róbson Bonfim de Caires",
+       "orcid": "https://orcid.org/0000-0003-1462-110X"
+      }
+     ],
+     "resumen": "Este artigo analisa o restauro da Igreja de Nossa Senhora do Rosário, na comunidade do Alto do Rosário, em Dom Basílio (BA), buscando entender como a ação comunitária se relaciona com memória, identidade e preservação do patrimônio cultural. A pesquisa é qualitativa, com estudo de caso como estratégia metodológica, e reúne entrevistas com moradores, análise das transformações materiais da edificação e registros fotográficos do processo. A leitura desses dados dialoga com formulações clássicas do campo do patrimônio, as noções de valor de rememoração de Riegl, de conservação e restauro científico de Boito, das dimensões temporais de Brandi e de autenticidade da matéria histórica de Ruskin. O restauro não partiu do poder público, mas do Conselho Pastoral Comunitário (CPC), sustentado por práticas culturais locais e engajamento coletivo. A comunidade financiou as obras principalmente pela Festa de Nossa Senhora do Rosário e definiu os critérios de intervenção, enquanto a execução técnica coube a uma empresa especializada, o que evidencia a separação entre gestão comunitária e execução material. Pinturas e símbolos encobertos foram recuperados a partir da memória de moradores mais antigos, e a torre erguida na década de 1980, hoje incorporada à memória afetiva da comunidade, revela que a autenticidade do bem repousa menos na matéria original do que na apropriação simbólica de suas transformações. No fim, o que este caso mostra é que preservar patrimônio pode ser, antes de tudo, um ato comunitário. Submissão: 02 jun. 2026 ⊶ Aceite: 08 set. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p361",
+     "doi": "10.21665/2318-3888.v14n28p361",
+     "paginas": "361-380",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.21665/2318-3888.v14n28p381",
+     "titulo": "Hau e mais-que-hau",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Beto Vianna",
+       "orcid": "https://orcid.org/0000-0002-7221-4943"
+      },
+      {
+       "nombre": "Genilson Conceição Ferreira",
+       "orcid": "https://orcid.org/0009-0001-4907-4620"
+      }
+     ],
+     "resumen": "Mauss nos ajudou a entender que as associações humanas não se dão no encontro entre indivíduos desassociados de seus próprios corpos e de seu entorno, mas nas coerências de sua história de relações: pessoas imersas nas – e portanto, transformadoras das – experiências ontogênica e comunal. Nesse contexto, a circulação de bens e favores nos grupos deve ser examinada no seu entrelaçamento com as muitas dimensões de um modo de vida compartilhado, e, não, na perspectiva utilitarista. Com a ajuda de autores humanos – Oyama, Ingold, Mpodozis, Maturana – e coletivos mais-que-humanos – aratus, carcarás, marisqueiras, manguezais – propomos que o circuito da dádiva deve ser levado a sério na fenomenologia das interações dos demais sistemas vivos. A partir das coordenações consensuais e recursivas de ação dos organismos, os círculos de socialidade – ou o hau, se quisermos – seguem uma deriva coontogênica, em que sistemas sociais particulares se constituem, se conservam e se dissolvem no espaço relacional do viver. Submissão: 02 out. 2026 ⊶ Aceite: 16 out. 2026",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.21665/2318-3888.v14n28p381",
+     "doi": "10.21665/2318-3888.v14n28p381",
+     "paginas": "381-402",
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v14-n27-2026",
    "volumen": "14",
@@ -814,359 +1268,6 @@
      "url": "https://doi.org/10.21665/2318-3888.v13n26p273",
      "doi": "10.21665/2318-3888.v13n26p273",
      "paginas": "273-296",
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v13-n25-2025",
-   "volumen": "13",
-   "numero": "25",
-   "anio": 2025,
-   "fecha": "2025-06-17",
-   "etiqueta": "Vol. 13, núm. 25 (2025)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.21665/2318-3888.v13n25p7",
-     "titulo": "Editorial",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Beto Vianna",
-       "orcid": "https://orcid.org/0000-0002-7221-4943"
-      },
-      {
-       "nombre": "Leonardo Leal Esteves",
-       "orcid": "https://orcid.org/0000-0003-3728-5575"
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p7",
-     "doi": "10.21665/2318-3888.v13n25p7",
-     "paginas": "7",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p9",
-     "titulo": "“Civilização” com aspas",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Augusto Ventura dos Santos",
-       "orcid": "https://orcid.org/0000-0003-3077-9716"
-      }
-     ],
-     "resumen": "Tradicionais habitantes do Cerrado e do Pantanal e falantes de um idioma aruaque, os Terena são uma das populações indígenas mais numerosas do Brasil. Ao longo de séculos de colonização, foram alvos de estereótipos muitos particulares: “índios mansos”, “civilizados”, “aculturados”. Nas últimas décadas, em reação ao controle administrativo e confinamento territorial imposto pelo estado brasileiro, lideranças terena têm protagonizado um vigoroso movimento de afirmação cultural e luta por autonomia e cidadania política. Assumindo a pauta de investigação sobre a indigenização da cultura (Carneiro da Cunha, 2009), o presente ensaio almeja delinear contornos das políticas culturais terena. Para tanto, descreve algumas situações etnográficas que explicitam mal-entendidos produtivos (Sahlins, 2008) entre políticas indígenas e políticas dos brancos. Submissão: 09 set. 2024 ⊶ Aceite: 22 fev. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p9",
-     "doi": "10.21665/2318-3888.v13n25p9",
-     "paginas": "9-31",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p33",
-     "titulo": "Mujeres indígenas, desarrollo y alternativas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Griselda Laura Aragon",
-       "orcid": "https://orcid.org/0009-0005-6854-5239"
-      },
-      {
-       "nombre": "Carolina Andrea Maidana",
-       "orcid": "https://orcid.org/0000-0002-3747-8441"
-      },
-      {
-       "nombre": "María Rosa Ávalos",
-       "orcid": "https://orcid.org/0009-0003-5541-012X"
-      }
-     ],
-     "resumen": "En la comunidad qom Nqayañec´pi Naqota´at (Hermanos Unidos) de La Plata son las mujeres quienes ocupan los cargos dirigenciales y llevan adelante diversos proyectos. Ello involucra también a la figura de máxima autoridad representada por una cacica. En este trabajo analizamos tres proyectos que dicha comunidad ha desarrollado recientemente recuperando el rol de las lideresas y el carácter colectivo comunitario de estas experiencias, que involucraron / beneficiaron a la comunidad indígena en particular y al barrio en que esta se encuentra, en general. Ello nos permite señalar cómo alternativas de/al desarrollo –ontología de origen occidental– van siendo delineadas en el hacer colectivo-comunitario y desde saberes indígenas. Una metodología cualitativa centrada en la observación participante/participación objetivante de/en diferentes espacios compartidos (comunitarios y académicos) posibilita que las explicaciones brindadas y teorizaciones realizadas resulten de un diálogo intercultural e interepistémico, al que denominamos “construcción conjunta de conocimiento”. Con esta expresión damos cuenta de un hacer atento no sólo a requerimientos, inquietudes y necesidades derivadas del campo científico-académico sino también –y fundamentalmente– de las demandas, intereses y deseos de las personas y comunidades que participan de la investigación. Submissão: 26 dez. 2024 ⊶ Aceite: 15 mar. 2025",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p33",
-     "doi": "10.21665/2318-3888.v13n25p33",
-     "paginas": "33-49",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p51",
-     "titulo": "O cantor indígena e suas práticas culturais na Terra Indígena Mãe Maria",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Cícero Teresa dos Santos",
-       "orcid": "https://orcid.org/0000-0002-4290-2016"
-      },
-      {
-       "nombre": "Jerônimo Silva e Silva",
-       "orcid": "https://orcid.org/0000-0001-7611-4790"
-      }
-     ],
-     "resumen": "Localizada no município de Bom Jesus do Tocantins, no sudeste do Pará, a Terra Indígena Mãe Maria (TIMM) é constituída por três grupos indígenas: os Akrãtikatêjê, os Parkatêjê e os Kỳikatêjê, denominados também “Gaviões do Pará”. Oriundos de um processo histórico de desterritorialização de suas antigas e diferentes terras, no contexto da extração da castanha, da construção da Transamazônica e da Usina Hidrelétrica de Tucuruí (UHET), no interregno temporal que percorre o final da década 1960 e o início de 1980, são deslocados e confinados nessa área à revelia da especificidade étnica, produzindo a desestruturação de suas formas de vida. Neste artigo, acompanhamos as estratégias adotadas pelas lideranças indígenas para a retomada das práticas culturais, em particular os cantos e a formação do cantor indígena. A partir de pesquisa de campo, no contexto de rituais, jogos e registros de entrevistas orais temáticas, sinalizamos a especificidade das formas de transmissão do canto indígena entre os poucos cantores que há décadas exercem esse papel e os jovens indígenas que vivem o desafio de aprender o canto indígena, a despeito do predomínio da língua portuguesa e da cultura não indígena. Submissão: 03 mar. 2025 ⊶ Aceite: 04 mai. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p51",
-     "doi": "10.21665/2318-3888.v13n25p51",
-     "paginas": "51-73",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p75",
-     "titulo": "Territórios, vulnerabilidade social e regularização fundiária",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Artemisa Pimenta",
-       "orcid": "https://orcid.org/0009-0002-7884-7407"
-      }
-     ],
-     "resumen": "Este artigo tem como objetivo construir e analisar o perfil socioeconômico dos moradores do conjunto Carmelândia beneficiados pela Regularização Fundiária Urbana de Interesse Social – REURB-S, regulamentada pela Lei nº 13.465/2017 e pela Lei Municipal nº 9733/2022 –, cujo objetivo é a integração de áreas informais ao contexto urbano formal, garantindo a titulação das propriedades e a melhoria das condições de vida das famílias. Em Belém (PA), a Companhia de Desenvolvimento e Administração da Área Metropolitana de Belém (Codem) é responsável pela implementação dessa política. A pesquisa se concentra no conjunto Carmelândia, onde foram realizados 1.158 cadastros sociais, entre 2019 e 2021, denominados de Boletim de Informações Socioeconômicas (BIS). A análise dos dados revela um perfil socioeconômico marcado por vulnerabilidades, predominância feminina, baixa escolaridade e renda familiar limitada. O estudo destaca a importância de políticas públicas complementares, como geração de emprego, qualificação profissional e infraestrutura, a fim de promover uma verdadeira melhoria nas condições de vida da população. Submissão: 22 nov. 2024 ⊶ Aceite: 14 mar. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p75",
-     "doi": "10.21665/2318-3888.v13n25p75",
-     "paginas": "75-96",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p97",
-     "titulo": "Por uma escrita contra a natureza",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Bruna Triana",
-       "orcid": "https://orcid.org/0000-0002-6439-5457"
-      },
-      {
-       "nombre": "Luiz Robertomdos Santos Corrêa Neto",
-       "orcid": "https://orcid.org/0009-0004-5448-4335"
-      }
-     ],
-     "resumen": "A categoria de humano é uma das normas de poder centrais do mundo moderno e produz uma série de efeitos tanto para os que são aceitos no interior da categoria quanto para os que são excluídos dela. Diante disso, o artigo busca analisar possibilidades de desconstrução do humano por meio de obras ficcionais. Em um primeiro momento, retomamos alguns debates teóricos sobre a categoria de humano, a representação e a construção das dicotomias modernas, como natureza/cultura, humano/não humano, dentre outras. Em um segundo momento, de modo a alcançar nosso objetivo, analisamos duas obras ficcionais: “Um relatório para uma academia”, de Franz Kafka, e “A paixão segundo G.H.”, de Clarice Lispector. As duas obras foram escolhidas em decorrência das subversões e desconstruções da categoria de humano que possibilitam. Nessa medida, observamos que as obras apontam caminhos importantes para pensarmos e agirmos em prol de mundos que não sejam construídos pela norma de poder homogeneizante do humano e pelas dicotomias modernas. Assim, entendemos que a ficção é um recurso poderoso na necessária construção de mundos implicados. Submissão: 19 fev. 2025 ⊶ Aceite: 28 mai. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p97",
-     "doi": "10.21665/2318-3888.v13n25p97",
-     "paginas": "97-119",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p121",
-     "titulo": "Heurística y cognición",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Ignacio Muñoz Cristi",
-       "orcid": "https://orcid.org/0000-0002-7758-1873"
-      }
-     ],
-     "resumen": "Este artículo examina críticamente los estudios heurísticos en psicología cognitiva y ciencias del comportamiento, destacando su evolución desde el paradigma de la racionalidad optimizadora hasta modelos de racionalidad ecológica y heurísticas adaptativas. A pesar de estos avances, se sostiene que los estudios actuales siguen anclados en un marco representacionalista, donde la cognición se concibe como un proceso de procesamiento de información y toma de decisiones basada en inferencias probabilísticas. A partir del pensamiento ontológico-constitutivo de Humberto Maturana y su entendimiento biológico antropológico del habitar humano, este trabajo propone una reformulación de la heurística no como un mecanismo de cálculo, sino como un fenómeno de acción efectiva dentro de la relación organismo-nicho. Se argumenta que la cognición no es un sistema de representación del mundo, sino una dinámica relacional configurada en la historia de acoplamiento estructural de los seres vivos con su medioambiente. Desde esta perspectiva, la heurística no opera optimizando información, sino conservando caminos efectivos en el vivir, orientados por criterios de distinción que emergen en la interacción sensoriomotora. Asimismo, se examina el papel de la emoción como modulador relacional, enfatizando que toda heurística ocurre en un flujo emocional preexistente que delimita las opciones de acción posibles. Finalmente, se plantea que la heurística, lejos de ser un proceso abstracto de simplificación cognitiva, es una expresión del vivir biológico-culturalmente situado, en el cual las decisiones surgen como configuraciones relacionales históricas, conservadas en el fluir de la convivencia. Submissão: 12 mar. 2025 ⊶ Aceite: 12 mai. 2025",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p121",
-     "doi": "10.21665/2318-3888.v13n25p121",
-     "paginas": "121-144",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p145",
-     "titulo": "Os paradoxos do neoliberalismo no teatro de grupo",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "João Rodrigo Vedovato Martins",
-       "orcid": "https://orcid.org/0000-0002-8961-7933"
-      }
-     ],
-     "resumen": "Neste texto desenvolvo brevemente algumas reflexões derivadas da minha tese de doutorado em andamento, que aborda a gestão dos núcleos artísticos de teatro de grupo na cidade de São Paulo, com foco nas formas de agenciamento das políticas culturais. No contexto das políticas culturais, observa-se o predomínio da racionalidade da gestão cultural, fortemente marcada por uma lógica neoliberal. Em contrapartida, os núcleos artísticos constroem práticas políticas e estéticas contra-hegemônicas em relação a essa racionalidade. Com base em dados etnográficos, analiso a relação da companhia A Próxima Companhia com a Lei de Fomento ao Teatro, especialmente no que diz respeito às formas de organização do trabalho e à produção artística em diálogo com o território. Submissão: 27 fev. 2025 ⊶ Aceite: 19 mai. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p145",
-     "doi": "10.21665/2318-3888.v13n25p145",
-     "paginas": "145-167",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p169",
-     "titulo": "Fernando Aguerre e o surfe olímpico",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "João Pedro Medeiros",
-       "orcid": "https://orcid.org/0000-0003-2389-3609"
-      }
-     ],
-     "resumen": "Este artigo tem por finalidade se debruçar sobre a figura de Fernando Aguerre, o argentino que há mais de 30 anos preside a International Surfing Association (ISA), entidade máxima do surfe mundial. Detenho-me, dentre outros materiais, no documentário, produzido e distribuído pela ISA, intitulado “The Impossible Wave: Fernando Aguerre’s quest for Olympic surfing” (2022), que em português pode ser traduzido por “A onda impossível: a busca de Fernando Aguerre pelo surfe olímpico”. A película busca retratar trechos da luta de 27 anos que Fernando Aguerra travou para inserir o surfe nos Jogos Olímpicos. Tal feito foi alcançado em 2016 por ocasião da 129ª Sessão do Comitê Olímpico Internacional (COI), realizada no Rio de Janeiro, palco da edição dos Jogos daquele ano. Surfe, beisebol, caratê, skate e escalada foram selecionados para estrearem os Jogos de Tóquio 2020. A análise não deixa de levar em consideração as relações que Aguerre estabeleceu nesse percurso, notadamente com o alemão Thomas Bach, presidente do COI, e outros agentes e instituições. A hipótese deste trabalho é a de que o documentário, assim como outras produções realizadas em torno da figura de Fernando Aguerre, busca concentrar em torno dele feitos significativos e amplamente sentidos dentro do campo social específico ao surfe esportivo. Submissão: 15 mar. 2025 ⊶ Aceite: 10 jun. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p169",
-     "doi": "10.21665/2318-3888.v13n25p169",
-     "paginas": "169-187",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p189",
-     "titulo": "Desafios para acesso ao dispositivo intrauterino (DIU) de cobre no município do Rio de Janeiro (RJ), Brasil",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Leticia Moutinho Palis",
-       "orcid": "https://orcid.org/0000-0002-6224-8306"
-      },
-      {
-       "nombre": "Elaine Reis Brandão",
-       "orcid": "https://orcid.org/0000-0002-3682-6985"
-      }
-     ],
-     "resumen": "A despeito da alta eficácia, longa ação contraceptiva e oferta universal no Sistema Único de Saúde (SUS), o dispositivo intrauterino (DIU) de cobre é um método contraceptivo subutilizado no Brasil. Este artigo objetiva explorar as condições sociais de oferta e demanda do DIU de cobre por usuárias do SUS no município do Rio de Janeiro (RJ), Brasil, com enfoque sobre os conhecimentos, motivações e seus percursos em busca de tal método contraceptivo. Na pesquisa socioantropológica, selecionamos a entrevista qualitativa como instrumento metodológico privilegiado para a análise dessas categorias. A pesquisa revela que foram encontradas inúmeras dificuldades para acesso ao DIU de cobre pelas entrevistadas, que se depararam com barreiras estruturais, organizacionais e moralizantes no SUS. Identificamos que tais entraves afetam desproporcionalmente mulheres negras e as residentes em territórios periféricos no contato com serviços públicos de saúde. Submissão: 15 mar. 2025 ⊶ Aceite: 09 jun. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p189",
-     "doi": "10.21665/2318-3888.v13n25p189",
-     "paginas": "189-208",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p209",
-     "titulo": "Mandiocada e o circuito da dádiva",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Fabiana de Oliveira Lima",
-       "orcid": "https://orcid.org/0000-0002-6114-9242"
-      },
-      {
-       "nombre": "Patrícia Rosalba Salvador Moura Costa",
-       "orcid": "https://orcid.org/0000-0001-8320-9093"
-      },
-      {
-       "nombre": "Bárbara Kelly Félix da Silva",
-       "orcid": "https://orcid.org/0009-0005-5219-6783"
-      },
-      {
-       "nombre": "Shirliane Maria da Silva",
-       "orcid": "https://orcid.org/0009-0009-8690-3510"
-      }
-     ],
-     "resumen": "A mandiocada é um movimento potente, um evento cultural, social e econômico, que acontece em diversas comunidades rurais do Brasil. Ela se desenha em cada etapa do beneficiamento da mandioca, desde a sua colheita, sendo trazida para a casa de farinha, descascada e passando por processos diversos, como a prensa, separação e produção da farinha, entre outros alimentos. Na microrregião Penedo, ao sul do estado de Alagoas, nas comunidades rurais e quilombolas Tabuleiro dos Negros e Sapé, a mandioca é parte da história de vida das pessoas, principalmente das mulheres que conduzem a maior parte do processo e são as figuras centrais das mandiocadas. Nosso principal objetivo é apresentar a mandiocada e o movimento desenvolvido por essas mulheres negras enquanto circuito da dádiva, num processo de trocas simbólicas e essenciais para a manutenção de seu sustento e de sua tradição – caminhos que se confundem e nos levam a refletir sobre a condição dessas camponesas com imprescindível papel na transmissão de seus saberes tradicionais. Submissão: 15 mar. 2025 ⊶ Aceite: 10 jun. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p209",
-     "doi": "10.21665/2318-3888.v13n25p209",
-     "paginas": "209-226",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p227",
-     "titulo": "Da ansiedade ao método no trabalho de campo antropológico",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Michael Jackson",
-       "orcid": "https://orcid.org/0009-0009-5104-7646"
-      },
-      {
-       "nombre": "Emanuelle Camolesi",
-       "orcid": "https://orcid.org/0009-0006-7230-6246"
-      }
-     ],
-     "resumen": "Este capítulo é baseado em três suposições. Em primeiro lugar, considero que não existem emoções que sejam exclusivas do trabalho de campo antropológico, o que significa que a nossa tarefa é identificar situações dentro e fora do campo que possam ser comparadas de forma útil e que possam lançar luz um sobre o outro. Em segundo lugar, contesto que as emoções são apenas um aspecto de qualquer experiência humana e que violentamos a complexidade da experiência vivida quando fazemos cortes analíticos entre emoção e pensamento, ou emoção, os sentidos, pensamento e ação. Terceiro, repudio a visão predominante de que a coisa mais significativa que os antropólogos têm a dizer sobre as emoções é que elas são socialmente construídas e performadas, pois a realidade bruta é que muitos sentimentos avassaladores simplesmente não podem ser reduzidos nem à cultura nem à filogenia. Versão original: JACKSON, Michael. From anxiety to method in anthropological fieldwork: an appraisal of George Devereux’s enduring ideas. In: DAVIES, James; SPENCER, Dimitrina (Ed.). Emotions in the field: The psychology and anthropology of fieldwork experience. Stanford: Stanford University Press, 2010. p. 35-54. Tradução: Emanuelle Camolesi Submissão: 16 jan. 2025 ⊶ Aceite: 05 abr. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p227",
-     "doi": "10.21665/2318-3888.v13n25p227",
-     "paginas": "227-247",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p249",
-     "titulo": "O papel da ontogenia na evolução da cooperação humana",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Michael Tomasello",
-       "orcid": "https://orcid.org/0000-0002-1649-088X"
-      },
-      {
-       "nombre": "Ivan Gonzalez-Cabrera",
-       "orcid": "https://orcid.org/0000-0002-6523-5471"
-      },
-      {
-       "nombre": "Beto Vianna",
-       "orcid": "https://orcid.org/0000-0002-7221-4943"
-      }
-     ],
-     "resumen": "Para explicar a origem evolutiva de habilidades e motivações exclusivamente humanas para a cooperação, Tomasello et al. (2012) propuseram a hipótese da interdependência. O contexto adaptativo chave nesse relato foi o forrageamento colaborativo obrigatório de adultos humanos primitivos. Hawkes (2014), seguindo Hrdy (2009), forneceu um relato alternativo para o surgimento de habilidades cooperativas exclusivamente humanas em que a chave eram as tentativas dos primeiros bebês humanos de solicitar cuidado e atenção de adultos em um contexto de criação cooperativa. Aqui, tentamos reconciliar esses dois relatos. Nossa explicação composta aceita o argumento de Hrdy e Hawkes de que o surgimento extremamente precoce das habilidades cooperativas dos bebês humanos sugere um papel importante para a criação cooperativa como contexto adaptativo, talvez no Homo primitivo. Mas nossa proposta também insiste que a cooperação humana vai muito além dessas habilidades incipientes, para incluir coisas como convenções, normas e instituições comunicativas e culturais criadas por Homo posteriores e humanos modernos primitivos para lidar com problemas adultos de coordenação social. Como parte dessa proposta, levantamos a hipótese de como cada um dos principais estágios da ontogenia humana (primeira infância, segunda infância e adolescência) foi transformado durante a evolução tanto pela migração “para cima” na idade das habilidades cooperativas dos bebês, quanto pela migração “para baixo” das habilidades cooperativas dos adultos. Versão original: TOMASELLO, Michael; GONZALEZ-CABRERA, Ivan. The role of ontogeny in the evolution of human cooperation. Human nature, v. 28, n. 3, p. 274-288, 2017. Tradução: Beto Vianna Submissão: 15 mar. 2025 ⊶ Aceite: 11 jun. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p249",
-     "doi": "10.21665/2318-3888.v13n25p249",
-     "paginas": "249-271",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.21665/2318-3888.v13n25p273",
-     "titulo": "O Carnaval como direito à cidade",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Leonardo Leal Esteves",
-       "orcid": "https://orcid.org/0000-0003-3728-5575"
-      }
-     ],
-     "resumen": "Resenha de VARELLA, Guilherme. Direito à Folia. São Paulo: Alameda, 2024. Submissão: 23 mar. 2025 ⊶ Aceite: 23 mai. 2025",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0"
-     },
-     "url": "https://doi.org/10.21665/2318-3888.v13n25p273",
-     "doi": "10.21665/2318-3888.v13n25p273",
-     "paginas": "273-278",
      "fuente": "Crossref"
     }
    ]

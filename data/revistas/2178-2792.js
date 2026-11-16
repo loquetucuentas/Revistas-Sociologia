@@ -1,7 +1,7 @@
 // Copia de revistas/2178-2792.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2178-2792.json"] = {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
+ "generado": "2026-11-16T05:39:49+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2178-2792",
@@ -40,10 +40,84 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2178-2792.json",
-  "ultimo_numero": "Vol. 19, núm. 2 (2026)",
+  "ultimo_numero": "Vol. 19, núm. 3 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v19-n3-2026",
+   "volumen": "19",
+   "numero": "3",
+   "anio": 2026,
+   "fecha": "2026-11-10",
+   "etiqueta": "Vol. 19, núm. 3 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.4322/dilemas.v19.n3.71689",
+     "titulo": "O lamento do general: moral, raça e violência nos processos de incriminação preventiva e de reabilitação política dos militantes de oposição à ditadura militar",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Lucas Pedretti",
+       "orcid": "https://orcid.org/0000-0002-4507-1764"
+      }
+     ],
+     "resumen": "O artigo analisa a incriminação preventiva de militantes da oposição pela ditadura militar e a reabilitação política e moral buscada por esses militantes por meio da anistia de 1979. Mobilizando a sociologia da construção social das vítimas, a sociologia da violência e a sociologia do racismo, o artigo demonstra que esse duplo processo explicita como moral e raça condicionam as fronteiras em torno do que é socialmente lido como violência ilegítima do Estado. Por fim, o artigo sugere que à acumulação social da violência proposta por Misse corresponde uma acumulação institucional de violência e racismo nas forças policiais.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.71689",
+     "doi": "10.4322/dilemas.v19.n3.71689",
+     "paginas": "e71689",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.72983",
+     "titulo": "Exclusão discursiva e relatos de si: tragédia, subjetividade e desejo de mulheres encarceradas no Brasil",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Kátia Sento Sé Mello",
+       "orcid": "https://orcid.org/0000-0001-6683-4444"
+      }
+     ],
+     "resumen": "Este trabalho busca analisar relatos de mães encarceradas pela lei de drogas no Brasil, considerando as dimensões subjetivas de suas vidas no sistema carcerário no país. Antropologia e Psicanálise são articuladas como campos de saber para responder perguntas sobre sua exclusão discursiva no sistema de justiça criminal brasileiro. Como saber o que sentiram, pensaram ou fizeram para serem consideradas criminosas? Com que base se julga a mentira ou a verdade de si no mundo contemporâneo? A hipótese central é que, apesar do desamparo e da segregação, essas mulheres encarceradas, como Antígona, são sujeitos do desejo, apresentado em ato no crime.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.72983",
+     "doi": "10.4322/dilemas.v19.n3.72983",
+     "paginas": "e72983",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.73112",
+     "titulo": "The Criminal Panopticon: Armed Power, Surveillance, and The Transnational Expansion of the PCC and CV",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Júlia Quirino",
+       "orcid": "https://orcid.org/0000-0001-5067-6437"
+      }
+     ],
+     "resumen": "This article presents the concept of the Criminal Panopticon as a theoretical and conceptual tool to understand the forms of power and surveillance exercised by Illegal Armed Groups (IAGs) in Brazil, which are increasingly assuming transnational dimensions. Inspired by Foucault and Mbembe, and in dialogue with the literature on IAGs and drug trafficking within the field of Critical Security Studies, the study demonstrates that the power of groups such as the Primeiro Comando da Capital (PCC) and the Comando Vermelho (CV) stems from the selective presence of the State. It combines physical coercion, informational control, and economic rationality, challenging classical categories and shaping a new sociological grammar of contemporary armed power.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.73112",
+     "doi": "10.4322/dilemas.v19.n3.73112",
+     "paginas": "e73112",
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v19-n2-2026",
    "volumen": "19",
@@ -748,331 +822,6 @@
      "url": "https://doi.org/10.4322/dilemas.v19.n1.72293",
      "doi": "10.4322/dilemas.v19.n1.72293",
      "paginas": "e72293",
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v18-n3-2025",
-   "volumen": "18",
-   "numero": "3",
-   "anio": 2025,
-   "fecha": "2025",
-   "etiqueta": "Vol. 18, núm. 3 (2025)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.4322/dilemas.v18.n3.64021",
-     "titulo": "Más allá del cuerpo perfecto. Perspectivas contemporáneas del capacitismo en las ciencias sociales",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Raquel Sánchez-Padilla",
-       "orcid": null
-      },
-      {
-       "nombre": "Susana Rodríguez Díaz",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.64021",
-     "doi": "10.4322/dilemas.v18.n3.64021",
-     "paginas": "e64021",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.65767",
-     "titulo": "Políticas sobre a maconha: análise comparativa dos modelos de gerenciamento do Brasil e do Uruguai e seus impactos sociais",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Kelly Cardoso da Silva",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.65767",
-     "doi": "10.4322/dilemas.v18.n3.65767",
-     "paginas": "e65767",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66133",
-     "titulo": "The Crisis of Democratic Politics and Metapolitical Violence: An Analysis of Rampage Shootings",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Ana Paula Silva",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66133",
-     "doi": "10.4322/dilemas.v18.n3.66133",
-     "paginas": "e66133",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66280",
-     "titulo": "Entre grades e galerias: o cárcere em exposição",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Viviane Borges",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66280",
-     "doi": "10.4322/dilemas.v18.n3.66280",
-     "paginas": "e66280",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66301",
-     "titulo": "A resistência em Foucault, revisitada - Resenha do livro 'Foucault in Brazil: Dictatorship, Resistance, and Solidarity', de Marcelo Hoffman (University of Pittsburgh Press, 2024)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Jade Gonçalves Roque",
-       "orcid": null
-      },
-      {
-       "nombre": "Felipe Ramos Garcia",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66301",
-     "doi": "10.4322/dilemas.v18.n3.66301",
-     "paginas": "e66301",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66331",
-     "titulo": "50 anos de Vigiar e punir: recepção, crítica e novas perspectivas para a Sociologia da Violência",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Rodrigo Ghiringhelli de Azevedo",
-       "orcid": null
-      },
-      {
-       "nombre": "Fernanda Bestetti de Vasconcellos",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66331",
-     "doi": "10.4322/dilemas.v18.n3.66331",
-     "paginas": "e66331",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66792",
-     "titulo": "Pandemia e tratamento jurídico desigual: uma análise de habeas corpus impetrados no Tribunal de Justiça do Mato Grosso do Sul (2020-2022)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "André Luiz Faisting",
-       "orcid": null
-      },
-      {
-       "nombre": "Roberto Kant de Lima",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66792",
-     "doi": "10.4322/dilemas.v18.n3.66792",
-     "paginas": "e66792",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66835",
-     "titulo": "Punição e dominação social: a questão dos ilegalismos em Michel Foucault",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Fernando Salla",
-       "orcid": null
-      },
-      {
-       "nombre": "Lucas Batista Pilau",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66835",
-     "doi": "10.4322/dilemas.v18.n3.66835",
-     "paginas": "e66835",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.66940",
-     "titulo": "Um mosaico do dispositivo punitivo à brasileira - Resenha do livro 'Sob o peso da pena: pesquisas e reflexões sobre o universo prisional', de Luiz Claudio Lourenço (EDUFBA, 2024)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Maiara Corrêa",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.66940",
-     "doi": "10.4322/dilemas.v18.n3.66940",
-     "paginas": "e66940",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.67943",
-     "titulo": "Por uma história não finalista da punição: soberania, disciplina e controle e a atualidade de Vigiar e Punir",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Ricardo Urquizas Campello",
-       "orcid": null
-      },
-      {
-       "nombre": "Jade Gonçalves Roque",
-       "orcid": null
-      },
-      {
-       "nombre": "Marcos César Alvarez",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.67943",
-     "doi": "10.4322/dilemas.v18.n3.67943",
-     "paginas": "e67943",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.69143",
-     "titulo": "Governança em Ruínas: uma crítica sociológica à crise da segurança pública no Brasil - Resenha do livro 'Segurança pública, redes e governança', de Arthur Trindade Costa (Ed. UnB, 2023)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Walter Rosas Dias",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.69143",
-     "doi": "10.4322/dilemas.v18.n3.69143",
-     "paginas": "e69143",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.69219",
-     "titulo": "O panóptico criminal: poder armado, vigilância e expansão transnacional do PCC e CV",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Júlia Quirino",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.69219",
-     "doi": "10.4322/dilemas.v18.n3.69219",
-     "paginas": "e69219",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.69253",
-     "titulo": "Foucault e a lição do movimento de apoio aos presos",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Marcelo Hoffman",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.69253",
-     "doi": "10.4322/dilemas.v18.n3.69253",
-     "paginas": "e69253",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.69442",
-     "titulo": "Repensar o castigo na contemporaneidade - Resenha do livro 'Punir: uma paixão contemporânea', de Didier Fassin (Âyiné, 2022)",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Lucas Batista Pilau",
-       "orcid": null
-      },
-      {
-       "nombre": "Marcos César Alvarez",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.69442",
-     "doi": "10.4322/dilemas.v18.n3.69442",
-     "paginas": "e69442",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4322/dilemas.v18.n3.70027",
-     "titulo": "Apresentação ao dossiê A contribuição de Vigiar e Punir: 50 anos depois",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Marcos César Alvarez",
-       "orcid": null
-      },
-      {
-       "nombre": "Jade Gonçalves Roque",
-       "orcid": null
-      },
-      {
-       "nombre": "Lucas Batista Pilau",
-       "orcid": null
-      },
-      {
-       "nombre": "Maiara Corrêa",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": null,
-     "url": "https://doi.org/10.4322/dilemas.v18.n3.70027",
-     "doi": "10.4322/dilemas.v18.n3.70027",
-     "paginas": "e70027",
      "fuente": "Crossref"
     }
    ]

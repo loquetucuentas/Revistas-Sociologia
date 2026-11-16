@@ -1,7 +1,7 @@
 // Copia de revistas/2469-0333.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2469-0333.json"] = {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
+ "generado": "2026-11-16T05:39:49+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2469-0333",
@@ -166,7 +166,7 @@
    "volumen": null,
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-08-25",
+   "fecha": "2026-11-10",
    "etiqueta": "Publicación continua (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -260,6 +260,35 @@
      "url": "https://doi.org/10.24215/24690333e062",
      "doi": "10.24215/24690333e062",
      "paginas": "e062",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.24215/24690333e063",
+     "titulo": "Un antihéroe con bastón presidencial",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Santiago Morcillo",
+       "orcid": "https://orcid.org/0000-0001-5809-8635"
+      },
+      {
+       "nombre": "Estefanía Martynowskyj",
+       "orcid": "https://orcid.org/0000-0003-1104-5426"
+      },
+      {
+       "nombre": "Matías De Stéfano Barbero",
+       "orcid": "https://orcid.org/0000-0001-7561-4267"
+      }
+     ],
+     "resumen": "This article analyzes the figure of Javier Milei from the perspective of masculinity studies, and questions the categorization of his performance as \"hegemonic masculinity”. This interpretation is limited when considering the key role of legitimation in this concept. To understand the shifts and excesses of his masculinity, it is proposes to incorporating the figure of the “hypermasculine antihero”, through the analysis of his performances and the discourses of some of the influencers who support him.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.24215/24690333e063",
+     "doi": "10.24215/24690333e063",
+     "paginas": "e063",
      "fuente": "Crossref"
     }
    ]

@@ -1,8 +1,22 @@
 {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
- "total": 2,
+ "generado": "2026-11-16T05:39:49+00:00",
+ "total": 3,
  "revistas": [
+  {
+   "id": "2532-6732",
+   "titulo": "Funes",
+   "url": "https://serena.sharepress.it/index.php/funes/about",
+   "dominio": "serena.sharepress.it",
+   "dominio_bloqueado": null,
+   "issn": [
+    "2532-6732"
+   ],
+   "motivos": [
+    "Crossref no tiene artículos con estos ISSN.",
+    "No se ha encontrado un punto OAI-PMH en la web de la revista."
+   ]
+  },
   {
    "id": "2071-6346",
    "titulo": "LiTheS. Zeitschrift für Literatur- und Theatersoziologie",
@@ -18,13 +32,13 @@
    ]
   },
   {
-   "id": "2525-1635",
-   "titulo": "Revista Latinoamericana de Estudios Rurales",
-   "url": "http://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/index",
-   "dominio": "www.ceil-conicet.gov.ar",
+   "id": "2280-4110",
+   "titulo": "Pagine Inattuali",
+   "url": "http://www.serena.unina.it/index.php/pagineinattuali/index",
+   "dominio": "www.serena.unina.it",
    "dominio_bloqueado": null,
    "issn": [
-    "2525-1635"
+    "2280-4110"
    ],
    "motivos": [
     "Crossref no tiene artículos con estos ISSN.",

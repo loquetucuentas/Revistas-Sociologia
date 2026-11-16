@@ -1,7 +1,7 @@
 // Copia de revistas/1984-9230.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/1984-9230.json"] = {
  "version": 1,
- "generado": "2026-11-09T05:18:06+00:00",
+ "generado": "2026-11-16T05:39:49+00:00",
  "es_prueba": false,
  "revista": {
   "id": "1984-9230",
@@ -42,10 +42,140 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/1984-9230.json",
-  "ultimo_numero": "Vol. 33, núm. 116 (2026)",
+  "ultimo_numero": "Vol. 34, núm. 118 (2027)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v34-n118-2027",
+   "volumen": "34",
+   "numero": "118",
+   "anio": 2027,
+   "fecha": "2027",
+   "etiqueta": "Vol. 34, núm. 118 (2027)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.1590/1984-92302025v34n0010pt",
+     "titulo": "Amor ao Fandom: Condição Ética para a Subjetividade dos Cosplayers",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Bruno Melo Moura",
+       "orcid": "https://orcid.org/0000-0002-8205-4576"
+      },
+      {
+       "nombre": "André Luiz Maranhão de Souza-Leão",
+       "orcid": "https://orcid.org/0000-0002-7660-5845"
+      }
+     ],
+     "resumen": "O cosplay é uma produção feita por fãs que permite aos participantes expressar seus valores subjetivos ao se vestirem como personagens de produtos midiáticos. Tal fenômeno exemplifica a dinâmica complexa das relações de consumo, uma vez que o cosplay explora múltiplos aspectos da Consumer Culture Theory. Assim, com base nos estudos de fãs e nas estruturas foucaultianas, o objetivo desta pesquisa é analisar como a subjetividade do cosplayer é constituída. Nesse sentido, o estudo realiza uma Genealogia Foucaultiana Etnográfica, fundamentada em um corpus constituído por autoetnografia, netnografia, entrevistas etnográficas online e dados de etnometodologia virtual. Os resultados evidenciaram duas formas de sujeito: Pregadores, representando a posição assumida por cosplayers que assumem o papel de representantes exemplares do fenômeno cosplay; e Guardiões, destacando como alguns cosplayers se sentem responsáveis por manter uma comunidade de praticantes que permita que os interessados em cosplay se sintam à vontade. Ambas as subjetividades compartilham uma ética denominada Amor ao Fandom. Essa ética orienta os cosplayers a construírem verdades sobre as formas como interagem ou demonstram solidariedade entre si, com base em sua própria condição de fãs, legitimando subjetividades autônomas e complementares, e aprimorando e assegurando experiências com a prática do cosplay. Assim, o estudo amplia as possibilidades de vivenciar o amor por meio do consumo – aqui, inerente aos fãs. Trata-se de um amor construído e mantido pelos próprios consumidores, tanto pela relação intensa com os produtos consumidos quanto pelas interações com seus pares.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/1984-92302025v34n0010pt",
+     "doi": "10.1590/1984-92302025v34n0010pt",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.1590/1984-92302025v34n0010en",
+     "titulo": "Love to Fandom: Ethical Condition for Cosplayers Subjectivity",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Bruno Melo Moura",
+       "orcid": "https://orcid.org/0000-0002-8205-4576"
+      },
+      {
+       "nombre": "André Luiz Maranhão de Souza-Leão",
+       "orcid": "https://orcid.org/0000-0002-7660-5845"
+      }
+     ],
+     "resumen": "Cosplay is a fan production that allows its participants to express their subjective values through dressing up as characters from media products. Such phenomenon exemplifies the intricate dynamics of consumer relations since cosplay explores multiple aspects of consumer culture theory. Thus, drawing from fan studies and Foucauldian frameworks, the aim of the research is analyzing how cosplayer subjectivity is constituted. In this sense, the study performs an Ethnographic Foucauldian Genealogy, based on a corpora constituted of autoethnography, netnography, online ethnographic interviews and virtual ethnomethodology data. The results evidenced two subject-forms: Nailers, representing the position taken by cosplayers who take on the role of exemplary representing the cosplay phenomenon; and Guardians, highlighting how some cosplayers feel responsible for maintaining a community of practitioners that allows those interested in cosplay to feel comfortable. Both subjectivities share an ethic named as Love to fandom. Such ethic guide cosplayers to produce truths about the ways in which they interact or show solidarity between peers based on their own condition as fans, legitimizing autonomous and complementary subjectivities, and enhancing and ensuring experiences with cosplay practice. Thus, the study expands the possibilities of living love through consumption – here, inherent to fans. It is a love established and maintained by the consumers themselves both through the intense relationship with the products consumed and through interactions with their peers.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/1984-92302025v34n0010en",
+     "doi": "10.1590/1984-92302025v34n0010en",
+     "paginas": null,
+     "fuente": "Crossref"
+    }
+   ]
+  },
+  {
+   "id": "v34-n117-2027",
+   "volumen": "34",
+   "numero": "117",
+   "anio": 2027,
+   "fecha": "2027",
+   "etiqueta": "Vol. 34, núm. 117 (2027)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.1590/1984-92302025v34n0001pt",
+     "titulo": "“Aí é Cada um por Si e Deus Pra Todos”: Um Estudo Acerca das Práticas Afetivas nas Produções dos Espaços de Sala de Aula em um PPGA",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Filipe Cabacine Lopes Machado",
+       "orcid": "https://orcid.org/0000-0002-6152-6079"
+      },
+      {
+       "nombre": "Alfredo Rodrigues Leite da Silva",
+       "orcid": "https://orcid.org/0000-0002-5943-1185"
+      },
+      {
+       "nombre": "Bruno Ricardo Peixoto de Rezende",
+       "orcid": "https://orcid.org/0000-0002-5692-3002"
+      }
+     ],
+     "resumen": "O presente artigo discute o organizar das práticas afetivas na produção dos espaços de sala de aula em um Programa de Pós-Graduação em Administração (PPGA) brasileiro. Ancorados nos Estudos Baseados em Práticas (EBP), articulamos as contribuições de Bourdieu, Schatzki e Certeau para compreender como as práticas afetivas se materializam e organizam o cotidiano docente. Metodologicamente, realizamos uma pesquisa qualitativa, baseada em observações participantes e entrevistas semiestruturadas com docentes de diferentes disciplinas, analisadas por meio da técnica de análise de conteúdo temática, com categorias definidas a posteriori. Os resultados evidenciam os limites e as possibilidades das práticas de afeto na constituição dos espaços de sala de aula do PPGA investigado. O estudo oferece três principais contribuições: (a) demonstra o potencial dos EBP para revelar as práticas de produção dos espaços de sala de aula na pós-graduação em Administração; (b) evidencia os diferentes modos de resistência articulados nas práticas afetivas de ensino; e (c) discute as implicações dessas práticas para a formação e para o campo científico da Administração.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/1984-92302025v34n0001pt",
+     "doi": "10.1590/1984-92302025v34n0001pt",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.1590/1984-92302025v34n0001en",
+     "titulo": "“Then It's Every Person for Themselves and God for Us All\": A Study of Affective Practices in the Production of Classroom Spaces in a Graduate Program in Administration (PPGA)",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Filipe Cabacine Lopes Machado",
+       "orcid": "https://orcid.org/0000-0002-6152-6079"
+      },
+      {
+       "nombre": "Alfredo Rodrigues Leite da Silva",
+       "orcid": "https://orcid.org/0000-0002-5943-1185"
+      },
+      {
+       "nombre": "Bruno Ricardo Peixoto de Rezende",
+       "orcid": "https://orcid.org/0000-0002-5692-3002"
+      }
+     ],
+     "resumen": "This article discusses the organizing of affective practices in the production of classroom spaces within a Brazilian Graduate Program in Administration. Grounded in Practice Based Studies (PBS), we draw on the contributions of Bourdieu, Schatzki, and Certeau to understand how affective practices are materialized and organized in the everyday work of faculty members. Methodologically, we conducted a qualitative study based on participant observation and semi structured interviews with faculty members teaching different courses. The data were analyzed using thematic content analysis, with categories defined inductively during the analytical process. The findings highlight both the constraints and the possibilities of affective practices in shaping classroom spaces within the Graduate Program in Administration investigated. The study offers three main contributions: (a) it demonstrates the potential of Practice Based Studies to uncover the practices involved in the production of classroom spaces in graduate education in Administration; (b) it reveals the different forms of resistance articulated through affective teaching practices; and (c) it discusses the implications of these practices for graduate education and for the scientific field of Administration.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.1590/1984-92302025v34n0001en",
+     "doi": "10.1590/1984-92302025v34n0001en",
+     "paginas": null,
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v33-n116-2026",
    "volumen": "33",
@@ -408,684 +538,6 @@
      },
      "url": "https://doi.org/10.1590/1984-92302025v33n0015pt",
      "doi": "10.1590/1984-92302025v33n0015pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v33-n115-2026",
-   "volumen": "33",
-   "numero": "115",
-   "anio": 2026,
-   "fecha": "2026",
-   "etiqueta": "Vol. 33, núm. 115 (2026)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.1590/1984-92302025v33n0007pt",
-     "titulo": "A Trajetória da Accountability na Administração Pública Brasileira: Da Redemocratização ao Retrocesso no Governo Bolsonaro",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "José Antonio Gomes de Pinho",
-       "orcid": "https://orcid.org/0000-0002-4122-3652"
-      },
-      {
-       "nombre": "Renata Cristina Nogueira Santos",
-       "orcid": "https://orcid.org/0000-0003-0671-1738"
-      }
-     ],
-     "resumen": "Este trabalho tem como objetivo analisar a construção teórica, conceitual e institucional da accountability no Brasil, da redemocratização ao governo Bolsonaro. Trata-se de uma pesquisa do tipo ensaio teórico, que buscou analisar a accountability pela ótica da administração pública, identificando avanços institucionais e legais que possibilitaram a materialização do conceito nos anos seguintes, e pela ótica da ciência política, resgatando o arcabouço teórico-conceitual da accountability democrática, ancorada na teoria democrática moderna, explorando sua dimensão política e sua relação com as dinâmicas de poder no contexto da democracia brasileira. O recorte temporal adotado compreende desde os anos 1990, tomando como referência o trabalho de Campos, até o período do governo Bolsonaro (2019-2022), a fim de compreender em que medida esse período dialoga com as características estruturantes apontadas por Campos e de que forma impactou o processo de avanço e consolidação da accountability democrática no Brasil. Apesar de a literatura nacional evidenciar a dificuldade de implantação da accountability na administração pública brasileira, ao longo dos anos observou-se uma evolução gradual do conceito em termos legais, institucionais e de organização popular, à medida que as balizas democráticas foram sendo recuperadas. O governo Bolsonaro representa, contudo, um período marcado por tentativas de retorno aos parâmetros inicialmente descritos por Campos, como autoritarismo e descredibilização das instituições.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0007pt",
-     "doi": "10.1590/1984-92302025v33n0007pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0009en",
-     "titulo": "Alternative Food Networks: Characteristics and Dynamics that Define Alternativeness in the Academic Production",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Tânia Soares da Silva",
-       "orcid": "https://orcid.org/0009-0007-6117-0811"
-      }
-     ],
-     "resumen": "This article analyzes the characteristics and dynamics that define alternative food networks (AFNs) as an alternative to the conventional food system. The relevance of the study lies in the growing importance of AFNs as transformative agents that challenge the hegemony of industrial agriculture and point to more equitable, sustainable, and integrated food systems. A systematic review of 106 articles indexed in the Web of Science and Scopus databases was conducted. The methodology involved searching for specific terms, reading the full texts, and creating a database for systematization and qualitative analysis. As a result, 34 characteristics attributed to AFNs were identified, with the ten most cited being: close relationships between actors; economic, social, and environmental concerns; an emphasis on location; differentiated and diverse organizational structures; education, conscious choice, and responsible consumption; shared values; a challenge to the dominant paradigm; activism and political awareness; and challenges to the maintenance and adaptability of AFNs and unconventional agricultural practices. The analysis of the results indicates that alternativeness is not a fixed attribute but rather a concept that is interpreted in various ways, reflecting the coexistence of different values, practices, and organizational structures. In this sense, the study systematically organizes these elements and the findings, offering a comprehensive view of the various ways in which alternativeness is conceived in AFNs. This broadens the theoretical understanding of the phenomenon and provides support for future investigations that wish to further the debate in different contexts.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0009en",
-     "doi": "10.1590/1984-92302025v33n0009en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0008pt",
-     "titulo": "Como as Organizações Controlam Narrativas no Processo de Difamação Pública em Casos de Violação dos Direitos Humanos",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Caio César Coelho Rodrigues",
-       "orcid": "https://orcid.org/0000-0001-6030-5939"
-      },
-      {
-       "nombre": "Rodolfo Ferreira Maritan",
-       "orcid": "https://orcid.org/0000-0002-5284-5051"
-      }
-     ],
-     "resumen": "A violação de direitos humanos e o trabalho análogo à escravidão continuam sendo problemas graves no setor privado. Quando esses escândalos se tornam públicos, instaura-se uma disputa narrativa entre a comunicação empresarial que busca mitigar danos reputacionais e as iniciativas de denúncia, difamação e boicote às organizações envolvidas. No entanto, o ambiente online permite que parte da sociedade defenda essas empresas, mesmo diante de acusações severas. Este trabalho tem como objetivo discutir a influência das disputas narrativas online na normalização de casos de violação de direitos humanos. A pesquisa baseou-se na Análise Crítica de Documentos, por meio da codificação de notas de esclarecimento, cartas abertas, notícias e tuítes sobre o escândalo de trabalho análogo à escravidão envolvendo uma empresa terceirizada e três grandes vinícolas brasileiras. As vinícolas recorreram a mecanismos já amplamente discutidos na literatura, como a negação dos fatos, a terceirização da responsabilidade e, posteriormente, tentativas de reparação. A pesquisa propõe que as disputas narrativas online contribuem para a normalização da violação de direitos humanos, ao evidenciar como estratégias organizacionais moldam a criação de narrativas que buscam anonimizar, relativizar, comparar seletivamente e construir contra narrativas em defesa das organizações. Tais estratégias fazem parte de um mecanismo discursivo que visa neutralizar iniciativas de denúncia, difamação e boicote, controlando o debate no espaço digital. No entanto, as ferramentas utilizadas pelos defensores das empresas acabam por distorcer o debate público, sem efetivamente enfrentar o persistente e grave problema da violação dos direitos humanos nas atividades empresariais.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0008pt",
-     "doi": "10.1590/1984-92302025v33n0008pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0011en",
-     "titulo": "Does Transparency Transpire? Nuances of Virtue Ethics in Strategy-Making in Religious Organizations",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Joveci José de Oliveira Filho",
-       "orcid": "https://orcid.org/0000-0001-8232-257X"
-      },
-      {
-       "nombre": "Juliano Danilo Spuldaro",
-       "orcid": "https://orcid.org/0000-0003-3174-7062"
-      }
-     ],
-     "resumen": "This article examines how the ethical dimension shapes strategy-making in religious organizations. Many aspects of ethical work in modern capitalism have been taken for granted due to their cultural and historical roots, leading to limited scholarly engagement with them within organizational studies. Within the strategy-as-practice approach, such reflections arise particularly at the intersection with the corporate governance literature, positioning ethics as a normative anchor for strategic practices and aligning them with corporate governance models. Despite this proximity, it is necessary to understand how strategy-making changes in contexts where ethics is central. A qualitative study was conducted, with data collected through semi-structured interviews with senior leaders from three Catholic dioceses. The findings indicate that strategy-making in the organizations studied differs substantially from that observed in organizations more broadly. Drawing on the concept of virtue ethics (Tsoukas, 2018), the study explains how certain practitioners are positioned, how practices are selected, and how praxis is shaped in an ongoing pursuit of transparency. The study advances the understanding of strategy as practice through the lens of virtue ethics, demonstrating how practices are chosen, practitioners are empowered, and praxis is developed in the pursuit of “letting transparency transpire.”",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0011en",
-     "doi": "10.1590/1984-92302025v33n0011en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0008en",
-     "titulo": "How Organizations Control Narratives in the Public Defamation Process in Cases of Human Rights Violations",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Caio César Coelho Rodrigues",
-       "orcid": "https://orcid.org/0000-0001-6030-5939"
-      },
-      {
-       "nombre": "Rodolfo Ferreira Maritan",
-       "orcid": "https://orcid.org/0000-0002-5284-5051"
-      }
-     ],
-     "resumen": "Violations of human rights and labor analogous to slavery remain serious problems in the private sector. When these scandals become public, a narrative dispute emerges between corporate communication efforts aimed at mitigating reputational damage and initiatives of denunciation, defamation, and boycott against the organizations involved. However, the online environment enables segments of the public to articulate defenses of these companies, even in the face of severe accusations. This study examines the influence of online narrative disputes on the normalization of cases of human rights violations. The research draws on Critical Document Analysis, employing inductive coding of organizational statements, open letters, news articles, and tweets about the scandal of labor analogous to slavery involving an outsourced company and three major Brazilian wineries. The wineries relied on mechanisms widely discussed in the literature, such as denial of the facts, outsourcing of responsibility, and, subsequently, attempts at reparation. The study argues that online narrative disputes contribute to the normalization of human rights violations by illustrating how organizational strategies shape the creation of narratives that seek to anonymize, relativize, selectively compare, and construct counter-narratives in defense of the organizations. Such strategies constitute a discursive mechanism aimed at neutralizing initiatives of denunciation, defamation, and boycott, thereby exerting control over the debate in the digital space. However, the tools mobilized by the companies’ defenders ultimately distort the public debate without effectively addressing the persistent and serious problem of human rights violations in business activities.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0008en",
-     "doi": "10.1590/1984-92302025v33n0008en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0010en",
-     "titulo": "Implementation of Public Policies for Animal Protection: An Analysis of the Animal Embrace Program",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Pompilio Locks",
-       "orcid": "https://orcid.org/0000-0002-0987-0454"
-      },
-      {
-       "nombre": "Fernanda Périco Boehm",
-       "orcid": "https://orcid.org/0009-0002-7233-3720"
-      }
-     ],
-     "resumen": "The exponential growth of the domestic animal population in Brazil, as well as the encroachment of cities into wild habitats, has led to a rise in the number of animals in vulnerable situations, causing problems related to public health, urban order, and the survival of ecosystems. Indeed, governments and civil society must focus their attention on implementing public policies aimed at mitigating this public problem. Thus, the objective of this article is to analyze the implementation process of a public policy for animal protection, specifically the Animal Embrace Program, in Balneário Camboriú/SC. The theoretical framework is anchored in the 5C Matrix (Najam, 1995) and the methodology is based on bibliographic and documentary analysis, as well as semi-structured interviews with the program's implementing agents. The results indicate that key factors for implementation included a favorable context, marked by the history of prior experiences of those engaged in the cause of animal protection, the commitment of implementers in the form of institutional activism, and the intersectoral collaboration enabled by the public policy council for animal protection. The article's originality lies in its study of a type of policy that has been little explored by academic literature, as well as in its conclusions, which engage with and indicate future paths for the implementation agenda.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0010en",
-     "doi": "10.1590/1984-92302025v33n0010en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0010pt",
-     "titulo": "Implementação de Políticas Públicas de Proteção Animal: Análise do Programa Abraço Animal",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Pompilio Locks",
-       "orcid": "https://orcid.org/0000-0002-0987-0454"
-      },
-      {
-       "nombre": "Fernanda Périco Boehm",
-       "orcid": "https://orcid.org/0009-0002-7233-3720"
-      }
-     ],
-     "resumen": "O crescimento exponencial da população de animais domésticos no Brasil, bem como o avanço das cidades sobre o habitat silvestre acarreta o crescimento de animais em situação de vulnerabilidade, causando problemas de saúde pública, ordem urbana e de sobrevivência de ecossistemas. Com efeito, é necessário a atenção dos governos e da sociedade civil para a implementação de políticas públicas que busquem mitigar esse problema público. Assim sendo, o objetivo deste artigo é analisar o processo de implementação de uma política pública de proteção animal, especificamente o Programa Abraço Animal, de Balneário Camboriú/SC. A fundamentação teórica está ancorada na Matriz 5C (Najam, 1995) e a metodologia baseada em análise bibliográfica, documental e entrevistas semiestruturadas com os agentes implementadores do programa. Os resultados apontam que foram fatores centrais para a implementação um contexto favorável, marcado pelo histórico das experiências prévias dos engajados na causa da proteção animal, o comprometimento dos implementadores em forma de ativismo institucional e a intersetorialidade possibilitada pelo conselho de políticas públicas de proteção animal. A originalidade do artigo está no estudo de um tipo de política ainda pouco explorada pela literatura acadêmica, bem como pelas suas conclusões que dialogam e indicam caminhos futuros para a agenda de implementação.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0010pt",
-     "doi": "10.1590/1984-92302025v33n0010pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0012pt",
-     "titulo": "Modelos para a Coprodução do Bem Público a partir de Tipologias de Participação",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "José Francisco Salm",
-       "orcid": "https://orcid.org/0009-0000-2362-0665"
-      },
-      {
-       "nombre": "Paula Chies Schommer",
-       "orcid": "https://orcid.org/0000-0001-9919-0809"
-      },
-      {
-       "nombre": "Elaine Cristina de Oliveira Menezes",
-       "orcid": "https://orcid.org/0000-0002-1427-0744"
-      },
-      {
-       "nombre": "Vanessa Marie Salm",
-       "orcid": "https://orcid.org/0000-0003-1576-8541"
-      }
-     ],
-     "resumen": "A coprodução é uma estratégia para a produção dos serviços públicos por meio do compartilhamento de responsabilidades e poder entre agentes públicos, agentes privados e cidadãos que integram uma comunidade. O artigo tem como objetivo propor modelos heurísticos para a coprodução dos serviços públicos, a partir das tipologias de participação desenvolvidas por Arnstein (1969), Pretty (1995) e White (1996), três autores referenciados nesta temática. Conceitua, no âmbito da administração pública, coprodução dos serviços públicos, empoderamento, accountability, participação, esfera pública e modelos heurísticos. Também discute uma visão geral da participação do cidadão na esfera pública e as tipologias de participação propostas por cada um dos três autores. Elabora uma síntese dessas tipologias, identificando a participação nominal ou manipulativa; a participação simbólica; a participação funcional; a participação representativa com sustentabilidade e a participação com automobilização da comunidade. Contém uma apropriação da literatura sobre coprodução, desenvolvida ao longo do tempo, relacionando os autores sobre coprodução com cada uma das tipologias contidas na síntese sobre participação. A contribuição do artigo está na conceituação dos seguintes modelos: coprodução nominal; coprodução simbólica; coprodução funcional; coprodução representativa com sustentabilidade e coprodução por meio da automobilização comunitária. Estes modelos podem ser referência para os profissionais de administração pública que necessitam de orientação para o desenvolvimento e o aprimoramento de sistemas de coprodução dos serviços públicos e para aqueles que se dedicam ao trabalho acadêmico no campo da administração pública. Algumas possibilidades de estudos futuros são indicadas nas conclusões.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0012pt",
-     "doi": "10.1590/1984-92302025v33n0012pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0012en",
-     "titulo": "Models for the Coproduction of Public Services based on Participation Typologies",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "José Francisco Salm",
-       "orcid": "https://orcid.org/0009-0000-2362-0665"
-      },
-      {
-       "nombre": "Paula Chies Schommer",
-       "orcid": "https://orcid.org/0000-0001-9919-0809"
-      },
-      {
-       "nombre": "Elaine Cristina de Oliveira Menezes",
-       "orcid": "https://orcid.org/0000-0002-1427-0744"
-      },
-      {
-       "nombre": "Vanessa Marie Salm",
-       "orcid": "https://orcid.org/0000-0003-1576-8541"
-      }
-     ],
-     "resumen": "Coproduction is a strategy for delivering public services through the shared distribution of responsibilities and decision-making power among public officials, private actors, and citizens within a community. This article proposes heuristic models for the coproduction of public services, drawing on the participation typologies developed by Arnstein (1969), Pretty (1995), and White (1996), three foundational scholars in this field. The article conceptualizes key terms within the public administration literature, including coproduction, empowerment, accountability, participation, the public sphere, and heuristic models. It also provides an overview of citizen participation in the public sphere and examines participation typologies advanced by each of the three authors. The article synthesizes these typologies, identifying nominal or manipulative participation, symbolic participation, functional participation, representative participation with sustainability, and participation with community self-mobilization. Drawing on a review of the coproduction literature, the article maps contributions from multiple scholars onto each of these typologies. The main contribution of this study is the conceptualization of five coproduction models: nominal coproduction, symbolic coproduction, functional coproduction, sustainable representative coproduction, and community self-mobilization coproduction. These models are intended as practical references for public administration professionals seeking to develop or improve public service coproduction systems, as well as for scholars engaged in academic research in the field. Directions for future research are identified in the concluding section.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0012en",
-     "doi": "10.1590/1984-92302025v33n0012en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0009pt",
-     "titulo": "Redes Alimentares Alternativas: Características e Dinâmicas que Constituem a Alternatividade na Compreensão da Produção Acadêmica",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Tânia Soares da Silva",
-       "orcid": "https://orcid.org/0009-0007-6117-0811"
-      }
-     ],
-     "resumen": "Este artigo analisa as características e dinâmicas que constituem a alternatividade nas Redes Alimentares Alternativas (RAAs), destacando como essas redes se diferenciam do sistema alimentar convencional. A relevância do estudo reside na crescente importância das RAAscomo agentes de transformação, desafiando a hegemonia da agricultura industrial e apontando para sistemas alimentares mais justos, sustentáveis e integrados. Por meio de uma revisão sistemática da literatura, foram analisados 106 artigos indexados nas bases Web of Science e Scopus. A metodologia envolveu a busca por termos específicos, leitura integral dos textos e construção de um banco de dados para sistematização e análise qualitativa. Como resultado, identificaram-se 34 características atribuídas às RAAs, sendo as dez mais citadas: Relações Próximas entre os Atores; Preocupação Econômica, Social e Ambiental; Ênfase no Local; Estruturas Organizacionais Diferenciadas e Diversas; Educação, Escolha Consciente e Consumo Responsável; Valores Compartilhados; Desafio ao Paradigma Dominante; Prática de Ativismo e Consciência Política; Desafios à Manutenção e Adaptabilidade das RAAs e Práticas Agrícolas Não Convencionais. A análise dos resultados obtidos indica que a alternatividade não constitui um atributo fixo, mas um conceito interpretado de variadas formas, refletindo a coexistência de diferentes valores, práticas e estruturas organizacionais. Nesse sentido, o estudo sistematiza criticamente esses elementos encontrados, oferecendo uma visão abrangente sobre as múltiplas formas pelas quais a alternatividade é concebida nas RAAs, ampliando a compreensão teórica sobre o fenômeno e fornecendo subsídios para futuras investigações que desejem aprofundar o debate em contextos diversos.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0009pt",
-     "doi": "10.1590/1984-92302025v33n0009pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0007en",
-     "titulo": "The Trajectory of Accountability in Brazilian Public Administration: From Redemocratization to Democratic Backsliding during Bolsonaro’s Presidency",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "José Antonio Gomes de Pinho",
-       "orcid": "https://orcid.org/0000-0002-4122-3652"
-      },
-      {
-       "nombre": "Renata Cristina Nogueira Santos",
-       "orcid": "https://orcid.org/0000-0003-0671-1738"
-      }
-     ],
-     "resumen": "This study aims to analyze the theoretical, conceptual, and institutional development of accountability in Brazil, from the period of redemocratization to the Bolsonaro administration. It is a theoretical essay that examines accountability from a public administration perspective, identifying legal and institutional advances that enabled the materialization of the concept in the following decades, and from a political science perspective, revisiting the theoretical-conceptual framework of democratic accountability, anchored in modern democratic theory, exploring its political dimension and its relationship with power dynamics within the Brazilian democratic context. The timeframe adopted spans from the 1990s, taking Campos’s work as a reference, through Bolsonaro’s presidency (2019-2022), in order to understand the extent to which this period aligns with the structural characteristics identified by Campos, and how it affected the advancement and consolidation of democratic accountability in Brazil. Although the national literature highlights persistent difficulties in implementing accountability in Brazilian public administration, over the years there has been a gradual evolution of the concept in legal, institutional, and societal terms, as democratic foundations were progressively restored. Bolsonaro’s presidency, however, represents a period marked by attempts to revert to the parameters initially described by Campos, such as authoritarianism and the delegitimization of institutions.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0007en",
-     "doi": "10.1590/1984-92302025v33n0007en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0011pt",
-     "titulo": "Transparecer Transparência? Nuances da Ética da Virtude no Fazer da Estratégia em Organizações Religiosas",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Joveci José de Oliveira Filho",
-       "orcid": "https://orcid.org/0000-0001-8232-257X"
-      },
-      {
-       "nombre": "Juliano Danilo Spuldaro",
-       "orcid": "https://orcid.org/0000-0003-3174-7062"
-      }
-     ],
-     "resumen": "Este artigo objetiva analisar de que modo a dimensão ética exerce influência sobre o fazer da estratégia em organizações religiosas. Muitos aspectos do trabalho ético no capitalismo moderno foram aceitos como certos tendo em vista suas raízes culturais e históricas, o que fez com que seu aprofundamento fosse alvo de menor interesse nos estudos organizacionais. No âmbito da estratégia como prática (ECP) tais reflexões surgem especialmente na intersecção com a literatura de governança corporativa (GC), evidenciando a ética como elemento balizador das práticas estratégicas, aproximando-as dos modelos de governança corporativa. Apesar desta proximidade, ainda é necessário compreender como o fazer de estratégia se altera em contextos nos quais a ética é um elemento central. Realizou-se uma pesquisa qualitativa, com dados coletados através de entrevistas semiestruturadas com os principais gestores de três dioceses católicas. Conclui-se que o fazer da estratégia na organização pesquisada difere substancialmente daquele das organizações em geral. Mobiliza-se a acepção da ética da virtude (Tsoukas, 2018) para explicar como determinados praticantes são habilitados, práticas são selecionadas e a práxis é modelada em uma busca constante de transparência. O estudo permite a apreciação da Estratégica como Prática a partir da ética das virtudes, demonstrando como práticas são selecionadas, praticantes são habilitados e a práxis é moldada em uma busca de “transparecer transparência”.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0011pt",
-     "doi": "10.1590/1984-92302025v33n0011pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v33-n114-2026",
-   "volumen": "33",
-   "numero": "114",
-   "anio": 2026,
-   "fecha": "2026",
-   "etiqueta": "Vol. 33, núm. 114 (2026)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.1590/1984-92302025v33n0001pt",
-     "titulo": "Como o Fundo de Financiamento ao Estudante e o Programa Universidade Para Todos Influenciaram a Coevolução no Setor da Educação Superior Brasileira e de uma Instituição de Educação Superior Privada",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Annor da Silva Junior",
-       "orcid": "https://orcid.org/0000-0003-4124-5277"
-      },
-      {
-       "nombre": "Priscilla de Oliveira Martins da Silva",
-       "orcid": "https://orcid.org/0000-0002-2922-6607"
-      }
-     ],
-     "resumen": "Este estudo analisa como o processo político envolvendo o Fundo de Financiamento ao Estudante (Fies) e o Programa Universidade para Todos (ProUni) influenciou a coevolução no setor da educação superior brasileira (nível meso) e de uma Instituição de Educação Superior (IES) privada, a Estácio de Sá (nível micro). Teoricamente, articulamos a perspectiva da coevolução com a análise política tridimensional, que envolve os conceitos de polity , politics e policy . Trata-se de um estudo longitudinal do período de 1996 a 2018 (23 anos), que utiliza dados coletados por meio de pesquisa documental e bibliográfica, e analisados com métodos mistos. Pela via da análise política, mapeamos os atores sociais que formam a arena política, identificamos a formação de redes de relacionamentos políticos e analisamos o processo político envolvido na formulação e implementação do Fies e do ProUni na educação superior brasileira. Com base na análise das propriedades coevolutivas, observamos que tanto o Fies quanto o ProUni atuaram como mecanismos que impulsionaram a evolução nos níveis meso e micro, bem como a coevolução entre o setor e a Estácio de Sá. Nossa análise de dados indica que esses dois mecanismos de financiamento público, que resultaram das ações políticas de atores sociais e políticos, impulsionaram simultaneamente a expansão da educação superior (especialmente, no segmento privado) e o crescimento da Estácio de Sá. Isso destaca a dinâmica coevolutiva multinível e revela a influência mútua e causal entre os níveis meso e micro. Este estudo contribui para o campo dos estudos sobre coevolução ao analisar empiricamente as propriedades coevolutivas dentro do contexto político da educação superior brasileira.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0001pt",
-     "doi": "10.1590/1984-92302025v33n0001pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0006pt",
-     "titulo": "Disposições e Permanência Estudantil no Curso Superior em Administração: uma Análise Biográfica de Jovens de Meios Populares",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Jhony Pereira Moraes",
-       "orcid": "https://orcid.org/0000-0002-1669-9181"
-      },
-      {
-       "nombre": "Lisiane Quadrado Closs",
-       "orcid": "https://orcid.org/0000-0003-1971-9341"
-      },
-      {
-       "nombre": "Silas Dias Mendes Costa",
-       "orcid": "https://orcid.org/0000-0001-5855-694X"
-      }
-     ],
-     "resumen": "Este artigo tem por objetivo compreender de que modo as disposições de jovens dos meios populares (entendidas como lugares periféricos) influenciam a permanência no curso de Administração. Para tanto, foram biografados três estudantes oriundos de meios populares do Rio Grande do Sul (RS). Nas biografias, analisaram-se os patrimônios disposicionais dos participantes, identificando-se disposições interindividuais, como a flexibilidade moral, apreensão e apropriação sociais; e intraindividuais, a exemplo da autossuperação, disciplina, pensamento prospectivo, pensamento projetado para o futuro e trabalho duro. Em relação à permanência no ensino superior, destacaram-se especialmente a autossuperação, apreensão social, mimetismo social, disciplina, florescimento e o pensamento prospectivo. O trabalho emerge como elemento central na vida dos biografados, contribuindo para a permanência estudantil e a para a constituição de suas identidades. A família também influencia na permanência, e proporciona que os jovens reflitam sobre sua trajetória de vida e origem social, projetando possibilidades de mobilidade e ascensão profissional por meio da educação superior. A pesquisa indica que a permanência assume uma posição de destaque em pesquisas que buscam compreender trajetórias juvenis, pois desvelam sentidos de pertencimento e estranhamentos às estruturas educacionais no decorrer das experiências acadêmicas, descortinando condições materiais e simbólicas. A permanência deve ser compreendida como instrumento de transformação e de constituição do sujeito no espaço acadêmico; para continuar estudando, é essencial que o indivíduo se sinta parte das redes de relações constituídas, as quais reforçam o sentimento de pertencimento.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0006pt",
-     "doi": "10.1590/1984-92302025v33n0006pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0003en",
-     "titulo": "Heterotopias in the History of Belo Horizonte Municipal Park: from the Caretaker’s House to an Unfinished Multipurpose Complex",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Marcos Paulo de Oliveira Corrêa",
-       "orcid": "https://orcid.org/0000-0002-7186-6624"
-      },
-      {
-       "nombre": "Paula Gontijo Martins",
-       "orcid": "https://orcid.org/0000-0002-6111-0065"
-      },
-      {
-       "nombre": "Gabriel Farias Alves Correia",
-       "orcid": "https://orcid.org/0000-0002-8534-0543"
-      },
-      {
-       "nombre": "Alexandre de Pádua Carrieri",
-       "orcid": "https://orcid.org/0000-0001-8552-8717"
-      }
-     ],
-     "resumen": "Public urban spaces, such as parks, shape the dynamic and complex landscapes of cities. Steeped in and influenced by historical processes, these places accommodate multiple purposes, addressing the needs and interests of their visitors. Within this context, heterotopic possibilities emerge, that is, phenomena that take shape in space-times, fostering practices that disrupt or reconfigure the production of social space. Drawing on this theoretical framework, this article seeks to apprehend the heterotopic processes that have shaped the production and historical organization of a social space within the Américo Renné Giannetti Municipal Park, in Belo Horizonte, Minas Gerais, Brazil. We adopt an analytical approach grounded in Foucault’s (2013) principles of heterotopias, complemented by the theoretical contributions of Lefebvre (1974) and De Certeau (1994). We argue that the reproduction of social space is marked by tactics and strategies that transcend formal, institutional, and morally accepted frameworks, giving rise to “other spaces” that challenge and reconfigure hegemonic structures conceived by those in power. Rather than adopting a generalized perspective, we focus on a specific public urban park and, in particular, on a distinctly heterotopic space within it. As we examine its characteristics and historical trajectory, in line with Martins, Corrêa, and Carrieri (2023), we highlight the significance of “minor administration,” a perspective centered on everyday life that brings to light the fissures and lines of escape generated by the actions of ordinary people.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0003en",
-     "doi": "10.1590/1984-92302025v33n0003en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0003pt",
-     "titulo": "Heterotopias na História do Parque Municipal de Belo Horizonte: da Moradia do Zelador a um Espaço Multiuso Inacabado",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Marcos Paulo de Oliveira Corrêa",
-       "orcid": "https://orcid.org/0000-0002-7186-6624"
-      },
-      {
-       "nombre": "Paula Gontijo Martins",
-       "orcid": "https://orcid.org/0000-0002-6111-0065"
-      },
-      {
-       "nombre": "Gabriel Farias Alves Correia",
-       "orcid": "https://orcid.org/0000-0002-8534-0543"
-      },
-      {
-       "nombre": "Alexandre de Pádua Carrieri",
-       "orcid": "https://orcid.org/0000-0001-8552-8717"
-      }
-     ],
-     "resumen": "Os espaços urbanos públicos, como os parques, estruturam as dinâmicas e complexas paisagens das cidades. Permeados e influenciados pelo processo histórico das sociedades, esses lugares acolhem uma variedade de finalidades, atendendo às necessidades e interesses de seus frequentadores. Nesse contexto, emergem as possibilidades heterotópicas, compreendidas como fenômenos que se manifestam nos espaços-tempo, favorecendo ou fomentando práticas que rompem ou ressignificam a produção do espaço social. Sob esse arcabouço teórico, o objetivo do artigo é apreender os processos heterotópicos que emergiram na produção e organização histórica de um espaço social no interior do Parque Municipal Américo Renné Giannetti, localizado em Belo Horizonte/MG. Propomos uma abordagem analítica fundamentada nos princípios das heterotopias de Foucault (2013), complementada pelas perspectivas teóricas de Lefebvre (1974) e De Certeau (1994). Argumentamos que a reprodução do espaço social é marcada por táticas e estratégias que transcendem os âmbitos formais, institucionais e moralmente aceitos, dando origem a “espaços outros” que desafiam e reconfiguram as estruturas hegemônicas concebidas pelos detentores do poder. Ao distanciarmos de uma visão generalista, nos concentramos na análise de um parque urbano público e, mais especificamente, em um espaço eminentemente heterotópico dentro dele. Investigamos suas características e percurso histórico, alinhando-nos à abordagem proposta por Martins, Corrêa e Carrieri (2023), que ressalta a relevância da chamada “administração menor”. Essa perspectiva, centrada no cotidiano, enfatiza as fissuras e os pontos de fuga criados pelas ações das pessoas comuns.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0003pt",
-     "doi": "10.1590/1984-92302025v33n0003pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0001en",
-     "titulo": "How the Fundo de Financiamento ao Estudante and the Programa Universidade Para Todos Have Influenced the Coevolution of the Brazilian Higher Education Sector and a Private Higher Education Institution",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Annor da Silva Junior",
-       "orcid": "https://orcid.org/0000-0003-4124-5277"
-      },
-      {
-       "nombre": "Priscilla de Oliveira Martins da Silva",
-       "orcid": "https://orcid.org/0000-0002-2922-6607"
-      }
-     ],
-     "resumen": "This study analyzes how the political process involving the Fundo de Financiamento ao Estudante - FIES and the Programa Universidade para Todos – PROUNI influenced the coevolution of the Brazilian higher education sector (the meso-level) and a private Higher Education Institution, Estácio de Sá (the micro-level). Theoretically, we articulate the coevolution perspective using a three-dimensional political analysis which involves the concepts of polity, politics, policy. This is a longitudinal study of the period from 1996 to 2018 (23-year period) which utilizes data collected through documental and bibliographic research. We analyze the data using mixed methods. Through political analysis, we map the social actors in the policy arena, identify the formation of policy networks, and analyze the political process involved in the formulation and implementation of the FIES and the PROUNI in Brazilian higher education. Based on coevolutionary property analysis, we observe that both the FIES and the PROUNI acted as mechanisms driving evolution on the meso- and micro levels, as well as the coevolution between the sector and Estácio de Sá. Our data analysis indicates that these two public funding mechanisms, which resulted from the political actions of social and political actors, simultaneously drove the expansion of higher education, especially in the private segment, and the growth of Estácio de Sá, highlighting the multi-level co-evolutionary dynamics, revealing the mutual and causal influence between the meso- and micro-levels. This study contributes to the field of coevolutionary studies by empirically analyzing coevolutionary properties within the political context of Brazilian higher education.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0001en",
-     "doi": "10.1590/1984-92302025v33n0001en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0002pt",
-     "titulo": "Identidade Organizacional: uma Crítica Hermenêutica",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Leonardo Augusto Nascimento dos Santos",
-       "orcid": "https://orcid.org/0009-0003-4261-8386"
-      },
-      {
-       "nombre": "Genauto Carvalho de França Filho",
-       "orcid": "https://orcid.org/0000-0001-9767-7664"
-      }
-     ],
-     "resumen": "O presente texto investiga os fundamentos do campo conceitual denominado identidade organizacional. Para tanto, adota-se como referencial ontoepistêmico a hermenêutica filosófica, em que a obra de Paul Ricœur é utilizada como aporte teórico-metodológico no entendimento do conceito como texto, esboçando-se aqui uma metodologia hermenêutica para crítica de conceitos (M.H.C.C.) em suas dimensões epistemológica e ontológica, contribuindo-se para os estudos sobre conceitos nos estudos organizacionais. No âmbito epistêmico, a filosofia ricœuriana emula e avança os postulados de Dilthey, que divide a tarefa hermenêutica entre os momentos de explicação e compreensão. Em Ricœur tais instantes se coadunam na interpretação do texto como ente central das ciências sociais. A explicação aqui empreendida é uma análise etimológico-filosófica dos termos identidade e organização. A compreensão historiciza o campo conceitual a partir de um diálogo com os principais textos da comunidade acadêmico-discursiva de pesquisa em identidade organizacional. Constatados os limites ônticos e temporais do conceito, o momento ontológico propõe a superação de tais limites, a partir do conceito central da obra de Ricœur, identidade narrativa, assentado na diferença ontológica heideggeriana que critica a dicotomia cartesiana entre sujeito e objeto, equiparando a verdade do Ser ao tempo. Como resultado o conceito identidade organizacional narrativa evidencia-se como caminho teórico-metodológico para estudos em identidade organizacional. Ao final do trabalho, apresenta-se um epítome do mesmo.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0002pt",
-     "doi": "10.1590/1984-92302025v33n0002pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0004en",
-     "titulo": "Life, Work, and Purpose: Interrelations and Implications for Meaning-Making Processes",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Pedro F. Bendassolli",
-       "orcid": "https://orcid.org/0000-0002-7761-0857"
-      },
-      {
-       "nombre": "Sonia Maria Guedes Gondim",
-       "orcid": "https://orcid.org/0000-0003-3482-166X"
-      },
-      {
-       "nombre": "Fellipe Coelho-Lima",
-       "orcid": "https://orcid.org/0000-0001-7763-4050"
-      }
-     ],
-     "resumen": "Human action is intentional and guided by purposes or goals. These purposes, in the plural, indicate that human action is sectoral, organized according to distinct human activities across various areas. Each of these activities has its own specific purposes. Thus, human actions within the area of family life are distinct from those in the area of work, as they aim at different ends. However, these same actions can also be viewed as part of a totality, an integrated whole. In this case, purpose, taken in the singular, functions as a totalizing and organizing sign. This article seeks to capture this dual nature of purpose by discussing the purpose of work and its relationship with other areas of human activity and action. As a theoretical contribution, it proposes a distinction between purpose in and purpose of life, and between purpose in and purpose of work, developed through a semantic analysis. It then situates this discussion within the broader literature on the topic and further explores it through the lens of the historical-cultural approach. It is possible to say that this perspective supports a more integrative understanding of the phenomenon, particularly by emphasizing the intrinsic relationship between purposes and the meaning-making process. The article concludes by highlighting areas of tension and alignment between purposes and life areas, and by outlining implications for research and intervention.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0004en",
-     "doi": "10.1590/1984-92302025v33n0004en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0002en",
-     "titulo": "Organizational Identity: a Hermeneutic Critique",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Leonardo Augusto Nascimento dos Santos",
-       "orcid": "https://orcid.org/0009-0003-4261-8386"
-      },
-      {
-       "nombre": "Genauto Carvalho de França Filho",
-       "orcid": "https://orcid.org/0000-0001-9767-7664"
-      }
-     ],
-     "resumen": "This text investigates the foundations of the conceptual field known as organizational identity. To this end, philosophical hermeneutics is adopted as an ontoepistemic framework, using the work of Paul Ricœur as a theoretical-methodological framework for understanding the concept as a text. This framework outlines a hermeneutic methodology for concept critique (HMCC) in its epistemological and ontological dimensions, contributing to the study of concepts in organizational studies. Epistemically, Ricœur's philosophy emulates and advances Dilthey's postulates, which divide the hermeneutic task into moments of explanation and understanding. For Ricœur, these moments are consistent with the interpretation of the text as a central entity of the social sciences. The explanation undertaken here is an etymological-philosophical analysis of the terms identity and organization. This understanding historicizes the conceptual field through a dialogue with the main texts of the academic-discursive research community on organizational identity. Having established the ontic and temporal limits of the concept, the ontological moment proposes overcoming these limits, based on the central concept of Ricœur's work, narrative identity, grounded in the Heideggerian ontological difference that criticizes the Cartesian dichotomy between subject and object, equating the truth of Being with time. As a result, the concept of narrative organizational identity arises as a theoretical and methodological approach for studies of organizational identity. At the end of the work, an epitome of this concept is presented.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0002en",
-     "doi": "10.1590/1984-92302025v33n0002en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0006en",
-     "titulo": "Student Dispositions and Permanence in Higher Education in Administration: A Biographical Analysis of Young People from Low-Income Backgrounds",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Jhony Pereira Moraes",
-       "orcid": "https://orcid.org/0000-0002-1669-9181"
-      },
-      {
-       "nombre": "Lisiane Quadrado Closs",
-       "orcid": "https://orcid.org/0000-0003-1971-9341"
-      },
-      {
-       "nombre": "Silas Dias Mendes Costa",
-       "orcid": "https://orcid.org/0000-0001-5855-694X"
-      }
-     ],
-     "resumen": "This article aims to understand how the dispositions of young people from low-income backgrounds (understood as peripheral areas) influence their permanence in Administration courses. To this end, the biographies of three students from low-income backgrounds in Rio Grande do Sul (RS) were examined. The participants' dispositional heritage was analyzed to identify inter-individual dispositions, such as moral flexibility, social apprehension, and social appropriation, as well as intra-individual dispositions, such as self-improvement, discipline, forward thinking, forward planning, and hard work. Self-improvement, social apprehension, social mimicry, discipline, flourishing, and forward thinking were particularly important in relation to remaining in higher education. Work emerges as a central element in the lives of those profiled, contributing to student permanence and the formation of their identities. Family influences permanence as well, enabling young people to reflect on their life trajectory and social origin and project possibilities for mobility and professional advancement through higher education. The research indicates that permanence plays a significant role in studies that seek to understand youth trajectories because they reveal feelings of belonging to and alienation from educational structures during academic experiences, unveiling material and symbolic conditions. Permanence should be understood as an instrument of transformation and constitution of the subject in the academic space. In order to continue studying, it is essential that the individual feels part of networks of relationships that reinforce a sense of belonging.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0006en",
-     "doi": "10.1590/1984-92302025v33n0006en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0004pt",
-     "titulo": "Vida, Trabalho e Propósito: Interrelações e Implicações nos Processos de Significação",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Pedro F. Bendassolli",
-       "orcid": "https://orcid.org/0000-0002-7761-0857"
-      },
-      {
-       "nombre": "Sonia Maria Guedes Gondim",
-       "orcid": "https://orcid.org/0000-0003-3482-166X"
-      },
-      {
-       "nombre": "Fellipe Coelho-Lima",
-       "orcid": "https://orcid.org/0000-0001-7763-4050"
-      }
-     ],
-     "resumen": "A ação humana é intencional. Ela é orientada por propósitos ou objetivos. Tais propósitos, no plural, indicam que a ação humana é setorial, ou seja, que ela se organiza conforme as distintas atividades humanas, em variadas esferas. Cada uma dessas atividades possui seus respectivos propósitos. Assim, as ações humanas na esfera da família são distintas das ações na esfera do trabalho. Visam a diferentes coisas. Porém, essas mesmas ações podem ser vistas como totalidade, um conjunto integrado. Neste caso, tem-se o propósito tomado no singular como um signo totalizante e organizador. O artigo propõe capturar essa dupla natureza do propósito a partir de uma discussão sobre o propósito do trabalho e sua relação com outras esferas de atividade e ação humanas. Para isso, o artigo, de natureza teórica, propõe uma distinção entre propósito na e da vida, e no e do trabalho. Desenvolve tal distinção a partir de uma análise semântica. Em seguida, situa a discussão do propósito na literatura mais ampla acerca do tema. Na sequência, escolhe a aprofunda em uma perspectiva em particular, representada pela abordagem histórico-cultural. Argumenta-se que essa perspectiva favorece o desenvolvimento de uma visão mais integrativa sobre o tema, especificamente por sua defesa de uma relação intrínseca entre propósitos e o processo de significação. O artigo destaca algumas zonas de tensão e realinhamento entre propósitos e as esferas de vida. Finaliza com implicações para o campo da pesquisa e intervenção.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0004pt",
-     "doi": "10.1590/1984-92302025v33n0004pt",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0005en",
-     "titulo": "Wind of Change: A Systematic Review on Individuals and Groups of Individuals in the Face of Adaptation",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Athos Carlos Silva",
-       "orcid": "https://orcid.org/0000-0003-3253-4309"
-      },
-      {
-       "nombre": "Andrés Crosara dos Santos",
-       "orcid": "https://orcid.org/0000-0003-0903-1236"
-      },
-      {
-       "nombre": "Samir Lótfi Vaz",
-       "orcid": "https://orcid.org/0000-0003-0330-9233"
-      },
-      {
-       "nombre": "Rosiléia das Mercês Milagres",
-       "orcid": "https://orcid.org/0000-0003-0965-9621"
-      }
-     ],
-     "resumen": "The literature on organizational adaptation has traditionally privileged structural and aggregate approaches, treating adaptation as a technical response to environmental pressures. However, recent research indicates that individuals and groups play decisive roles in mediating between these pressures and effective organizational responses. This article conducts a systematic literature review based on the PRISMA protocol to understand how these actors influence adaptive processes in organizational contexts. From the analysis of 37 articles published in high-impact journals, three central categories emerged: (i) strategic mechanisms activated by individuals at different hierarchical levels; (ii) interactions between individuals and groups as arenas of adaptive construction; and (iii) the role of personality and leadership style in shaping responses. The results reveal that adaptation is a relational, interpretive, and contingent process, and that its foundations are deeply anchored in cognition, social exchanges, and the symbolic capabilities of organizational actors. The article advances the debate by proposing a conceptual synthesis of the adaptive ambience and by pointing out avenues for future research that integrate adaptation, complexity, and anticipation in strategic contexts.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0005en",
-     "doi": "10.1590/1984-92302025v33n0005en",
-     "paginas": null,
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.1590/1984-92302025v33n0005pt",
-     "titulo": "Wind of Change: Uma Revisão Sistemática Sobre Indivíduos e Grupos de Indivíduos Frente à Adaptação",
-     "idioma_titulo": "pt",
-     "autores": [
-      {
-       "nombre": "Athos Carlos Silva",
-       "orcid": "https://orcid.org/0000-0003-3253-4309"
-      },
-      {
-       "nombre": "Andrés Crosara dos Santos",
-       "orcid": "https://orcid.org/0000-0003-0903-1236"
-      },
-      {
-       "nombre": "Samir Lótfi Vaz",
-       "orcid": "https://orcid.org/0000-0003-0330-9233"
-      },
-      {
-       "nombre": "Rosiléia das Mercês Milagres",
-       "orcid": "https://orcid.org/0000-0003-0965-9621"
-      }
-     ],
-     "resumen": "A literatura sobre adaptação organizacional tem tradicionalmente privilegiado abordagens estruturais e agregadas, tratando a adaptação como resposta técnica a pressões ambientais. No entanto, pesquisas recentes apontam que indivíduos e grupos exercem papéis decisivos na mediação entre essas pressões e as respostas organizacionais efetivas. Este artigo realiza uma revisão sistemática da literatura com base no protocolo PRISMA, buscando compreender como esses atores influenciam os processos adaptativos em contextos organizacionais. A partir da análise de 37 artigos publicados em periódicos de alto impacto, emergiram três categorias centrais: (i) mecanismos estratégicos ativados por indivíduos em diferentes níveis hierárquicos; (ii) interações entre indivíduos e grupos como arenas de construção adaptativa; e (iii) o papel da personalidade e do estilo da liderança na configuração das respostas. Os resultados revelam que a adaptação é um processo relacional, interpretativo e contingente, e que suas bases estão profundamente ancoradas na cognição, nas trocas sociais e nas capacidades simbólicas dos atores organizacionais. O artigo avança o debate ao propor uma síntese conceitual da ambiência adaptativa e ao apontar caminhos para futuras pesquisas que integrem adaptação, complexidade e antecipação em contextos estratégicos.",
-     "idioma_resumen": "pt",
-     "licencia": {
-      "nombre": "CC BY 4.0",
-      "url": "http://creativecommons.org/licenses/by/4.0/"
-     },
-     "url": "https://doi.org/10.1590/1984-92302025v33n0005pt",
-     "doi": "10.1590/1984-92302025v33n0005pt",
      "paginas": null,
      "fuente": "Crossref"
     }

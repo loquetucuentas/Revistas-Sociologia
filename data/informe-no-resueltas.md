@@ -1,7 +1,15 @@
 # Revistas pendientes de revisión
 
-Generado el 2026-11-09T05:18:06+00:00. Revistas que aparecen en DOAJ pero de las que no se han
+Generado el 2026-11-16T05:39:49+00:00. Revistas que aparecen en DOAJ pero de las que no se han
 podido obtener números ni artículos. No se muestran en la aplicación.
+
+## Funes
+
+Identificador: 2532-6732. ISSN: 2532-6732.
+Web: https://serena.sharepress.it/index.php/funes/about. Dominio: serena.sharepress.it.
+
+1. Crossref no tiene artículos con estos ISSN.
+2. No se ha encontrado un punto OAI-PMH en la web de la revista.
 
 ## LiTheS. Zeitschrift für Literatur- und Theatersoziologie
 
@@ -11,10 +19,10 @@ Web: http://unipub.uni-graz.at/lithes. Dominio: unipub.uni-graz.at.
 1. Crossref no tiene artículos con estos ISSN.
 2. No se ha encontrado un punto OAI-PMH en la web de la revista.
 
-## Revista Latinoamericana de Estudios Rurales
+## Pagine Inattuali
 
-Identificador: 2525-1635. ISSN: 2525-1635.
-Web: http://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/index. Dominio: www.ceil-conicet.gov.ar.
+Identificador: 2280-4110. ISSN: 2280-4110.
+Web: http://www.serena.unina.it/index.php/pagineinattuali/index. Dominio: www.serena.unina.it.
 
 1. Crossref no tiene artículos con estos ISSN.
 2. No se ha encontrado un punto OAI-PMH en la web de la revista.
