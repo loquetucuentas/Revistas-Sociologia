@@ -1,7 +1,7 @@
 // Copia de revistas/2011-2734.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2011-2734.json"] = {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
+ "generado": "2026-11-23T14:41:11+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2011-2734",
@@ -48,7 +48,7 @@
    "volumen": "95",
    "numero": "1",
    "anio": 2026,
-   "fecha": "2026-07-06",
+   "fecha": "2026-11-16",
    "etiqueta": "Vol. 95, núm. 1 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -253,6 +253,35 @@
      },
      "url": "https://doi.org/10.11144/javeriana.uh95.ppvd",
      "doi": "10.11144/javeriana.uh95.ppvd",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.11144/javeriana.uh95.sqaq",
+     "titulo": "“Si me quedo aquí, ¿qué haré?”: expectativas y estrategias juveniles del futuro",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "María Mercedes Zerega Garaycoa",
+       "orcid": "https://orcid.org/0000-0003-3412-1188"
+      },
+      {
+       "nombre": "Diana Donoso-Figueiredo",
+       "orcid": "https://orcid.org/0000-0002-5350-7038"
+      },
+      {
+       "nombre": "María Isabel Flores Montiel",
+       "orcid": "https://orcid.org/0000-0002-4295-3526"
+      }
+     ],
+     "resumen": "This study analyzes the future expectations of young adults in Guayaquil within the context of social, political, economic, labor, and environmental factors, as well as their adaptive strategies. The research explores how they perceive their future under these conditions. 21 young people between the ages of 18 to 25 were interviewed to gain insights into their emerging concerns, which include job insecurity, economic instability, and climate change. Qualitative research revealed a variety of adaptive strategies, such as emotional distancing and the development of new skills. The findings indicate a pessimistic outlook on the future, characterized by a lack of trust in institutions and a sense of collective meaninglessness. However, participants expressed confidence in their individual ability to overcome challenges. Personal strategies were found to predominate over collective ones",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.11144/javeriana.uh95.sqaq",
+     "doi": "10.11144/javeriana.uh95.sqaq",
      "paginas": null,
      "fuente": "Crossref"
     }

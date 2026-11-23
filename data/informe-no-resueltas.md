@@ -1,20 +1,12 @@
 # Revistas pendientes de revisión
 
-Generado el 2026-11-16T05:39:49+00:00. Revistas que aparecen en DOAJ pero de las que no se han
+Generado el 2026-11-23T14:41:11+00:00. Revistas que aparecen en DOAJ pero de las que no se han
 podido obtener números ni artículos. No se muestran en la aplicación.
 
 ## Funes
 
 Identificador: 2532-6732. ISSN: 2532-6732.
 Web: https://serena.sharepress.it/index.php/funes/about. Dominio: serena.sharepress.it.
-
-1. Crossref no tiene artículos con estos ISSN.
-2. No se ha encontrado un punto OAI-PMH en la web de la revista.
-
-## LiTheS. Zeitschrift für Literatur- und Theatersoziologie
-
-Identificador: 2071-6346. ISSN: 2071-6346.
-Web: http://unipub.uni-graz.at/lithes. Dominio: unipub.uni-graz.at.
 
 1. Crossref no tiene artículos con estos ISSN.
 2. No se ha encontrado un punto OAI-PMH en la web de la revista.
@@ -31,6 +23,12 @@ Web: http://www.serena.unina.it/index.php/pagineinattuali/index. Dominio: www.se
 
 Se muestran en la aplicación con sus últimos números en Crossref, pero esos
 números son antiguos y no se ha podido comprobar si hay otros más recientes.
+
+## LiTheS. Zeitschrift für Literatur- und Theatersoziologie
+
+Identificador: 2071-6346. Dominio: unipub.uni-graz.at.
+
+1. Crossref no tiene artículos con estos ISSN.
 
 ## Urbana: Revista Eletrônica do Centro Interdisciplinar de Estudos da Cidade
 

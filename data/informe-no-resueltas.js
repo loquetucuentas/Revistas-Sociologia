@@ -1,8 +1,8 @@
 // Copia de informe-no-resueltas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["informe-no-resueltas.json"] = {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
- "total": 3,
+ "generado": "2026-11-23T14:41:11+00:00",
+ "total": 2,
  "revistas": [
   {
    "id": "2532-6732",
@@ -12,20 +12,6 @@
    "dominio_bloqueado": null,
    "issn": [
     "2532-6732"
-   ],
-   "motivos": [
-    "Crossref no tiene artículos con estos ISSN.",
-    "No se ha encontrado un punto OAI-PMH en la web de la revista."
-   ]
-  },
-  {
-   "id": "2071-6346",
-   "titulo": "LiTheS. Zeitschrift für Literatur- und Theatersoziologie",
-   "url": "http://unipub.uni-graz.at/lithes",
-   "dominio": "unipub.uni-graz.at",
-   "dominio_bloqueado": null,
-   "issn": [
-    "2071-6346"
    ],
    "motivos": [
     "Crossref no tiene artículos con estos ISSN.",
@@ -47,8 +33,21 @@
    ]
   }
  ],
- "total_avisos": 1,
+ "total_avisos": 2,
  "avisos": [
+  {
+   "id": "2071-6346",
+   "titulo": "LiTheS. Zeitschrift für Literatur- und Theatersoziologie",
+   "url": "http://unipub.uni-graz.at/lithes",
+   "dominio": "unipub.uni-graz.at",
+   "dominio_bloqueado": null,
+   "issn": [
+    "2071-6346"
+   ],
+   "motivos": [
+    "Crossref no tiene artículos con estos ISSN."
+   ]
+  },
   {
    "id": "1982-0569",
    "titulo": "Urbana: Revista Eletrônica do Centro Interdisciplinar de Estudos da Cidade",

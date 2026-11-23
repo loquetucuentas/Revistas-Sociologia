@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
+ "generado": "2026-11-23T14:41:11+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2178-2792",
@@ -48,10 +48,81 @@
    "volumen": "19",
    "numero": "3",
    "anio": 2026,
-   "fecha": "2026-11-10",
+   "fecha": "2026-11-17",
    "etiqueta": "Vol. 19, núm. 3 (2026)",
    "fuente": "Crossref",
    "articulos": [
+    {
+     "id": "10.4322/dilemas.v19.n3.67354",
+     "titulo": "Avanços e retrocessos: uma análise crítica da evolução da política de controle de armas de fogo no Brasil (1934-2024)",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Roberto Uchôa de Oliveira Santos",
+       "orcid": "https://orcid.org/0000-0003-2638-4834"
+      }
+     ],
+     "resumen": "Este estudo analisa a evolução das políticas de controle de armas no Brasil (1934-2024), mapeando avanços e retrocessos em diferentes contextos políticos. Com base em ampla revisão bibliográfica e análise documental, examina a implementação do Estatuto do Desarmamento e as flexibilizações subsequentes. Os resultados mostram que a política de controle de armas segue em construção e é constantemente contestada, exigindo estratégias eficazes para sua consolidação e para a preservação de suas conquistas. O estudo destaca a necessidade de ajustes contínuos para fortalecer a segurança pública e evitar retrocessos.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67354",
+     "doi": "10.4322/dilemas.v19.n3.67354",
+     "paginas": "e67354",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67619",
+     "titulo": "La construcción política de la seguridad y la defensa en Argentina: hacia una recodificación de la violencia estatal",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Alina Ríos",
+       "orcid": "https://orcid.org/0000-0003-4500-6345"
+      },
+      {
+       "nombre": "Karina Mouzo",
+       "orcid": "https://orcid.org/0009-0003-6552-9490"
+      },
+      {
+       "nombre": "Mariana Galvani",
+       "orcid": "https://orcid.org/0000-0001-5046-5306"
+      }
+     ],
+     "resumen": "A construção política da segurança e da defesa na Argentina: rumo a uma recodificação da violência estatal O artigo analisa a reconfiguração da segurança e da defesa como funções do governo na Argentina durante o primeiro ano do governo de La Libertad Avanza. Por meio da análise qualitativa de normas, discursos e projetos de lei, examina-se a reorientação das Forças Armadas (FFAA), a redefinição da ordem sob a ótica da segurança e a criminalização do protesto. Os resultados da pesquisa demonstram um esmaecimento dos limites e das diferenças entre Defesa e Segurança, bem como um declínio no ideal de desmilitarização da segurança pública no país. Isso é interpretado como uma recodificação das formas de violência estatal.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67619",
+     "doi": "10.4322/dilemas.v19.n3.67619",
+     "paginas": "e67619",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67904",
+     "titulo": "Romper el pendulo: una propuesta para el analisis del cambio penal",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Veronica Elizabeth Diaz",
+       "orcid": "https://orcid.org/0009-0001-5379-5375"
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67904",
+     "doi": "10.4322/dilemas.v19.n3.67904",
+     "paginas": "e67904",
+     "fuente": "Crossref"
+    },
     {
      "id": "10.4322/dilemas.v19.n3.71689",
      "titulo": "O lamento do general: moral, raça e violência nos processos de incriminação preventiva e de reabilitação política dos militantes de oposição à ditadura militar",
@@ -71,6 +142,27 @@
      "url": "https://doi.org/10.4322/dilemas.v19.n3.71689",
      "doi": "10.4322/dilemas.v19.n3.71689",
      "paginas": "e71689",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.72105",
+     "titulo": "Impactos da Violência na Adolescência e Juventude: entrevista com Michel Misse",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Marcelo Rasga Moreira",
+       "orcid": "https://orcid.org/0000-0003-3356-7153"
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.72105",
+     "doi": "10.4322/dilemas.v19.n3.72105",
+     "paginas": "e72105",
      "fuente": "Crossref"
     },
     {

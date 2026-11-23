@@ -1,7 +1,7 @@
 // Copia de revistas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas.json"] = {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
+ "generado": "2026-11-23T14:41:11+00:00",
  "es_prueba": false,
  "fuentes": [
   "DOAJ",
@@ -11,7 +11,7 @@
  "idiomas_incluidos": [
   "es"
  ],
- "total": 47,
+ "total": 48,
  "revistas": [
   {
    "id": "2448-850X",
@@ -676,6 +676,45 @@
    "fuente_numeros": "Crossref"
   },
   {
+   "id": "2071-6346",
+   "titulo": "LiTheS. Zeitschrift für Literatur- und Theatersoziologie",
+   "idioma_titulo": null,
+   "titulo_alternativo": "LiTheS",
+   "idioma_titulo_alternativo": null,
+   "idiomas": [
+    "en",
+    "de",
+    "es"
+   ],
+   "issn_impreso": null,
+   "issn_electronico": "2071-6346",
+   "editorial": "University of Graz",
+   "pais": "AT",
+   "materias": [
+    "Literature (General)",
+    "Dramatic representation. The theater",
+    "Sociology (General)"
+   ],
+   "palabras_clave": [
+    "sociology of literature",
+    "theatre sociology"
+   ],
+   "licencias": [
+    {
+     "nombre": "CC BY-NC-ND",
+     "url": null
+    }
+   ],
+   "url": "http://unipub.uni-graz.at/lithes",
+   "url_doaj": "https://doaj.org/toc/2071-6346",
+   "descripcion": null,
+   "fuente_ficha": "DOAJ",
+   "oai": "https://unipub.uni-graz.at/lithes/oai",
+   "archivo": "revistas/2071-6346.json",
+   "ultimo_numero": "Publicación continua (2017)",
+   "fuente_numeros": "OAI-PMH"
+  },
+  {
    "id": "0102-6445",
    "titulo": "Lua Nova: Revista de Cultura e Política",
    "idioma_titulo": null,
@@ -1015,7 +1054,7 @@
    "descripcion": null,
    "fuente_ficha": "DOAJ",
    "archivo": "revistas/2422-619X.json",
-   "ultimo_numero": "Vol. 10, núm. 2 (2026)",
+   "ultimo_numero": "Vol. 12, núm. 1 (2026)",
    "fuente_numeros": "Crossref"
   },
   {

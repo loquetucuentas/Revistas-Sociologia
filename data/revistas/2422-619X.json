@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
+ "generado": "2026-11-23T14:41:11+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2422-619X",
@@ -37,10 +37,317 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2422-619X.json",
-  "ultimo_numero": "Vol. 10, núm. 2 (2026)",
+  "ultimo_numero": "Vol. 12, núm. 1 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v12-n1-2026",
+   "volumen": "12",
+   "numero": "1",
+   "anio": 2026,
+   "fecha": "2026-11-19",
+   "etiqueta": "Vol. 12, núm. 1 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.62174/ks1hy390",
+     "titulo": "Where, When, and for Whom: Age, Digital Life, and the Scope of Social-Psychological Claims",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Wilson López López",
+       "orcid": null
+      },
+      {
+       "nombre": "Darío Páez",
+       "orcid": null
+      },
+      {
+       "nombre": "Gastón Becerra",
+       "orcid": null
+      },
+      {
+       "nombre": "Hugo Simkin",
+       "orcid": null
+      }
+     ],
+     "resumen": "Los artículos regulares de este número examinan el uso del celular y la ansiedad en adolescentes de Buenos Aires, la alfabetización digital en personas mayores de Concepción, Chile, y el edadismo prescriptivo en estudiantes universitarios argentinos. Los leemos en conjunto, como interpretación editorial y no como prueba de un modelo común, y sugerimos que la edad incide en la vida digital menos como atributo fijo que como posición social. Precisamos qué respalda cada estudio, desarrollamos una pregunta que dos de ellos plantean sin ponerla a prueba (si las expectativas edadistas orientan la ayuda que reciben las personas mayores con las tecnologías digitales) y vinculamos el número con el dossier de Enrique Riquelme Mella sobre la construcción social de la emoción. Sostenemos luego que la generalidad de las afirmaciones psicosociales debe declararse en lugar de suponerse. Especificar su alcance exige distinguir la equivalencia de medición de la explicación sustantiva, admite el pluralismo metodológico y depende de la síntesis acumulativa entre poblaciones e idiomas. Concluimos con lo que esto implica para los autores, al comenzar PSOCIAL un nuevo período editorial.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/ks1hy390",
+     "doi": "10.62174/ks1hy390",
+     "paginas": "e1",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/pq40z645",
+     "titulo": "El rol mediador de la necesidad de cierre cognitivo entre el uso del celular y la ansiedad en adolescentes de Buenos Aires, Argentina",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Marcelo Agustin Roca",
+       "orcid": null
+      },
+      {
+       "nombre": "Ariana Espósito Santamaría",
+       "orcid": null
+      },
+      {
+       "nombre": "Florencia Rocio Busto",
+       "orcid": null
+      },
+      {
+       "nombre": "Nahuel Duhalde",
+       "orcid": null
+      },
+      {
+       "nombre": "Jorge Antonio Biglieri",
+       "orcid": null
+      },
+      {
+       "nombre": "Luis Carlos Jaume",
+       "orcid": null
+      }
+     ],
+     "resumen": "En la adolescencia se producen cambios físicos y psicológicos que, a su vez, llevan a la búsqueda identitaria. Por ende, el contexto del individuo es fundamental para desarrollar las habilidades sociales y regular las emociones. En la actualidad, se encuentra la problemática del uso excesivo del celular a edad temprana, que provoca ansiedad y lleva a tomar decisiones sesgadas para evitar la incertidumbre. Por lo tanto, el objetivo de la presente investigación es explorar el rol mediador de la tendencia a la urgencia y a la permanencia de la necesidad de cierre cognitivo, en relación con el uso del celular (variable independiente) y la ansiedad (variable dependiente). Posee un diseño cuantitativo no experimental de tipo correlacional, explicativo de tipo transversal. La muestra quedó conformada por 100 adolescentes de la Provincia de Buenos Aires, con un rango etario de 12 a 18 años. Los resultados indican que los individuos con un mayor uso del celular presentan mayores niveles de ansiedad. Sin embargo, no se ha demostrado el efecto mediador de las dos dimensiones de necesidad de cierre cognitivo.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/pq40z645",
+     "doi": "10.62174/pq40z645",
+     "paginas": "e2",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/431qg874",
+     "titulo": "Factores Asociados al Nivel de Alfabetización Digital y Uso de Tecnologías en Personas Mayores",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Claudia Carrasco Dajer",
+       "orcid": null
+      },
+      {
+       "nombre": "Darío Páez Rovira",
+       "orcid": null
+      },
+      {
+       "nombre": "Juan Carlos Oyanedel Sepúlveda",
+       "orcid": null
+      },
+      {
+       "nombre": "Silvia da Costa Dutra",
+       "orcid": null
+      },
+      {
+       "nombre": "Reimundo Vera Carrasco",
+       "orcid": null
+      }
+     ],
+     "resumen": "Objetivo: Identificar los factores asociados al nivel de alfabetización digital de personas mayores.Material y Métodos: Estudio transversal, realizado con una muestra por conveniencia de 155 personas de 60 y más años de 12 organizaciones comunitarias urbanas de Concepción, Chile, respondieron una encuesta presencial. El cuestionario incluyó variables sociodemográficas, acceso y uso de dispositivos tecnológicos e internet, alfabetización digital (MDPQ-16), alfabetización en salud (NSV y SAHLSA), bienestar personal (PWI), satisfacción vital (SWLS), bienestar personal (PWI-8), apoyo social percibido (Zimet) y calidad de vida (SF12). Se utilizó estadística descriptiva y prueba de correlación de Spearman (r) para verificar la relación entre variables (nivel de significancia de 0,05) y regresión lineal.Resultados: 81,3% mujeres, media de 72,6 años, 44% nivel de escolaridad básico-analfabeto y 64,2% situación socioeconómica regular-mala y la mayoría (59,4%) con bajo nivel de alfabetización digital.El nivel de alfabetización digital se asoció positivamente al nivel de escolaridad ( r =.50, p< 0,001), apoyo social ( r =.20, p< 0,001), bienestar ( r =.17, p< 0,001) y a todas las medidas de uso de TICs e internet y negativamente a la edad ( r = -.46, p< 0,001).La conexión con internet, se asocio negativamente a mayor edad ( r =-.50, p< 0,001) y positivamente a bienestar (r=.16, p=.046), satisfacción vital (r =.18, p< 0,001) y apoyo social (r =.20, p< 0,001).Conclusiones: el nivel de alfabetización digital en personas mayores se asocia a edad y escolaridad, información relevante de integrar en la valoración de enfermería y en cualquier diseño de intervenciones integrales que contribuyan al bienestar y acordes al contexto digitalizado actual y futuro como focos atractivos para la gestión del cuidado.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/431qg874",
+     "doi": "10.62174/431qg874",
+     "paginas": "e3",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/qx9kaq70",
+     "titulo": "Edadismo y Valores Asociados en Estudiantes Universitarios Argentinos. Un Estudio Psicosocial",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Diego Sebastián Baghino",
+       "orcid": null
+      },
+      {
+       "nombre": "Lorena Cortelletti",
+       "orcid": null
+      },
+      {
+       "nombre": "Ignacio Ribas Somar",
+       "orcid": null
+      },
+      {
+       "nombre": "Elena Zubieta",
+       "orcid": null
+      }
+     ],
+     "resumen": "Una alta proporción de personas a nivel mundial sufre discriminación. Dentro de los motivos de las conductas hostiles y de exclusión, junto a la etnia, el sexo o la discapacidad, se encuentra la edad (ONU, 2023). En Argentina los adultos mayores ocupan el cuarto lugar de los grupos más discriminados (Etchezahar et al., 2020). A la experiencia subjetiva de incomodidad hacia los adultos mayores se la denomina edadismo (Butler, 1969), caracterizada por el rechazo hacia el envejecimiento, la enfermedad y la discapacidad. En el marco de un proyecto de investigación orientado a indagar en las creencias prejuiciosas y sus correlatos psicosociales, se realizó un estudio empírico descriptivo, correlacional de diferencias de grupo, de diseño no experimental transversal con foco en cuatro categorías críticas de hostilidad y rechazo: la edad, el género, la discapacidad y la condición de migrante. Aquí se reportan los hallazgos de la submuestra no probabilística intencional en la que se evaluó el edadismo, compuesta por 297 estudiantes universitarios (78% mujeres, 22% hombres; media de edad: 25 años; DT = 9,14). Los resultados exhiben niveles bajos de prejuicio, aunque, en línea con la sutileza del prejuicio moderno, sobresale la dimensión sucesión y se observan asociaciones entre el prejuicio, la orientación política y valores centrados en el individuo. También se detectan diferencias al comparar a los participantes en función del género y la orientación de la carrera de estudio.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/qx9kaq70",
+     "doi": "10.62174/qx9kaq70",
+     "paginas": "e4",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/t3rw7n08",
+     "titulo": "The social construction of emotions in scenarios of sociocultural diversity",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Enrique Riquelme Mella",
+       "orcid": null
+      }
+     ],
+     "resumen": "This editorial introduces the contributions to PSOCIAL’s special issue, The Social Construction of Emotions in Contexts of Sociocultural Diversity, and considers their implications for understanding emotional experience from a situated perspective. The five articles address emotional socialization and regulation in early childhood, educators’ emotional competencies in intercultural settings, relationships between emotions and historically shaped territories, eco-emotional experiences, and associations between digital practices and emotional dysregulation. Read together, they suggest four complementary dimensions of analysis: relational, semiotic-cultural, historical-territorial, and material-ecological/digital. These contributions invite reflection on emotions as experiences shaped through social relationships, cultural systems of meaning, and situated practices. Particular attention is given to the challenges facing research, social coexistence, and education when different ways of interpreting, expressing, and regulating emotions meet. The special issue highlights the importance of culturally appropriate research concepts and instruments, alongside educational and institutional practices that recognize diverse emotional experiences.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/t3rw7n08",
+     "doi": "10.62174/t3rw7n08",
+     "paginas": "e5",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/bp5e8a76",
+     "titulo": "La construcción social y situada del desarrollo socioemocional en el primer ciclo de Educación Infantil (2-3 años): un estudio de caso desde una perspectiva émica y sociocultural",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Carmen Sánchez-Nielfa",
+       "orcid": null
+      },
+      {
+       "nombre": "Ignacio Montero García-Celay",
+       "orcid": null
+      }
+     ],
+     "resumen": "El desarrollo socioemocional en la primera infancia constituye un pilar fundamental para el bienestar psicológico, la regulación emocional y la adaptación social. Desde una perspectiva sociocultural, este desarrollo se concibe como un proceso mediado socialmente, donde las rutinas, los vínculos y el lenguaje desempeñan un papel clave. El objetivo de este trabajo es comprender cómo se construyen y manifiestan los procesos socioemocionales en un aula de primer ciclo de Educación Infantil (2-3 años). Para ello, se adoptó una perspectiva émica que permite captar los significados propios de los participantes en su contexto natural. La investigación se enmarca en un diseño cualitativo con enfoque etnográfico, desarrollado en un aula con 14 menores y su equipo educativo. La recogida de datos incluyó observación participante y entrevistas semiestructuradas, analizadas mediante codificación temática. Los resultados evidencian que la regulación emocional se co-construye a través de la interacción, donde el educador actúa como una figura de sostén fundamental. Se concluye que la escuela infantil trasciende la función exclusiva de cuidado, consolidándose como un espacio educativo esencial en el que se construyen las primeras bases afectivas y sociales a través de las interacciones cotidianas.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/bp5e8a76",
+     "doi": "10.62174/bp5e8a76",
+     "paginas": "e6",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/4jc3gw86",
+     "titulo": "Competencias emocionales de educadoras y educadores de párvulos: comprensiones desde las racionalidades mapuche y occidental",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Karina Bizama-Colihuinca",
+       "orcid": null
+      },
+      {
+       "nombre": "Silvia Lazo-Ruiz",
+       "orcid": null
+      },
+      {
+       "nombre": "Damaris Morales-Flores",
+       "orcid": null
+      }
+     ],
+     "resumen": "La comprensión de las emociones en el ejercicio profesional de educadoras y educadores de párvulos requiere reconocer a las niñeces desde los contextos sociales, culturales y territoriales en que se desarrollan. En Chile, muchos niños y niñas indígenas son educados por profesionales que desconocen formas propias de educación y significación emocional, lo que puede generar interpretaciones sesgadas de sus comportamientos y expresiones. Este estudio tuvo como objetivo relevar el rol de estos profesionales en la comprensión del ámbito emocional en contextos social y culturalmente diversos, desde el diálogo entre las racionalidades occidental y mapuche. Se desarrolló un estudio cualitativo con 19 participantes vinculados con la Educación Inicial y contextos educativos mapuche de La Araucanía, Chile, mediante entrevistas semiestructuradas. Los resultados muestran la relevancia de la empatía, sensibilidad, flexibilidad, adaptación y trabajo colaborativo, junto con la necesidad de conocer los contextos socioculturales de niños, niñas y familias. Asimismo, se identificaron brechas formativas asociadas al desconocimiento del mapuche kimün (conocimiento) y del kimeltuwün (acción educativa) . Se concluye que las competencias emocionales docentes deben comprenderse como capacidades relacionales, situadas y culturalmente sensibles, articuladas con una formación intercultural pertinente.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/4jc3gw86",
+     "doi": "10.62174/4jc3gw86",
+     "paginas": "e7",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/av0pm687",
+     "titulo": "Construcción social del sentir. Aproximaciones críticas interculturales desde el territorio y la educación en perspectiva de humanidad",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Fray Sergio Rojas Díaz",
+       "orcid": null
+      },
+      {
+       "nombre": "Reina Saldaña Duque",
+       "orcid": null
+      },
+      {
+       "nombre": "Ricardo Salas Astrain",
+       "orcid": null
+      }
+     ],
+     "resumen": "El artículo busca comprender el lugar de las emociones como fenómenos socialmente construidos y situados en contextos culturales, históricos y relacionales propios de Cali (Valle del Cauca) y Temuco (Wallmapu chileno), donde pervive una estructura histórica dada en procesos psicosociales de inclusión/exclusión, pertenencia, conflicto y reconocimiento, particularmente en ámbitos educativos, comunitarios e institucionales. En esta compleja dinámica de las emociones en los territorios, la construcción social acontece de manera específica en estos escenarios de diversidad cultural y de asimetrías históricas, tal como sucede especialmente en Cali y en la Araucanía. Los abordajes socioculturales ubican los procesos educativos universitarios donde lo esencial es cómo los-las agentes educativos construyen y entienden la complejidad de las emociones en territorios históricos marcados por desigualdades asimétricas donde aparecen situaciones psicosociales negativas como el agotamiento emocional, la salud mental, el suicidio y el pesimismo. Mediante la aplicación de la hermenéutica mutua y abierta de la filosofía intercultural se aspira poner en diálogo algunos presupuestos básicos de las ciencias sociales tales como: la estructura social en los territorios; la incidencia del contexto en el desarrollo individual y la diversidad cultural que incide en el desarrollo socioemocional desde una revisión de fuentes de carácter teórico-académico y legal-normativa sumado a la experiencia propia de los investigadores. Los presupuestos son relativos a la afectividad humana en territorios asimétricos desde donde se considera una serie de pistas psicosociales que convoca una teoría crítica y una filosofía intercultural de las emociones. El artículo destaca la interculturalidad como posibilidad para la diversidad cultural, el desarrollo socioemocional y la construcción de relaciones dialógicas en contextos educativos con gran riqueza cultural como el Valle del Cauca (Cali) y del Wallmapu - Temuco (Chile).",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/av0pm687",
+     "doi": "10.62174/av0pm687",
+     "paginas": "e8",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/mknhgy25",
+     "titulo": "Eco-emotions as embodied and relational configurations with nature: Experiences of secondary students participating in a walking curriculum in British Columbia, Canada",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Jennifer A Vadeboncoeur",
+       "orcid": null
+      },
+      {
+       "nombre": "Natacha Monestel Mora",
+       "orcid": null
+      },
+      {
+       "nombre": "Auralia Brooke",
+       "orcid": null
+      },
+      {
+       "nombre": "Kristiina Kumpulainen",
+       "orcid": null
+      }
+     ],
+     "resumen": "La investigación ha demostrado la importancia de la conexión entre el ser humano y la naturaleza —entendida como el vínculo emocional, cognitivo y físico con el mundo natural— para el aprendizaje, el desarrollo y el bienestar a lo largo de toda la vida. Basándose en teorías histórico-culturales, este estudio amplía la investigación sobre las ecoemociones —emociones que surgen ante las crisis climáticas y ecológicas— mediante el concepto de configuraciones ecoemocionales. Estas se definen como relaciones construidas entre las emociones, la construcción de sentido y las prácticas sociales relacionadas con el impacto humano y el cambio climático. Este estudio empleó el concepto metodológico de aprendizaje en movimiento para examinar las configuraciones ecoemocionales que emergieron en los diarios de estudiantes de secundaria que participaron en un currículo basado en caminatas durante cinco meses en Columbia Británica, Canadá. Los datos de los diarios revelaron tres temas: 1) caminar como un movimiento a través de los sentidos, 2) caminar mientras surgen configuraciones ecoemocionales y 3) caminar para impulsar un currículo para la afectividad interrelacionada. Los hallazgos destacan dos conclusiones significativas. En primer lugar, el análisis de las configuraciones ecoemocionales permite a las personas investigadoras profundizar en la relación entre las emociones y los temas específicos asociados a ellas. En segundo lugar, prestar atención a las configuraciones ecoemocionales puede conformar un enfoque de enseñanza activo sobre el cambio climático que incluya la corporalidad. Este enfoque tiene el potencial de concientizar a las personas participantes sobre su capacidad para la acción ambiental individual y colectiva, contribuyendo así potencialmente a reducir el estrés relacionado con el clima. Finalmente, se señalan las limitaciones e implicaciones de la investigación.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/mknhgy25",
+     "doi": "10.62174/mknhgy25",
+     "paginas": "e9",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.62174/w1crtp72",
+     "titulo": "Video Game Dependence and Emotional Dysregulation Among Chilean Students: Analysis from the Social Construction of Emotions",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Jenifer Huechan Caniullán",
+       "orcid": null
+      },
+      {
+       "nombre": "Marcos Muñoz Calquín",
+       "orcid": null
+      },
+      {
+       "nombre": "María Rivas Moena",
+       "orcid": null
+      },
+      {
+       "nombre": "Javiera Sandoval Alegría",
+       "orcid": null
+      },
+      {
+       "nombre": "Denisse Vega Mora",
+       "orcid": null
+      },
+      {
+       "nombre": "Paulo Etchegaray Pezo",
+       "orcid": null
+      },
+      {
+       "nombre": "Gerardo Fuentes-Vilugrón",
+       "orcid": null
+      }
+     ],
+     "resumen": "Introducción. Esta investigación examina la asociación entre la dependencia a los videojuegos y la desregulación emocional en estudiantes chilenos. Aunque ambos fenómenos han sido abordados predominantemente desde perspectivas individuales y psicológicas, el presente estudio también discute sus implicancias desde una perspectiva socioconstruccionista de las emociones. Este enfoque se utiliza como un marco interpretativo y no como un componente empíricamente evaluado dentro del diseño de investigación. Método. El estudio fue cuantitativo, con un diseño no experimental y transversal. La muestra estuvo conformada por 231 estudiantes chilenos de 5° a 8° básico. Se utilizaron el Test de Dependencia a Videojuegos y el Cuestionario de Dificultades de Regulación Emocional (DERS-E). Resultados. Se identificaron asociaciones positivas y estadísticamente significativas entre diversas dimensiones de la dependencia a los videojuegos y la desregulación emocional. La abstinencia se correlacionó con el rechazo emocional (p = .003), la interferencia en la vida (p = .007), la falta de control emocional (p < .001) y la confusión emocional (p = .002); el abuso y tolerancia se correlacionó con el rechazo emocional (p = .008), la falta de control emocional (p = .002) y la confusión emocional (p < .001); los problemas causados por los videojuegos se correlacionaron con el rechazo emocional (p < .001), la interferencia en la vida (p < .001), la falta de control emocional (p < .001) y la confusión emocional (p < .001); y la falta de control se correlacionó con el rechazo emocional (p = .009), la interferencia en la vida (p = .029), la falta de control emocional (p = .005) y la confusión emocional (p < .001). Discusión. Los hallazgos muestran una asociación consistente entre mayores niveles de dependencia a los videojuegos y mayores dificultades de regulación emocional entre los estudiantes chilenos. Dado que el estudio no evaluó directamente variables como identidad cultural, prácticas familiares de regulación emocional, pertenencia comunitaria u otros factores socioculturales, estos resultados no deben interpretarse como evidencia empírica de procesos emocionales culturalmente específicos. Más bien, una lectura socioconstruccionista permite plantear que los significados y las formas de regulación emocional vinculadas con las prácticas digitales pueden estar configurados por los contextos sociales y culturales. Futuras investigaciones deberían incorporar de manera explícita variables socioculturales para examinar empíricamente estos procesos y orientar estrategias de prevención culturalmente sensibles.",
+     "idioma_resumen": "es",
+     "licencia": null,
+     "url": "https://doi.org/10.62174/w1crtp72",
+     "doi": "10.62174/w1crtp72",
+     "paginas": "e10",
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v10-n2-2026",
    "volumen": "10",

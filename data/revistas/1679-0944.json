@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-16T05:39:49+00:00",
+ "generado": "2026-11-23T14:41:11+00:00",
  "es_prueba": false,
  "revista": {
   "id": "1679-0944",
@@ -47,7 +47,7 @@
    "volumen": "19",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-10-07",
+   "fecha": "2026-11-19",
    "etiqueta": "Vol. 19 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -689,6 +689,27 @@
      "url": "https://doi.org/10.18830/1679-09442026v19e60901",
      "doi": "10.18830/1679-09442026v19e60901",
      "paginas": "e60901",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e61221",
+     "titulo": "Processo, imperfeição e tectônica",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Vitor Maciel de Britto Cunha",
+       "orcid": "https://orcid.org/0000-0002-7339-1407"
+      }
+     ],
+     "resumen": "This article investigates architectural design as both a material and social practice, based on an expanded understanding of the notion of tectonics. Tectonics is approached not only as an expression of construction but also as a field in which design processes, social relations, and technical decisions that shape architecture are inscribed. The study combines a theoretical review on tectonics and design theory with a critical analysis of two Latin American case studies: Las Esperanzas (Al Borde) and La Comuna (Natura Futura). The methodology is qualitative and analytical-interpretative, grounded in the examination of construction processes, materiality, and their social organizations. Results indicate that these experiences shift architecture from the finished object to the project as an open-ended process, in which incompleteness and continuous adaptation constitute central tectonic categories. It is concluded that such practices broaden the understanding of tectonics by incorporating ethical and social dimensions of architectural making, proposing a notion of situated architecture oriented by participation and the progressive transformation of the built environment.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e61221",
+     "doi": "10.18830/1679-09442026v19e61221",
+     "paginas": "e61221",
      "fuente": "Crossref"
     },
     {
