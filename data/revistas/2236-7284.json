@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2236-7284",
@@ -51,7 +51,7 @@
    "volumen": "71",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-11-05",
+   "fecha": "2026-11-19",
    "etiqueta": "Vol. 71 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -263,6 +263,35 @@
      "url": "https://doi.org/10.5380/rfdufpr.v71i1.103762",
      "doi": "10.5380/rfdufpr.v71i1.103762",
      "paginas": "e103762",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.5380/rfdufpr.v71i1.103766",
+     "titulo": "Silêncio jurídico, violência espacial: justiça não mapeada em zonas de informalidade no Sul Global",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Olalekan A. Bello",
+       "orcid": "https://orcid.org/0000-0002-0876-3673"
+      },
+      {
+       "nombre": "Ovett Nwosimiri",
+       "orcid": "https://orcid.org/0000-0003-3596-0717"
+      },
+      {
+       "nombre": "Cecile Ogufere",
+       "orcid": "https://orcid.org/0009-0006-1209-7972"
+      }
+     ],
+     "resumen": "O silêncio jurídico não é uma ausência, mas uma tecnologia espacial pela qual Estados e corporações gerem o território, postergam o reconhecimento e sustentam economias extrativistas, blindando-se contra a responsabilização. Este artigo desenvolve essa tese por meio de uma geografia jurídica crítica (GJC) comparada de dois espaços no Sul Global onde vazios jurídicos convertem terras disputadas em fronteiras de recursos: o Delta do Níger (Nigéria), regido por uma arquitetura colonial de espoliação normativa, e os territórios amazônicos no Brasil, onde o reconhecimento constitucional dos direitos indígenas coexiste com seu sistemático adiamento operacional. Argumenta-se que a “informalidade” não é uma condição natural das comunidades, mas um status jurídico deliberadamente mantido contra elas: suas reivindicações fundiárias ficam suspensas, disponíveis ao capital, inacessíveis ao Direito. A partir da GJC, das teorias decoloniais do espaço e da economia política do extrativismo, examina-se como leis coloniais fundiárias e de recursos persistiram na forma jurídica moderna, criando “zonas de dualidade jurídica”, nas quais o mesmo Direito que gera o silêncio também contém, ainda que imperfeitamente, instrumentos de resistência. A análise comparativa revela que o silêncio jurídico e a violência espacial compartilham a mesma gramática em ambos os casos, enquanto a resistência assume formas espaciais e jurídicas singulares conforme as distintas trajetórias históricas locais. Conclui-se propondo uma arquitetura da justiça não mapeada: não o abandono da cartografia jurídica, mas sua reconstrução a partir de baixo, via práxis jurídica, contracartografia e saberes decoloniais.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"
+     },
+     "url": "https://doi.org/10.5380/rfdufpr.v71i1.103766",
+     "doi": "10.5380/rfdufpr.v71i1.103766",
+     "paginas": "e103766",
      "fuente": "Crossref"
     },
     {

@@ -1,7 +1,7 @@
 // Copia de revistas/2792-7601.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2792-7601.json"] = {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2792-7601",
@@ -40,10 +40,459 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2792-7601.json",
-  "ultimo_numero": "núm. 5 (2025)",
+  "ultimo_numero": "núm. 6 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "n6-2026",
+   "volumen": null,
+   "numero": "6",
+   "anio": 2026,
+   "fecha": "2026-11-30",
+   "etiqueta": "núm. 6 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.4995/anuari.2026.27802",
+     "titulo": "The architecture of measure",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Mark Wigley",
+       "orcid": "https://orcid.org/0009-0003-8942-479X"
+      }
+     ],
+     "resumen": "Architecture has for millennia beendefined as measure—a system for calibratingbodies, buildings, and cosmos—and this conditionhas intensified rather than diminished in the digitalage. Ancient structures synchronized human andcelestial geometries; today, sensor-laden buildingsand networked devices continuously monitorbodies, environments, and social life, makingeveryday existence forensic. Measurement is notapplied to spaces but forms them: humans inhabitmeasurement itself, and interconnected systems ofmetrics constitute an architecture in their own right,suspending buildings within other architectures. Alineage running from Protagoras and Plato throughVitruvius, Loos, Le Corbusier, and Fuller reveals how each transformation of architectural disciplineis tied to new concepts of measurement, fromclassical proportion to millimetric exactitude to realtime electronic feedback. Contemporary concernswith climate change, embodied energy, life-cyclecosts, and toxicity install new ethical regimes ofmeasurement, while surveillance and selfie cultureexpose measurement’s political stakes. The mostrelevant measure of architecture today may bemicrobial, as antibiotic-resistant bacteria pose anurgent threat. To reconsider measure is inevitablyarchitectural and political.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27802",
+     "doi": "10.4995/anuari.2026.27802",
+     "paginas": "18-27",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26899",
+     "titulo": "Post-extractivism: The pleasure of living",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Béatrice Mariolle",
+       "orcid": null
+      },
+      {
+       "nombre": "Philippe Outrequin",
+       "orcid": null
+      }
+     ],
+     "resumen": "The PRE-Vert project, an actionresearch initiative on the eco-renovation of miners’housing in northern France, proposes a postextractivist architecture grounded in the capacityof a territory and its inhabitants to face futurecrises. The starting point is the disconnect betweenEuropean and national environmental policies andthe reality of renovation, since extensive technicalretrofits fail to deliver the expected comfort andsustainability outcomes. PRE-Vert thereforedevelops a grid of 61 indicators (13 quantitativeand 48 qualitative) that assesses eco-renovationacross six dimensions—carbon, energy, circular economy, comfort, heritage, and local economy—and visualizes stakeholder commitments throughradar charts. Light, collaborative interventions—rawearth plasters, heated furniture, and hygrothermalcurtains, co-designed with residents—illustrate theapproach. These low-impact, low-cost solutionsimprove comfort, reduce energy consumption, andstrengthen neighborhood solidarity, while preservingbuilt heritage as an ecological asset.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26899",
+     "doi": "10.4995/anuari.2026.26899",
+     "paginas": "28-48",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26994",
+     "titulo": "Del patio sevillano al escenario contemporáneo",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Maria del Pilar Padilla Moreno",
+       "orcid": null
+      }
+     ],
+     "resumen": "El flamenco ha desarrollado una estrecha relación con los espacios que han acogido su práctica y evolución en la ciudad de Sevilla. La presencia histórica del pueblo gitano constituye el origen de este recorrido, marcado por los procesos de marginación y desplazamiento que han condicionado la relación entre flamenco, espacio y ciudad. Desde los patios de corral de Triana vinculados a la vida doméstica y comunitaria, hasta los cafés cantantes, tablaos, peñas, festivales y grandes producciones contemporáneas, la transformación de estos lugares ha acompañado el paso de una expresión espontánea y familiar a una manifestación cultural profesionalizada, comercial e institucionalizada. Los cambios en la escala, configuración y carácter de los espacios han transformado las relaciones entre interprete, público y entorno, modificando también las formas de experimentar y percibir el flamenco. La cartografía permite registrar esta evolución mediante la localización de los espacios vinculados a su desarrollo y la representación de los recorridos que articulan su memoria en la ciudad.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26994",
+     "doi": "10.4995/anuari.2026.26994",
+     "paginas": "50-76",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27634",
+     "titulo": "Stadia. The evolution and meanings of the measurement in sports architecture",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Davide Allegri",
+       "orcid": "https://orcid.org/0000-0003-3870-1059"
+      },
+      {
+       "nombre": "Silvia Battaglia",
+       "orcid": null
+      }
+     ],
+     "resumen": "In antiquity, the stadion was the unit ofmeasurement used to define the distances of theGreek Olympic Games. It was not standardisedbut varied slightly according to location and culturalcontext. The word stadium also derives from thisancient unit of measurement, although the termsubsequently came to refer to sports architecturemore generally, taking on various names over time(arena, bowl, dome, and so on) and encompassinga range of dimensions. It is, however, at thespatial and physical level that the scale of sports architecture has changed and evolved over time,progressively transforming its geometric andformal nature in favour of a broader and moreinclusive concept of public space: permeable andmultifunctional. This essay aims to describe thisevolution in the scale of sports architecture, aswell as the multiple social, cultural and symbolicmeanings embodied in the architectural conceptthat emerges from it.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27634",
+     "doi": "10.4995/anuari.2026.27634",
+     "paginas": "78-101",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26173",
+     "titulo": "Mesurar la màquina: criteri i selecció en processos generatius d’arquitectura",
+     "idioma_titulo": "ca",
+     "autores": [
+      {
+       "nombre": "Josep Eixerés Ros",
+       "orcid": "https://orcid.org/0009-0000-5402-0195"
+      }
+     ],
+     "resumen": "Aquest article sosté que la irrupció de la intel·ligència artificial generativa en arquitectura no modifica només els instruments del projecte, sinó també la seua estructura problemàtica. Quan la producció d’alternatives esdevé potencialment il·limitada, la qüestió central deixa de ser com produir per passar a ser com seleccionar. Davant d’aquest desplaçament, es proposa recuperar la noció de mesura com a pràctica crítica vinculada al judici, al límit i al discerniment. Mitjançant un marc teòric i un cas d’estudi basat en l’ús de Midjourney, l’article mostra que la crisi del criteri no prové tant de la generació de resultats absurds com de la proliferació d’alternatives igualment plausibles. La conclusió és que la rellevància crítica de l’arquitectura en l’era de la intel·ligència artificial dependrà menys de la capacitat de generar més opcions que de la capacitat d’explicitar els criteris que en fan possible la selecció.",
+     "idioma_resumen": "ca",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26173",
+     "doi": "10.4995/anuari.2026.26173",
+     "paginas": "102-124",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26421",
+     "titulo": "Regeneración holística de edificios en barriadas sociales",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Bruno Foncueva Alba",
+       "orcid": null
+      },
+      {
+       "nombre": "Beatriz Zapico Blanco",
+       "orcid": "https://orcid.org/0000-0002-1136-7305"
+      }
+     ],
+     "resumen": "Este artículo aborda uno de los retos contemporáneos de nuestras ciudades: la necesidad de regenerar el parque residencial obsoleto mediante intervenciones sostenibles evitando demoliciones innecesarias. El estudio se centra en la vulnerabilidad sísmica, las deficiencias energéticas, la accesibilidad y la obsolescencia habitacional de las barriadas sociales andaluzas, tomando como caso piloto edificaciones de Huelva construidas entre 1950 y 1975. Para dar respuesta a este escenario, se desarrolla un catálogo de soluciones constructivas. Si bien el diagnóstico inicial abarca todas las problemáticas mencionadas, con el fin de garantizar la viabilidad y operatividad de la herramienta, el catálogo evalúa exclusivamente las intervenciones de carácter sísmico y energético, estableciendo las mejoras de accesibilidad y habitabilidad como futuras líneas de investigación. Mediante un diagnóstico técnico exhaustivo, las distintas intervenciones recopiladas se evalúan a través de una matriz de nueve criterios objetivos. La principal aportación de esta investigación reside en su utilidad práctica, para asegurar su aplicabilidad profesional, el catálogo evalúa la viabilidad de cada técnica en diez escenarios representativos de la práctica real. A partir de ello, se proponen combinaciones integrales óptimas adaptadas a contextos de alto y bajo presupuesto, aportando una herramienta de diseño estructurada que facilita la toma de decisiones para acometer una rehabilitación arquitectónica profunda, segura y eficiente.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26421",
+     "doi": "10.4995/anuari.2026.26421",
+     "paginas": "126-146",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26126",
+     "titulo": "The golden rectangle as tacit knowledge: visual cognition and architectural space",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Salvatore Rugino",
+       "orcid": null
+      }
+     ],
+     "resumen": "This study reinterprets the golden rectangle not as a proportional formula to be applied, but as a cultural and cognitive device that reveals how architecture negotiates between measure and indeterminacy. Re-reading the historical tradition through the lenses of neuroaesthetics, generative design, and recent studies on embodied cognition, this article proposes an innovative interpretation of the golden proportion as a field of tension between that which is measured and that which eludes measurement: between order and openness, rule and freedom, formal control and lived spatial quality. The text identifies three contemporary lines of inquiry — neuroarchitecture, parametric-generative design, and cultural critique of proportion — that redefine the problem of measure in architecture well beyond its mathematical scope.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26126",
+     "doi": "10.4995/anuari.2026.26126",
+     "paginas": "148-178",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26596",
+     "titulo": "From informality to form: Generative design methods for unplanned urban fabric in Durrës, Albania",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Valerio Perna",
+       "orcid": "https://orcid.org/0000-0002-8557-9765"
+      },
+      {
+       "nombre": "Gerjus Verjoni",
+       "orcid": null
+      },
+      {
+       "nombre": "Anisa Cenaj",
+       "orcid": null
+      }
+     ],
+     "resumen": "This study examines the integration and potential of Generative Design (GD) as a novel, transformative tool in urban planning, highlighting its ability to improve decision-making and create more optimized, sustainable urban environments. Through the analysis of key case studies focusing on smart cities and residential neighborhoods, the paper explores how computational tools can optimise and automate the design process while balancing complex objectives such as density, profitability, energy efficiency, and livability. The research employs a three-phase methodology. First, establishing a theoretical framework that distinguishes GD from related approaches including Parametric and Algorithmic Design. Second, analyzing Këneta, an informal settlement on the periphery of Durrës, through spatial, environmental, and social-urban investigations using Grasshopper, Ladybug, and DeCodingSpaces. Third, generating and evaluating design options via the CityGenerator plug-in and Galapagos engine, optimizing for accessibility, density, visibility, solar exposure, and connectivity.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26596",
+     "doi": "10.4995/anuari.2026.26596",
+     "paginas": "180-212",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26727",
+     "titulo": "El Model digital 3D-SIG para la conservación de la Muralla de la Macarena",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "María Aragón López",
+       "orcid": "https://orcid.org/0009-0003-3876-9237"
+      },
+      {
+       "nombre": "Cristina Soriano Cuesta",
+       "orcid": "https://orcid.org/0000-0002-1814-7401"
+      }
+     ],
+     "resumen": "Las construcciones históricas de tapial constituyen un importante patrimonio arquitectónico cuyo estudio y conservación requieren herramientas que permitan integrar información geométrica, constructiva y analítica. La Muralla de la Macarena corresponde a uno de los pocos tramos conservados de la antigua muralla de Sevilla y fue construida mediante tapial con hormigón ciclópeo compactado de tierra y cal. Las intervenciones realizadas a lo largo del tiempo han condicionado su estado de conservación. La presente investigación desarrolla un modelo digital 3D-SIG del sector 00_SEMU_A_3 de la Muralla de la Macarena con el objetivo de integrar información espacial y analítica que contribuya a su conservación preventiva. Como caso de aplicación, se realizó un análisis comparativo entre las muestras obtenidas de la muralla y estudios geotécnicos del entorno de Sevilla mediante un Sistema de Información Geográfica (SIG), identificando las posibles zonas de procedencia de la tierra utilizada en su construcción. Los resultados se materializan en un modelo digital 3D-SIG que reproduce la técnica constructiva, incorpora la localización de las muestras analizadas y permite visualizar y gestionar de forma integrada la información obtenida, constituyendo una herramienta de apoyo para la conservación preventiva y una base para un futuro gemelo digital.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26727",
+     "doi": "10.4995/anuari.2026.26727",
+     "paginas": "214-240",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26737",
+     "titulo": "Beyond measurement: A relational framework for lived urban quality",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Nooshin Esmaeili",
+       "orcid": "https://orcid.org/0000-0001-5555-2871"
+      },
+      {
+       "nombre": "Paniz Mousavi Samimi",
+       "orcid": "https://orcid.org/0000-0002-9332-1502"
+      },
+      {
+       "nombre": "Brian R. Sinclair",
+       "orcid": "https://orcid.org/0000-0001-9361-4199"
+      }
+     ],
+     "resumen": "This study examines how architecture, planning, and urban design can better account for dimensions of urban life that resist conventional measurement. It draws on qualitative material generated during a full-day transdisciplinary workshop involving sixty academics, practitioners, students, community representatives, and people contributing lived-experience perspectives. Facilitated roundtable discussions, keynote reflections, and collaborative exercises were documented by student rapporteurs using a standardized template. Five interconnected dimensions of lived urban quality emerged: sensory experience and atmosphere; care, dignity, and emotional well-being; belonging, connection, and relationality; memory, identity, and meaning; and delight, awe, and transcendence. Together, these dimensions form a relational framework in which urban quality is produced through relationships among people, place, culture, memory, and everyday experience.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26737",
+     "doi": "10.4995/anuari.2026.26737",
+     "paginas": "242-278",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27641",
+     "titulo": "From measurement to design. Environmental data, user perception and situated measure of Indoor Environmental Quality",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Eugenio Arbizzani",
+       "orcid": "https://orcid.org/0000-0002-5855-1847"
+      },
+      {
+       "nombre": "Mariangela Zagaria",
+       "orcid": "https://orcid.org/0009-0009-2262-1055"
+      }
+     ],
+     "resumen": "Conventional parameters—such as temperature, relative humidity, CO₂, VOCs, particulate matter, and energy consumption—often provide only partial representations of building–occupant–system interactions, particularly within certification frameworks where thresholds risk becoming ends in themselves. perception and situated measure of indoor environmental quality To bridge the gap between data acquisition and design decision-making, this paper introduces “contextual measurement”: interpreting environmental data alongside spatial-temporal conditions, outdoor climate, system operation, and occupants’ perceptions. This approach was experimentally tested across three tertiary-sector buildings through continuous environmental and energy monitoring combined with pre- and post-intervention occupant surveys. Results show a reduction in average pollutant concentrations, underscoring the value of integrating contextual data with user feedback.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27641",
+     "doi": "10.4995/anuari.2026.27641",
+     "paginas": "280-312",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26560",
+     "titulo": "Mujer encapsulada. El confinamiento espacial y temporal del trabajo doméstico en el ámbito digital",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "David García-Asenjo Llana",
+       "orcid": "https://orcid.org/0000-0003-3070-233X"
+      },
+      {
+       "nombre": "Jose María Echarte Ramos",
+       "orcid": "https://orcid.org/0000-0003-1774-7576"
+      }
+     ],
+     "resumen": "La cocina es uno de los espacios de la vivienda en los que la confluencia de factores técnicos, proyectuales, sociales, laborales y de género se hace más patente. Su evolución desde que a mediados del siglo XIX empezase a considerarse una estancia independiente ha sido constante. Es, al mismo tiempo, uno de los escenarios fundamentales de las labores de cuidado y del trabajo reproductivo lo que la convierte en el telón de fondo de movimientos de muy diversa índole y en el objetivo de agendas políticas que van más allá de las cuestiones higienistas que conformaron el debate disciplinar durante el siglo pasado. La cocina es pues un escenario y su caracterización espaciotemporal forma parte de las narrativas sociales. El presente texto investiga la representación de la cocina en el ámbito digital, a través de la proliferación de contenido asociado al movimiento tradwife. Se analizará el concepto de clase como herramienta de producción de proyecto y, en los términos de la cocinera María Nicolau, la cocina como marcador social y de clase y el control de su percepción como instrumento político.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26560",
+     "doi": "10.4995/anuari.2026.26560",
+     "paginas": "314-337",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27209",
+     "titulo": "Confort, llum i domesticitat en el Wasmuth Portfolio",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Carles Rosaleny Gamón",
+       "orcid": "https://orcid.org/0009-0003-3064-9214"
+      },
+      {
+       "nombre": "Marina Sender Contell",
+       "orcid": "https://orcid.org/0000-0001-5687-0791"
+      },
+      {
+       "nombre": "Marcel·lí Rosaleny-Gamón",
+       "orcid": "https://orcid.org/0009-0000-0722-2595"
+      }
+     ],
+     "resumen": "El Wasmuth Portfolio, publicat en 1910, constitueix un dels principals instruments de difusió de l’obra primerenca de l’estudi de Frank Lloyd Wright i una peça clau per a entendre la construcció gràfica de la seua arquitectura domèstica. Aquest article analitza les representacions interiors del conjunt atenent a la manera com organitzen i fan visibles determinades formes d’habitar. La continuïtat espacial, la centralitat de la llar de foc, la llum natural, la relació amb la natura, el mobiliari i els elements ornamentals participen en la definició d’una idea concreta de confort i domesticitat. Al mateix temps, aquestes escenes permeten observar com l’arquitectura regula les relacions entre cossos, objectes i espais, i com determinades jerarquies de gènere i classe poden quedar reforçades, atenuades o parcialment invisibilitzades en la seua representació. L’estudi planteja així el portafolis no només com un registre documental, sinó com una eina visual capaç de seleccionar, ordenar i establir gràficament una determinada mesura de la vida domèstica.",
+     "idioma_resumen": "ca",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27209",
+     "doi": "10.4995/anuari.2026.27209",
+     "paginas": "338-360",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26495",
+     "titulo": "The dataset as measure. Project archive, AI and generative design",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Alessandro Raffa",
+       "orcid": null
+      }
+     ],
+     "resumen": "This paper argues that the datasethas become a contemporary form of architecturalmeasure. If architectural measure has traditionallybeen associated with scale, proportion, module,standard and norm, the computational conditionrequires attention to a less visible but increasinglydecisive form of measurement: the selection,classification and formatting of architecturalknowledge as data. A dataset does not simplystore information. It delimits what can count asarchitectural knowledge, orders heterogeneoustraces into comparable relations, regulates what canbe retrieved or generated, and defines what remainsoutside computational visibility. In this sense, thedataset operates as both a technical instrumentand a cultural, political and aesthetic apparatus.The paper develops a genealogy from measure toproject archive, and from project archive to dataset,showing how architectural memory is transformedinto computational operability. Drawing on archivetheory, critical data studies, science and technologystudies, and recent research on architectural datapractices, it examines the dataset as a regime ofmeasure that acts through selection, metadata,classification, searchability, comparability andgenerativity. The article concludes by proposing acritical approach to computational measure -onethat shifts attention from AI-generated outputs to thearchival infrastructures that support them.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26495",
+     "doi": "10.4995/anuari.2026.26495",
+     "paginas": "362-396",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27055",
+     "titulo": "La raíz del problema: raíces, suelo y patrimonio religioso en Sevilla",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Silvia Ligenfert-Muñoz",
+       "orcid": null
+      },
+      {
+       "nombre": "Rocío Romero-Hernández",
+       "orcid": "https://orcid.org/0000-0002-3468-4055"
+      }
+     ],
+     "resumen": "La convivencia entre arbolado urbano y edificios religiosos de valor patrimonial suele evaluarse por la distancia entre árbol y edificación. Este artículo analiza esa relación en cuatro edificios religiosos de Sevilla desde la conservación preventiva, considerando conjuntamente vegetación, terreno y construcción. Se adapta la encuesta de Kew a una ficha de 21 campos aplicada a 26 ejemplares y se combinan observación de daños, mediciones in situ de pH, humedad, temperatura y luz, perfiles geotécnicos próximos, hipótesis de cimentación, secciones árbol-terreno-edificio y cartografía histórica. El 83 % de los ejemplares de sistemas radiculares agresivos se localizó a menos de 3 m de elementos construidos. Este resultado se interpreta como concentración de exposición y no como prueba de causalidad. La comparación entre casos muestra que la proximidad debe relacionarse con el tipo de sistema radicular, las características y humedad del terreno y la profundidad estimada de la cimentación. A partir de estas variables se propone una matriz cualitativa de cribado para orientar el análisis previo y favorecer una gestión preventiva compatible con la conservación del patrimonio religioso y el valor ambiental del arbolado urbano.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27055",
+     "doi": "10.4995/anuari.2026.27055",
+     "paginas": "398-422",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27904",
+     "titulo": "Stadtbaupuzzle: la mesura com a instrument de projecte en el disseny urbà",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Beatriz Alés-Gregori",
+       "orcid": "https://orcid.org/0009-0001-0955-5075"
+      }
+     ],
+     "resumen": "L’article analitza el concurs d’idees Stadtbaupuzzle (Berlín, 2020-2021), convocat per una empresa pública d’habitatge per a definir un model urbanístic traslladable a la perifèria berlinesa a partir d’una retícula de setze mòduls d’una hectàrea. La mesura s’hi entén no com un patró neutre, sinó com un acord que condiciona la forma urbana i el marge de decisió que queda als altres actors. A partir de la història de la metrologia de Witold Kula i del concepte alemany de Leitbild, el mòdul de 100x100m es llegeix en relació amb referents europeus de dimensions semblants: l’Eixample de Cerdà, el Pla Hobrecht, l’IBA 84/87, les Siedlungen d’entreguerres i l’escala del cos de Jan Gehl i Izaskun Chinchilla. Després es comparen les tretze propostes a escala de 400x400m i de 100x100m. L’anàlisi mostra que l’hectàrea decideix poc sobre la forma del barri: amb el mateix mòdul, els equips plantegen des d’illes tancades fins a peces aïllades. Les decisions compartides es prenen a l’escala del conjunt, comparable a la superilla de Barcelona, i la diferència principal entre propostes està en la gradació entre l’espai públic i el privat, l’aspecte més traslladable a altres emplaçaments.",
+     "idioma_resumen": "ca",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27904",
+     "doi": "10.4995/anuari.2026.27904",
+     "paginas": "424-445",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.27068",
+     "titulo": "El lugar del encuentro. Medida técnica y medida teórica, la residencia universitaria",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Rodolfo Martini",
+       "orcid": "https://orcid.org/0009-0003-6489-3258"
+      }
+     ],
+     "resumen": "La medida como concepto en arquitectura trasciende la definición de cantidad y se convierte en un dispositivo simbólico. En este contexto, la residencia universitaria representa una tipología arquitectónica ejemplar para probar la tensión entre la regla espacial de la celda habitable y la fluidez de las dinámicas relacionales dentro y fuera del edificio. Este artículo quiere detenerse en los múltiples roles que subyacen en el término “medida”, en relación con una obra arquitectónica. Investiga a través de la declinación de tres caracteres tipológicos: la morfología (y legibilidad de la obra); la forma (y el signo del umbral); la estructura (y la conexión entre lo mensurable y lo indeterminado). Profundiza en cómo el diseño de la residencia universitaria se configura el mismo como “medida de la cuidad”. A través del análisis crítico de casos estudios—incluidos los Collegi di Urbino de Giancarlo De Carlo y la Baker House de Alvar Aalto—surge un modelo en el que la medida actúa como herramienta de existencia, que modera y equilibra a la arquitectura, capaz de devolver un índice de habitabilidad de los espacios interiores y exteriores. La residencia universitaria se revela así como un microcosmos regulado por instancias tangibles e intangibles, y que a su vez regula los intercambios que tienen lugar en su contexto exterior. Es un lugar del encuentro que redefine las escalas de hospitalidad, densidad y convivencia social en el entorno, resaltando la capacidad del proyecto para generar orden y proporción urbana.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.27068",
+     "doi": "10.4995/anuari.2026.27068",
+     "paginas": "446-460",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4995/anuari.2026.26713",
+     "titulo": "Una, la El legado del Team 10 en el ámbito ibérico",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Juan Nicolás Cascales Barrio",
+       "orcid": null
+      },
+      {
+       "nombre": "Blanca Gavira Yélamo",
+       "orcid": null
+      },
+      {
+       "nombre": "Salvador Prieto Castro",
+       "orcid": null
+      }
+     ],
+     "resumen": "Este texto analiza la trascendencia del Team 10 en la península ibérica, explorando las críticas y propuestas del grupo hacia el funcionalismo abstracto de los CIAM para promover una arquitectura humanista, social y atenta al contexto paisajístico y cultural donde se inserta. A través de un enfoque comparativo y territorializado, el estudio investiga la diáspora conceptual de este grupo desplazando el foco de las figuras centrales los arquitectos ibéricos Fernando Távora y José Antonio Coderch, representantes locales en los CIAM. Ambos fundamentan sus propuestas en la integración de sus investigaciones sobre la arquitectura vernácula local y la actitud experimental característica de las vanguardias históricas, que el Team 10 pretende reactivar. Su arquitectura se despliega en confluencia con las metodologías, actitud y estrategias de los arquitectos británicos, holandeses y franceses del grupo apartándose de las lógicas formales y tectónicas más reconocibles del mismo, a la búsqueda de una arquitectura mediterránea. La cuidada atención a los usuarios y a las preexistencias, así como la relevancia de la de implantación, concebida como proceso de integración de constricciones, criterios y sistemas para elaborar conceptos arquitectónicos, requiere de unos tiempos y una ética que no encajan en las dinámicas aceleradas del mercado contemporáneo.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://doi.org/10.4995/anuari.2026.26713",
+     "doi": "10.4995/anuari.2026.26713",
+     "paginas": "462-483",
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "n5-2025",
    "volumen": null,
@@ -747,306 +1196,6 @@
      "url": "https://doi.org/10.4995/anuari.2024.22118",
      "doi": "10.4995/anuari.2024.22118",
      "paginas": "294-313",
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "n3-2023",
-   "volumen": null,
-   "numero": "3",
-   "anio": 2023,
-   "fecha": "2023-11-29",
-   "etiqueta": "núm. 3 (2023)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.4995/anuari.2023.20471",
-     "titulo": "Existential homelessness. Placeless and nostalgia in the age of mobility",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Juhani Pallasmaa",
-       "orcid": null
-      }
-     ],
-     "resumen": "Mobility is, of course, a huge subject matter extending from the movement cycles and patterns of the primordial human settlements of the world, the great expeditions and the European re-discovery of the world, to our characteristic bi-petal motion and horizontal gaze, and the mobility implied by countless human modes of livelihood, production and communication. This theme also contains matters such as our embodied mode of experiencing the world through constant motion, the fundamental human right of mobility as specified in the Declaration of Human Rights, and the significance of mobility for human interaction both on cross-cultural as well as social and intimate levels. The significance of human mobility also evokes essential ecological and ethical questions; we have already reached the very limits of unlimited and irresponsible mobility. We should not exclude the limitations in mobility caused by cultural conditions, gender, forced restrictions, economy, and physical incapabilities. I will, however, focus on the dimensions of mobility that are closest to my personal interests as an architect, cultural observer and frequent traveller: the notion and consequences of geographic mobility and, particularly, of motorized and increasingly accelerated movement that is one of the foundational phenomena of our concept and reality of modernity. I am intentionally going to valorize a very narrow strip of the spectrum of human mobility aware of the vastness of issues that I am excluding from my study.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20471",
-     "doi": "10.4995/anuari.2023.20471",
-     "paginas": "16-43",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20025",
-     "titulo": "Manuel: habitatge cooperatiu. Una experiència col·lectiva al voltant de les noves maneres d’habitar",
-     "idioma_titulo": "ca",
-     "autores": [
-      {
-       "nombre": "Aaron Jara Calabuig",
-       "orcid": "https://orcid.org/0000-0002-9509-063X"
-      },
-      {
-       "nombre": "Juan Villasante Claramonte",
-       "orcid": null
-      }
-     ],
-     "resumen": "La cooperativa d'habitatge en cessió d'ús és un model alternatiu que pretén garantir el dret a una llar digna i assequible, combatre l'especulació immobiliària i promoure la convivència i la gestió participativa dels immobles. Així mateix, defensa la necessitat d'implantar criteris de consum i modes de vida sostenibles, atenent alguns dels objectius i estratègies per al desenvolupament sostenible (ODS), definits per l'Organització de Nacions Unides. Seguint aquestes premisses, es planteja la creació d’una hipotètica cooperativa al municipi de Manuel (la Ribera Alta, València), en el marc dels Projectes Final de Carrera d’un grup d’estudiants del Màster Universitari en Arquitectura de la Universitat Politècnica de València. Els treballs acadèmics incorporen al seu programa les necessitats de la població i tracten de millorar la seua vida diària. Amb aquesta finalitat, s’ha mantingut contacte amb l’Ajuntament de Manuel durant el desenvolupament dels projectes i s’ha organitzat una exposició pública dels resultats en la localitat, assumint una tasca de divulgació dirigida als seus habitants i als de la resta de la comarca.",
-     "idioma_resumen": "ca",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20025",
-     "doi": "10.4995/anuari.2023.20025",
-     "paginas": "44-66",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.19653",
-     "titulo": "La ciudad como jardín. Elementos de una eutopía",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Paolo De Marco",
-       "orcid": "https://orcid.org/0000-0001-5131-2467"
-      }
-     ],
-     "resumen": "Desde los mitos antiguos hasta las metáforas religiosas, la historia de la civilización habla de numerosos jardines admirables por sus características físicas y valores simbólicos subyacentes. Estos jardines no son meros espacios de recreo, sino lugares de la vida humana en toda su complexidad, representando entonces la combinación ideal de ciudad y vegetación, hombre y naturaleza. En el siglo XX algunas investigaciones y proyectos han tratado de materializar alternativas a las ciudades actuales basadas - de diferentes maneras - en el antiguo ideal del jardín.Frente a la nueva emergencia de urbanización de la población mundial, recientes políticas urbanas demuestran posibles estrategias para cambiar el destino de la ciudad mediante la introducción de la naturaleza en el espacio publico. Además, a partir del estudio de algunas experiencias contemporáneas es posible reconocer huellas de un innovador enfoque orgánico al diseño, la posibilidad de una coherencia espacial y la interdependencia arquitectura-naturaleza necesaria para la construcción de un efectivo ecosistema. Un nuevo paradigma arquitectónico-urbano, una visión holística e interescalar que, finalmente, se enfrente a un horizonte realmente sostenible.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.19653",
-     "doi": "10.4995/anuari.2023.19653",
-     "paginas": "68-97",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.19982",
-     "titulo": "Mid-Century Modern Exhibition Halls of Brno Exhibition Centre and Their Renovation",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Lenka Štěpánková",
-       "orcid": "https://orcid.org/0000-0001-7758-206X"
-      }
-     ],
-     "resumen": "Pavilions Y, C, and Z of the Brno Exhibition Centre, dating from the post-war period, are considered important monuments of Mid-century modern architecture in Czechoslovakia. However, they exhibit a number of operational shortcomings due to the time of their construction and the very nature of exhibition architecture intended originally only for seasonal use. The question of their future renovation and adaptation to a more sustainable operation is discussed in the context of their previous construction development, taking into account the peculiarities of the legislative environment in the Czech Republic and the specifics of exhibition and trade fair operations.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.19982",
-     "doi": "10.4995/anuari.2023.19982",
-     "paginas": "98-123",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20132",
-     "titulo": "La cota cero como lugar de intercambio comunitario",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "David García-Asenjo Llana",
-       "orcid": "https://orcid.org/0000-0003-3070-233X"
-      }
-     ],
-     "resumen": "El modelo de ciudad heredado de los desarrollos urbanísticos de los años 90 y 2000 creó un espacio urbano en el que lo público y lo comunitario han dejado paso a lo individual y a lo privado. La baja densidad de los ensanches, los cambios en los hábitos de consumo y la digitalización de las relaciones personales y comerciales han provocado un progresivo abandono del espacio en planta baja de los edificios residenciales, con la consecuencia de la pérdida de lugares de relación en la cota cero de la ciudad. Frente a intervenciones que plantean una ocupación especulativa de esos locales convirtiéndolos en viviendas turísticas o apartamentos de pequeño tamaño, existen propuestas alternativas que buscan ampliar el espacio común e integrar dichos locales en una red colaborativa que recupere su uso colectivo. En una sociedad en la que es cada vez más lejano el uso común de los espacios públicos, en la que se desarticula lo comunitario al servicio de lo individual, es interesante recuperar espacios comunitarios para tejer nuevas redes de cuidados.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20132",
-     "doi": "10.4995/anuari.2023.20132",
-     "paginas": "124-149",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20478",
-     "titulo": "To Form or Not to Form: What (to) Form? An Unabridged List of Sustainables",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Isben Onen",
-       "orcid": null
-      }
-     ],
-     "resumen": "This compact scrutiny delves into the intricate and multifaceted relationship between architecture, human experience, and its surroundings. It places architecture within a transdisciplinary framework that extends far beyond the conventional boundaries of erecting physical structures. Instead, it encompasses a rich tapestry of philosophy, culture, history, and various intellectual domains. Architecture, as argued here, occupies a unique space that is simultaneously abstract and tangible. In this capacity, it serves as a catalyst for critical thinking and reflective exploration of what to sustain. At the heart of this discourse lies the concept of architectural form, which emerges as a central theme. Architectural form is portrayed as a dynamic and abstract entity, particularly in its nascent stages, where it plays a pivotal role as a proposal for the order and harmony inherent in the built environment.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20478",
-     "doi": "10.4995/anuari.2023.20478",
-     "paginas": "150-161",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.19984",
-     "titulo": "Hacia la rehabilitación de viviendas: demanda y necesidad social",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Víctor Fernández Mora",
-       "orcid": null
-      },
-      {
-       "nombre": "Ignacio J. Navarro Martínez",
-       "orcid": null
-      },
-      {
-       "nombre": "Víctor Yepes Piqueras",
-       "orcid": "https://orcid.org/0000-0001-5488-6001"
-      }
-     ],
-     "resumen": "El año 2008 se desencadenó una crisis económica mundial que hizo temblar los cimientos de la sociedad y produjo cambios en su visión. En España, esta crisis afectó con crudeza al sector inmobiliario, dejando miles de viviendas vacías. En la actualidad, aún quedan vestigios de esta herida en la sociedad: un parque de vivienda envejecido y la dificultad de acceso a la vivienda entre otros factores. Este contexto social sumado a la necesidad de trabajar para conseguir una manera de habitar más sostenible justifica una necesidad social que se está convirtiendo en una realidad. Rehabilitar vivienda en lugar de construir nueva. Un nuevo reto para la arquitectura en respuesta a la sociedad. Un nuevo reto para el que se están planteando diferentes soluciones.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.19984",
-     "doi": "10.4995/anuari.2023.19984",
-     "paginas": "162-187",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20146",
-     "titulo": "How can we contribute to solving the sustainability puzzle with bioclimatic architecture?",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Maria Coral Albelda-Estellés Ness",
-       "orcid": "https://orcid.org/0000-0002-1699-2775"
-      }
-     ],
-     "resumen": "Bioclimatic architecture enables a symbiotic relationship between people, nature and our built environment. By focusing on the integration of freely available natural forces and materials, it promotes energy and resource efficiency, in addition to comfort. We need to make our buildings more independent from active systems, to become more sustainable. Also, we need to consider their thermal safety in case of extreme climatic events or power outages. At last, we should not only aim for thermal comfort, but thermal delight, allowing for a more varied thermal landscaping in our buildings, to allow us to engage with our environment and awaken our senses.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20146",
-     "doi": "10.4995/anuari.2023.20146",
-     "paginas": "188-204",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20310",
-     "titulo": "Cabanyal. Año 0. Estrategias de futuro",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Alejandro Chust Silla",
-       "orcid": null
-      }
-     ],
-     "resumen": "El Cabanyal ha iniciado una nueva etapa con la aprobación del tal ansiado Plan Especial Cabanyal-Canyamelar (PEC) el pasado 24 de mayo. Este plan viene a sustituir al anterior Plan Especial de Protección y Reforma Interior del Cabanyal-Canyamelar (PEPRI). Su principal objetivo consiste en la promulgación de un nuevo régimen urbanístico centrado en la regeneración y mejora urbana de todo el ámbito contenido en el mismo. El plan también establece unos indicadores que sirven para una mejor comprensión de la estructura urbana actual del Cabanyal. Al igual que la arquitectura modernista popular se constituyó como un reflejo de las formas de vida o costumbres de los habitantes del Cabanyal, las nuevas construcciones que se están llevando a cabo en el distrito marítimo deben ser capaces de influir, canalizar y transmitir los valores o modos de vivir de una determinada sociedad o de un tiempo concreto para las futuras generaciones. Por ello los valores asumidos han de regirse por patrones de calidad, habitabilidad o sostenibilidad medioambiental.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20310",
-     "doi": "10.4995/anuari.2023.20310",
-     "paginas": "206-216",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20118",
-     "titulo": "What Coast: resort or resource?",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Susana Lobo",
-       "orcid": "https://orcid.org/0000-0002-9077-0142"
-      }
-     ],
-     "resumen": "Between land and sea, the coast is one of the most extraordinary and unique habitats occupied by man. On this threshold, dune landscapes are particular sensitive environments, in constant movement and transformation. Conservation measures have been implemented to regulate intervention on such sites, mainly concerning the safeguarding of primary dunes, but little consideration has been given to the in-depth structure of these ecosystems. With the pressure of seaside tourism development, the remaining untouched dune areas are facing serious threat. In Portugal, many have recently lost their classification as part of the National Ecologic Reserve (REN), since 2006 defined by proposal of each municipality. Grândola, in the district of Setúbal, is at the center of present environmental concerns, with 7 new mega luxury resorts predicted for the Tróia Peninsula and Comporta’s seafront, 4 of them partially on primary dune and 4 comprising the construction of extensive golf courses. Towards the United Nations 2030 Sustainable Development Goals (SDGs), the focus should be on protecting the existing biodiversity, as part of the Natura 2000 network, and promoting the balanced use of local natural resources, in particular in an area of severe water shortage. That is the true luxury: to foster resource, not resorts.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20118",
-     "doi": "10.4995/anuari.2023.20118",
-     "paginas": "218-233",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20056",
-     "titulo": "Design urban climate-resilience with Nature-Based Solutions and Green Infrastructures. Challenges, issues, and best practices for neighborhood-scale regeneration",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "Alessandro Raffa",
-       "orcid": null
-      }
-     ],
-     "resumen": "Climate change poses unprecedented challenges to urban environments, mostly affecting already vulnerable communities and ecosystems. While Climate Action (13th Sustainable Development Goal) still tends to focus on economic shifts and technological fixes, urban design and planning can play a crucial role in climate adaptation processes, enhancing socio-ecological resilience, while improving inclusivity, livability, wellbeing for all, opening to sustainable development scenarios. By focusing on nature-based solutions (NBS) and green infrastructure (GI), the contribution, which is part of an ongoing research, aims at identifying issues, challenges, and best practices to operationalize climate resilient adaptation through urban nature design and planning process and actions for neighborhood scale’s regeneration. Through a qualitative methodology, three neighborhood case studies, recognized as best practices, will be compared in order to understand, issue and procedures related to the implementation of climate NBS and GI inside urban regeneration design and planning process.eworks towards equitable and livable urban futures.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20056",
-     "doi": "10.4995/anuari.2023.20056",
-     "paginas": "234-266",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.20297",
-     "titulo": "Sostenibilidad y territorio. Una lectura según las categorías vitruvianas",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Luigi Savio Margagliotta",
-       "orcid": null
-      }
-     ],
-     "resumen": "En arquitectura, el concepto de sostenibilidad a la gran dimensión se expresa en los criterios de organización y gestión del territorio y se refiere al uso del suelo y a sus recursos, a la preservación del patrimonio histórico, paisajístico y natural, al control del sistema hidrogeológico, a las estrategias de desarrollo productivo, cultural y económico. Estas cuestiones, que regulan la ubicación, la construcción y la transformación de enteros asentamientos, infraestructuras, equipamientos y reservas medioambientales, pueden ser controladas desde el acto compositivo, con un enfoque cuidadoso tanto en el plano de la forma cuanto en referencia al espacio y al medioambiente que se modifican. A través de la descomposición de los procesos sintáctico-proyectuales de una serie de proyectos contemporáneos, es posible deducir dentro de ellos la aplicación de las seis categorías vitruvianas que, tendiendo a la optimización del esfuerzo proyectual, se revelan como fundamentos operativos que contienen intrínsecamente los principios auténticos de la sostenibilidad. De hecho, un “componer bien” es un “componer sostenible”, en todas las escalas del construir, ya que engloba en propios gestos también cuestiones de carácter medioambiental, relativas a la economía de los recursos y del espacio y de sus procesos de uso y de modificación.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.20297",
-     "doi": "10.4995/anuari.2023.20297",
-     "paginas": "268-298",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.4995/anuari.2023.19632",
-     "titulo": "Un centro formativo para una “nueva sociedad”: la consideración social en la arquitectura de la Universidad Laboral de Cheste",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Fernando Usó Martín",
-       "orcid": null
-      },
-      {
-       "nombre": "María Teresa Palomares Figueres",
-       "orcid": null
-      }
-     ],
-     "resumen": "Bajo la premisa de transformar la sociedad a través de la política educativa, el franquismo implementó a partir de 1955 un programa socioeducativo para jóvenes de clase obrera que trataba de impulsar la maltrecha economía nacional con una mejor cualificación de la mano de obra para la incipiente industria. En este contexto, entre 1967 y 1969 un accidentado paraje rural se transformaría en una pequeña ciudad docente de más de 5.000 habitantes con la peculiaridad que sus habitantes serían adolescentes de entre 11 y 14 años provenientes de todo el territorio nacional y que residirían en el inmenso complejo educativo en régimen de internado. Una población que, además, desarrollaría todas sus actividades cotidianas de forma simultánea y sincronizada. Fernando Moreno Barberá afrontaría el diseño de la Universidad Laboral de Cheste desde la empatía con el alumno, previendo e incluso provocando determinadas reacciones psicológicas que garantizaran el buen funcionamiento del complejo docente y el bienestar de sus habitantes. Esta contribución aborda las particularidades del diseño sensible del arquitecto en todas sus escalas, desde la implantación paisajista, urbana y arquitectónica, hasta el diseño interior, de mobiliario o gráfico, que siempre tendrá al joven usuario como protagonista de las inquietudes proyectuales.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://doi.org/10.4995/anuari.2023.19632",
-     "doi": "10.4995/anuari.2023.19632",
-     "paginas": "300-319",
      "fuente": "Crossref"
     }
    ]

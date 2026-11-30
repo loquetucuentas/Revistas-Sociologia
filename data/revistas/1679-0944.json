@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "es_prueba": false,
  "revista": {
   "id": "1679-0944",
@@ -47,7 +47,7 @@
    "volumen": "19",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-11-19",
+   "fecha": "2026-11-26",
    "etiqueta": "Vol. 19 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -82,6 +82,28 @@
      "licencia": null,
      "url": "https://doi.org/10.18830/1679-09442026v19e59085-en",
      "doi": "10.18830/1679-09442026v19e59085-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e61361-en",
+     "titulo": "Aquatic dwelling: the trajectory of floating housing in the Metropolitan Region of Manaus",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Airton Fonseca Barreira",
+       "orcid": "https://orcid.org/0009-0003-1878-910X"
+      },
+      {
+       "nombre": "Marcos Paulo Cereto",
+       "orcid": "https://orcid.org/0000-0002-2320-5741"
+      }
+     ],
+     "resumen": "The article examines the historical trajectory of floating dwellings in the metropolitan region of Manaus, emphasizing the relationship between building techniques, forms of occupation, and socioterritorial continuities. The study covers early riverine configurations associated with the rubber boom and the contemporary transformations that reframe floating structures as leisure facilities. The methodology combines bibliographic review, visual analysis, and interpretation of historical documents, articulating concepts of Amazonian dwelling, production of space, and adaptation to water dynamics. The analysis spans from the late nineteenth century to the present, with special attention to the former Floating City, the Catalão community, and contemporary floating structures in Manaus. The study concludes that floating habitation constitutes a technical and cultural repertoire essential for understanding Amazonian ways of life and offers relevant insights for developing urban and environmental policies suited to the regional context.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e61361-en",
+     "doi": "10.18830/1679-09442026v19e61361-en",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -739,6 +761,31 @@
      "url": "https://doi.org/10.18830/1679-09442026v19e61356",
      "doi": "10.18830/1679-09442026v19e61356",
      "paginas": "e61356",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e61361",
+     "titulo": "O habitar aquático",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Airton Fonseca Barreira",
+       "orcid": "https://orcid.org/0009-0003-1878-910X"
+      },
+      {
+       "nombre": "Marcos Paulo Cereto",
+       "orcid": "https://orcid.org/0000-0002-2320-5741"
+      }
+     ],
+     "resumen": "The article examines the historical trajectory of floating dwellings in the metropolitan region of Manaus, emphasizing the relationship between building techniques, forms of occupation, and socioterritorial continuities. The study covers early riverine configurations associated with the rubber boom and the contemporary transformations that reframe floating structures as leisure facilities. The methodology combines bibliographic review, visual analysis, and interpretation of historical documents, articulating concepts of Amazonian dwelling, production of space, and adaptation to water dynamics. The analysis spans from the late nineteenth century to the present, with special attention to the former Floating City, the Catalão community, and contemporary floating structures in Manaus. The study concludes that floating habitation constitutes a technical and cultural repertoire essential for understanding Amazonian ways of life and offers relevant insights for developing urban and environmental policies suited to the regional context.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e61361",
+     "doi": "10.18830/1679-09442026v19e61361",
+     "paginas": "e61361",
      "fuente": "Crossref"
     },
     {

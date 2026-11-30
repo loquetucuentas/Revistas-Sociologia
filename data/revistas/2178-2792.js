@@ -1,7 +1,7 @@
 // Copia de revistas/2178-2792.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2178-2792.json"] = {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2178-2792",
@@ -49,7 +49,7 @@
    "volumen": "19",
    "numero": "3",
    "anio": 2026,
-   "fecha": "2026-11-17",
+   "fecha": "2026-11-26",
    "etiqueta": "Vol. 19, núm. 3 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -72,6 +72,35 @@
      "url": "https://doi.org/10.4322/dilemas.v19.n3.67354",
      "doi": "10.4322/dilemas.v19.n3.67354",
      "paginas": "e67354",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67401",
+     "titulo": "“A cada trinta minutos”: Suicídio de agricultores na Índia",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Frédéric Vandenberghe",
+       "orcid": "https://orcid.org/0000-0003-0614-8420"
+      },
+      {
+       "nombre": "Palash Gughane",
+       "orcid": "https://orcid.org/0009-0003-6398-2793"
+      },
+      {
+       "nombre": "Cynthia Xavier de Carvalho",
+       "orcid": "https://orcid.org/0000-0003-4449-8616"
+      }
+     ],
+     "resumen": "Este artigo aborda a problemática dos suicídios entre agricultores na Índia, uma questão que persiste há mais de 30 anos. A pesquisa foi realizada em 2024, no distrito de Yavatmal, no estado de Maharashtra, região produtora de algodão do país e epicentro do problema. Definimos “sofrimento agrário” como uma questão social em que o sofrimento social e o individual se entrelaçam. Este estudo combina teoria social, história rural e pesquisa etnográfica. Revelamos os fatores sociais, econômicos e ecológicos que contribuem para essa crise e demonstramos como esses fatores formam uma síndrome complexa.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67401",
+     "doi": "10.4322/dilemas.v19.n3.67401",
+     "paginas": "e67401",
      "fuente": "Crossref"
     },
     {
@@ -104,6 +133,64 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.4322/dilemas.v19.n3.67653",
+     "titulo": "“Muito duído”: estudo de caso de adolescente – mãe cumprindo medida de internação",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Lidiane Moreira Gomes",
+       "orcid": "https://orcid.org/0000-0002-1211-043X"
+      },
+      {
+       "nombre": "Liana Fortunato Costa",
+       "orcid": "https://orcid.org/0000-0002-7473-1362"
+      }
+     ],
+     "resumen": "Trata-se de estudo de caso, com o objetivo de investigar o significado da maternidade e o vínculo afetivo entre adolescentes mães e seus filhos em cumprimento de medida socioeducativa de privação de liberdade. A participante é uma ex-interna, entrevistada de modo virtual. A discussão foi construída em três eixos: história de vida ou história de desproteção?; ser mãe, adolescente e privada de liberdade: “Duído demais!”; “Saí da instituição, mas a instituição ainda não saiu de mim”. As narrativas são de sofrimento, desproteção, abandono, conflitos familiares e, o mais significativo, a vitimização da menina-mulher-mãe não reconhecida como violência.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67653",
+     "doi": "10.4322/dilemas.v19.n3.67653",
+     "paginas": "e67653",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67836",
+     "titulo": "Dinâmica da criminalidade no Distrito Federal: uma análise evolutiva à luz de indicadores socioeconômicos",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Fernanda Antunes Tofani Lopes",
+       "orcid": "https://orcid.org/0009-0000-1521-6726"
+      },
+      {
+       "nombre": "Celso Vila Nova de Souza",
+       "orcid": "https://orcid.org/0000-0003-3623-9251"
+      },
+      {
+       "nombre": "Emilson Silva",
+       "orcid": "https://orcid.org/0000-0003-0230-9485"
+      },
+      {
+       "nombre": "Andrea Felippe Cabello",
+       "orcid": "https://orcid.org/0000-0003-1489-0676"
+      }
+     ],
+     "resumen": "Este estudo investiga os índices de criminalidade nas 33 Regiões Administrativas do Distrito Federal entre 2011 e 2021, correlacionando-os a fatores socioeconômicos e demográficos. Dados da Pesquisa Distrital por Amostra de Domicílios foram organizados em painel e analisados em conjunto com as taxas de Crimes Violentos Letais Intencionais da Polícia Civil do DF. Regressões lineares indicaram que renda, escolaridade, desocupação e densidade demográfica relacionam-se à redução da criminalidade, enquanto desigualdade e população jovem associam-se ao aumento das taxas criminais.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67836",
+     "doi": "10.4322/dilemas.v19.n3.67836",
+     "paginas": "e67836",
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.4322/dilemas.v19.n3.67904",
      "titulo": "Romper el pendulo: una propuesta para el analisis del cambio penal",
      "idioma_titulo": null,
@@ -122,6 +209,27 @@
      "url": "https://doi.org/10.4322/dilemas.v19.n3.67904",
      "doi": "10.4322/dilemas.v19.n3.67904",
      "paginas": "e67904",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67977",
+     "titulo": "Security and Control: The Role of Tactical Intervention Groups in Brazilian Prisons",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "João Vitor Rodrigues Loureiro",
+       "orcid": "https://orcid.org/0000-0001-9731-9728"
+      }
+     ],
+     "resumen": "Segurança e Controle: O papel dos Grupos de Intervenção Tática nas Prisões Brasileiras A crescente atuação dos Grupos de Intervenção Tática (GITs) nas prisões brasileiras suscita debates sobre sua organização, práticas e impactos na segurança e nos direitos humanos. Com base em levantamento nacional do CNDH em 12 estados, o estudo analisa estrutura, recrutamento, treinamento, estratégias de intervenção e mecanismos de controle. Os resultados apontam fortes desigualdades normativas, falhas nos registros e fragilidades na fiscalização, evidenciando a necessidade de padronização, maior responsabilização e formação em direitos humanos.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67977",
+     "doi": "10.4322/dilemas.v19.n3.67977",
+     "paginas": "e67977",
      "fuente": "Crossref"
     },
     {

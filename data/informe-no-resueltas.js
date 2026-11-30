@@ -1,7 +1,7 @@
 // Copia de informe-no-resueltas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["informe-no-resueltas.json"] = {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "total": 2,
  "revistas": [
   {

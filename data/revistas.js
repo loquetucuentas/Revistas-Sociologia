@@ -1,7 +1,7 @@
 // Copia de revistas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas.json"] = {
  "version": 1,
- "generado": "2026-11-23T14:41:11+00:00",
+ "generado": "2026-11-30T15:29:27+00:00",
  "es_prueba": false,
  "fuentes": [
   "DOAJ",
@@ -123,7 +123,7 @@
    "descripcion": null,
    "fuente_ficha": "DOAJ",
    "archivo": "revistas/2792-7601.json",
-   "ultimo_numero": "núm. 5 (2025)",
+   "ultimo_numero": "núm. 6 (2026)",
    "fuente_numeros": "Crossref"
   },
   {
