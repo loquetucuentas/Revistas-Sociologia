@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2236-7284",
@@ -51,7 +51,7 @@
    "volumen": "71",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-11-19",
+   "fecha": "2026-12-01",
    "etiqueta": "Vol. 71 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -359,6 +359,27 @@
      "url": "https://doi.org/10.5380/rfdufpr.v71i1.104861",
      "doi": "10.5380/rfdufpr.v71i1.104861",
      "paginas": "e104861",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.5380/rfdufpr.v71i1.104940",
+     "titulo": "Passos envelhecidos na mobilidade da cidade",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Felipe Roboam Vázquez Palacios",
+       "orcid": "https://orcid.org/0000-0003-3895-6887"
+      }
+     ],
+     "resumen": "Este artigo explora como as pessoas idosas vivenciam a mobilidade ao caminhar em Xalapa, Veracruz, México, uma cidade caracterizada por ruas íngremes e calçadas em mau estado. Adotou-se uma abordagem etnográfica para estudar as dificuldades que enfrentam ao se deslocar, considerando as limitações físicas de seus corpos, mas também as estratégias que desenvolvem para lidar com os obstáculos do entorno. Foram realizados entrevistas e acompanhamentos nos percursos de sete pessoas com idades entre 60 e 71 anos por meio da metodologia go-along, documentando suas rotinas, os problemas para se locomover e suas formas de adaptação. Os resultados mostram que a mobilidade é fundamental para suas atividades cotidianas, mas frequentemente é dificultada por calçadas quebradas, ladeiras exaustivas, transporte público inacessível e medo da insegurança. Essas barreiras refletem uma cidade que não foi projetada para todas as pessoas, o que convida a repensar as políticas públicas voltadas às pessoas idosas, sobretudo em um contexto em que é cada vez mais frequente vê-las caminhando pelas ruas.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/deed.pt-br"
+     },
+     "url": "https://doi.org/10.5380/rfdufpr.v71i1.104940",
+     "doi": "10.5380/rfdufpr.v71i1.104940",
+     "paginas": "e104940",
      "fuente": "Crossref"
     },
     {

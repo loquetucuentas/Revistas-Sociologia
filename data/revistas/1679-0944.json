@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "1679-0944",
@@ -47,7 +47,7 @@
    "volumen": "19",
    "numero": null,
    "anio": 2026,
-   "fecha": "2026-11-26",
+   "fecha": "2026-12-06",
    "etiqueta": "Vol. 19 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -104,6 +104,40 @@
      "licencia": null,
      "url": "https://doi.org/10.18830/1679-09442026v19e61361-en",
      "doi": "10.18830/1679-09442026v19e61361-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e61311-en",
+     "titulo": "Archaeology of the industrial railway landscape: the trajectory of the Archaeology Unit of the Railway Memory Project",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "David Lugli Turtera Pereira",
+       "orcid": "https://orcid.org/0000-0002-1388-623X"
+      },
+      {
+       "nombre": "Naiara Cristine Spiller",
+       "orcid": "https://orcid.org/0000-0003-3639-2440"
+      },
+      {
+       "nombre": "Thaynara de Souza Martins",
+       "orcid": "https://orcid.org/0009-0005-3248-2571"
+      },
+      {
+       "nombre": "Bruna Helena Santos",
+       "orcid": "https://orcid.org/0009-0009-0344-9421"
+      },
+      {
+       "nombre": "Eduardo Romero de Oliveira",
+       "orcid": "https://orcid.org/0000-0002-1287-4798"
+      }
+     ],
+     "resumen": "This article presents the trajectory of the Archaeology Unit of the Railway Memory Project, which investigates the industrial railway landscape of São Paulo through the materiality and construction techniques of former workshops of the Companhia Paulista de Estradas de Ferro (CPEF) and the São Paulo Railway (SPR). Grounded in approaches from archaeology of architecture, industrial archaeology, and archaeometry, the study combines detailed field surveys—including technical recording of buildings and the collection of material fragments—with laboratory analyses using Scanning Electron Microscopy coupled with Energy-Dispersive X-ray Spectroscopy (SEM-EDS). These analyses enable the characterization of the physicochemical composition of bricks and mortars, the identification of raw material sources, and the understanding of the operational chains that sustained railway production. The research demonstrates how the intersection of direct observation of structures and microscale analyses reveals relationships between technique, environment, and society. In this way, the Archaeology Unit proposes an integrated archaeology of the industrial landscape, in which the brick becomes a mediator of historical and technological processes, shedding light on the formation of the São Paulo railway landscape between the late nineteenth and early twentieth centuries.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e61311-en",
+     "doi": "10.18830/1679-09442026v19e61311-en",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -212,6 +246,117 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.18830/1679-09442026v19e58167-en",
+     "titulo": "Implementation of BIM for design, management, construction, and operation of plumbing systems: an integrative literature review",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Pedro José de Freitas Lazzarini",
+       "orcid": "https://orcid.org/0000-0002-7008-7012"
+      },
+      {
+       "nombre": "Túlio Márcio de Salles Tibúrcio",
+       "orcid": "https://orcid.org/0000-0002-2875-4061"
+      },
+      {
+       "nombre": "Kléos Magalhães Lenz César Junior",
+       "orcid": "https://orcid.org/0000-0003-4779-4226"
+      }
+     ],
+     "resumen": "The increasing complexity of buildings, specific user requirements, and the establishment of regulations for the development of plumbing systems necessitate new approaches in civil construction for the design, construction, and operation phases. Building Information Modeling (BIM) approaches present an alternative for improving the desempenho of plumbing systems throughout the life cycle of construction projects. This study conducted an Integrative Literature Review and a Bibliometric Analysis to understand how BIM has been integrated into these systems to enhance quality in specific activities over the past five years. The results indicated that, during the design phase, activities such as modeling, sizing, and clash detection among elements are addressed with greater frequency. For the integration of BIM in advanced stages of the life cycle, the analyzed works sought strategies for developing BIM models of existing constructions. This study contributes to the understanding of current practices and applications of BIM, highlighting its relevance in improving the quality of plumbing systems in civil construction.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e58167-en",
+     "doi": "10.18830/1679-09442026v19e58167-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59176-en",
+     "titulo": "Landscape, gender and silences: a critical rereading of modernism in Parque do Flamengo",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Marina Belloli Pedroso",
+       "orcid": "https://orcid.org/0009-0007-3149-6415"
+      },
+      {
+       "nombre": "Ana Elisa Moraes Souto",
+       "orcid": "https://orcid.org/0000-0002-4486-4324"
+      }
+     ],
+     "resumen": "Inaugurated in 1965, Flamengo Park stands as one of the most significant urban interventions of the twentieth century in Rio de Janeiro, integrating landscape design, road infrastructure, and public facilities under the principles of the Carioca School of Modern Architecture. Coordinated by Maria Carlota de Macedo Soares, the park became a symbol of urban modernization. Still, traditional analyses have often overlooked Carlota’s role and erased interpretations connected to women's experiences in the city. This article proposes a critical rereading of the park through the lens of gender studies in urbanism, addressing silences in modernist narratives and discussing the link between modern infrastructure and care. The analysis combines bibliographic review and documentary research, structured in five parts: historical context, technical description of the park, gender erasures, a reading through feminist urbanism, and final considerations. The findings suggest that, although conceived within a technocratic logic, the park presents features that support its reinterpretation as a sensitive and inclusive space, such as the diversity of uses and appreciation of the landscape. This rereading helps expand the critical repertoire on Brazilian modernism and offers a foundation for future urban projects committed to spatial justice and gender equity.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e59176-en",
+     "doi": "10.18830/1679-09442026v19e59176-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59139",
+     "titulo": "Planejamento e resistência no limiar da luta por moradia",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Stelme Girão de Souza",
+       "orcid": "https://orcid.org/0009-0002-9136-8072"
+      },
+      {
+       "nombre": "Carolina Jorge Teixeira Guimarães",
+       "orcid": "https://orcid.org/0000-0003-0038-5169"
+      },
+      {
+       "nombre": "Vinícius Saraiva Barretto",
+       "orcid": "https://orcid.org/0009-0002-4851-8223"
+      },
+      {
+       "nombre": "Clarissa Figueiredo Sampaio Freitas",
+       "orcid": "https://orcid.org/0000-0001-9268-5745"
+      }
+     ],
+     "resumen": "Urban occupations represent a response to the historical denial of the right to housing and the absence of effective housing policies. In contexts of conflicts, urban planning ceases to be a field of consensus and becomes an arena of disputes in which different actors – the state, social movements, and technical advisory teams – strain their respective positions. This article presents a critical reflection based on an experience of assessoria téncnica popular carried out with the Nova Conquista and Esperança de um Lar occupations, in the Metropolitan Region of Fortaleza, investigating the boundaries among the social actors involved in urban planning within a context of conflict. It adopts an action-research approach, considering the direct role of the technical team in producing materials and strategies for territorial resistance. The results indicate that, while the state alternates between silencing, cooptation, and negotiation, assessorias técnicas act as mediators, articulating technical knowledge and political mobilization. The advisory work contributes to urbanistic and political gains for the dwellers, although it remains strained between real possibilities for transformation and the challenges imposed by the dynamics of the conflict.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e59139",
+     "doi": "10.18830/1679-09442026v19e59139",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59139-en",
+     "titulo": "Planning and resistance on the threshold of the struggle for housing: assessoria técnica popular in the context of conflict in the Metropolitan Region of Fortaleza",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Stelme Girão de Souza",
+       "orcid": "https://orcid.org/0009-0002-9136-8072"
+      },
+      {
+       "nombre": "Carolina Jorge Teixeira Guimarães",
+       "orcid": "https://orcid.org/0000-0003-0038-5169"
+      },
+      {
+       "nombre": "Vinícius Saraiva Barretto",
+       "orcid": "https://orcid.org/0009-0002-4851-8223"
+      },
+      {
+       "nombre": "Clarissa Figueiredo Sampaio Clarissa Figueiredo Sampaio Freitas",
+       "orcid": "https://orcid.org/0000-0001-9268-5745"
+      }
+     ],
+     "resumen": "Urban occupations represent a response to the historical denial of the right to housing and the absence of effective housing policies. In contexts of conflicts, urban planning ceases to be a field of consensus and becomes an arena of disputes in which different actors – the state, social movements, and technical advisory teams – strain their respective positions. This article presents a critical reflection based on an experience of assessoria téncnica popular carried out with the Nova Conquista and Esperança de um Lar occupations, in the Metropolitan Region of Fortaleza, investigating the boundaries among the social actors involved in urban planning within a context of conflict. It adopts an action-research approach, considering the direct role of the technical team in producing materials and strategies for territorial resistance. The results indicate that, while the state alternates between silencing, cooptation, and negotiation, assessorias técnicas act as mediators, articulating technical knowledge and political mobilization. The advisory work contributes to urbanistic and political gains for the dwellers, although it remains strained between real possibilities for transformation and the challenges imposed by the dynamics of the conflict.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e59139-en",
+     "doi": "10.18830/1679-09442026v19e59139-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.18830/1679-09442026v19e62047-en",
      "titulo": "Private property and housing: genesis and sedimentation of proprietary subjectivation in Brazil (1930-1964)",
      "idioma_titulo": "en",
@@ -230,6 +375,28 @@
      "licencia": null,
      "url": "https://doi.org/10.18830/1679-09442026v19e62047-en",
      "doi": "10.18830/1679-09442026v19e62047-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442022026v19e61698-en",
+     "titulo": "Rafael Iglesia: strange(a)tectonic(a)rchitecture",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Suelen Camerin",
+       "orcid": "https://orcid.org/0000-0002-4598-1354"
+      },
+      {
+       "nombre": "Carlos Eduardo Binato de Castro",
+       "orcid": "https://orcid.org/0009-0004-2416-3557"
+      }
+     ],
+     "resumen": "Rafael Iglesia (Concordia, Argentina, 1952 - Rosario, Argentina, 2015) was an intense and controversial reference for his generation and younger ones. His passing left a legacy of buildings and writings which, although limited in number, continue to raise many questions. In his inspired design statements, he often said that his buildings were the structure and nothing more. At the same time, he stated that his interest lay in forcing the observer to undertake an intellectual exercise in order to understand how his buildings stand, even going so far as to say that he created ornamental structures. Based on these assertions, and in light of the concepts of the “tectonic/stereotomic” revisited by Kenneth Frampton, the “atectonic” suggested by Edward Sekler, and “estrangement/ defamiliarization” proposed by Viktor Shklovsky, this article critically analyzes four of Iglesia’s principal works the Casa en la Barranca (1998–99), in Arroyo Seco, the Altamira Building (1998–2001), the pavilions of the Amusement Park of Parque de la Independencia (2002–03), and the Casa de la Cruz (2007–08), the latter three built in Rosario. Finally, it identifies the defamiliarization procedures and atectonic attitudes that may enrich discussions and contribute to the reading and understanding of Iglesia’s thought-provoking and provocative body of work.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442022026v19e61698-en",
+     "doi": "10.18830/1679-09442022026v19e61698-en",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -278,6 +445,32 @@
      "licencia": null,
      "url": "https://doi.org/10.18830/1679-09442026v19e60901-en",
      "doi": "10.18830/1679-09442026v19e60901-en",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59764-en",
+     "titulo": "Walking and mapping: multiscale affections in the landscapes of the streams of Itápolis (SP)",
+     "idioma_titulo": "en",
+     "autores": [
+      {
+       "nombre": "Letícia Chilelli Gricio",
+       "orcid": "https://orcid.org/0009-0004-6431-2967"
+      },
+      {
+       "nombre": "Hélio Hirao",
+       "orcid": "https://orcid.org/0000-0002-0052-6788"
+      },
+      {
+       "nombre": "Norma Regina Truppel Constantino",
+       "orcid": "https://orcid.org/0000-0002-8333-7092"
+      }
+     ],
+     "resumen": "The article critically analyzes the landscapes of the urban streams Boa Vista, Viradouro, and Querubim in Itápolis, São Paulo, using walking and affective cartography as a methodology. The objective is to recognize how everyday dynamics, affective bonds, and urban interventions are articulated in the production of these landscapes and the processes that traverse them at different scales. It also seeks to discuss the multiple modes of appropriation and meaning of these spaces, highlighting social, political, and environmental tensions. Although located in the same territory, the streams present distinct landscapes resulting from the relationships that operate at different scales between the micropolitics of everyday practices and the macropolitics of large interventions, revealing the multiscale nature of urban processes that affect valley bottoms. The daily experiences of the local population reveal emotional ties and appropriations, coexisting with large urban interventions that compromise part of these spaces. The analyses highlight the importance of considering the multiple overlapping layers, such as temporal, affective, and spatial, which influence each other, configuring the streams as complex urban landscapes, different from an objective and technical reading of the valley bottoms.",
+     "idioma_resumen": "en",
+     "licencia": null,
+     "url": "https://doi.org/10.18830/1679-09442026v19e59764-en",
+     "doi": "10.18830/1679-09442026v19e59764-en",
      "paginas": null,
      "fuente": "Crossref"
     },
@@ -369,6 +562,35 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.18830/1679-09442026v19e58167",
+     "titulo": "Implementação do BIM para projeto, gerenciamento, construção e operação de sistemas hidrossanitários prediais",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Pedro José de Freitas Lazzarini",
+       "orcid": "https://orcid.org/0000-0002-7008-7012"
+      },
+      {
+       "nombre": "Túlio Márcio de Salles Tibúrcio",
+       "orcid": "https://orcid.org/0000-0002-2875-4061"
+      },
+      {
+       "nombre": "Kléos Magalhães Lenz César Junior",
+       "orcid": "https://orcid.org/0000-0003-4779-4226"
+      }
+     ],
+     "resumen": "The increasing complexity of buildings, specific user requirements, and the establishment of regulations for the development of plumbing systems necessitate new approaches in civil construction for the design, construction, and operation phases. Building Information Modeling (BIM) approaches present an alternative for improving the desempenho of plumbing systems throughout the life cycle of construction projects. This study conducted an Integrative Literature Review and a Bibliometric Analysis to understand how BIM has been integrated into these systems to enhance quality in specific activities over the past five years. The results indicated that, during the design phase, activities such as modeling, sizing, and clash detection among elements are addressed with greater frequency. For the integration of BIM in advanced stages of the life cycle, the analyzed works sought strategies for developing BIM models of existing constructions. This study contributes to the understanding of current practices and applications of BIM, highlighting its relevance in improving the quality of plumbing systems in civil construction.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e58167",
+     "doi": "10.18830/1679-09442026v19e58167",
+     "paginas": "e58167",
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.18830/1679-09442026v19e59015",
      "titulo": "As alterações na Lei de Uso e Ocupação do Solo de Uberlândia (MG) e seus impactos morfológicos e socioespaciais",
      "idioma_titulo": "pt",
@@ -453,6 +675,31 @@
      "url": "https://doi.org/10.18830/1679-09442026v19e59109",
      "doi": "10.18830/1679-09442026v19e59109",
      "paginas": "e59109",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59176",
+     "titulo": "Paisagem, gênero e silenciamentos",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Marina Belloli Pedroso",
+       "orcid": "https://orcid.org/0009-0007-3149-6415"
+      },
+      {
+       "nombre": "Ana Elisa Moraes Souto",
+       "orcid": "https://orcid.org/0000-0002-4486-4324"
+      }
+     ],
+     "resumen": "Inaugurated in 1965, Flamengo Park stands as one of the most significant urban interventions of the twentieth century in Rio de Janeiro, integrating landscape design, road infrastructure, and public facilities under the principles of the Carioca School of Modern Architecture. Coordinated by Maria Carlota de Macedo Soares, the park became a symbol of urban modernization. Still, traditional analyses have often overlooked Carlota’s role and erased interpretations connected to women's experiences in the city. This article proposes a critical rereading of the park through the lens of gender studies in urbanism, addressing silences in modernist narratives and discussing the link between modern infrastructure and care. The analysis combines bibliographic review and documentary research, structured in five parts: historical context, technical description of the park, gender erasures, a reading through feminist urbanism, and final considerations. The findings suggest that, although conceived within a technocratic logic, the park presents features that support its reinterpretation as a sensitive and inclusive space, such as the diversity of uses and appreciation of the landscape. This rereading helps expand the critical repertoire on Brazilian modernism and offers a foundation for future urban projects committed to spatial justice and gender equity.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e59176",
+     "doi": "10.18830/1679-09442026v19e59176",
+     "paginas": "e59176",
      "fuente": "Crossref"
     },
     {
@@ -574,6 +821,35 @@
      "url": "https://doi.org/10.18830/1679-09442026v19e59600",
      "doi": "10.18830/1679-09442026v19e59600",
      "paginas": "e59600",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e59764",
+     "titulo": "Caminhar e cartografar",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Letícia Chilelli Gricio",
+       "orcid": "https://orcid.org/0009-0004-6431-2967"
+      },
+      {
+       "nombre": "Hélio Hirao",
+       "orcid": "https://orcid.org/0000-0002-0052-6788"
+      },
+      {
+       "nombre": "Norma Regina Truppel Constantino",
+       "orcid": "https://orcid.org/0000-0002-8333-7092"
+      }
+     ],
+     "resumen": "The article critically analyzes the landscapes of the urban streams Boa Vista, Viradouro, and Querubim in Itápolis, São Paulo, using walking and affective cartography as a methodology. The objective is to recognize how everyday dynamics, affective bonds, and urban interventions are articulated in the production of these landscapes and the processes that traverse them at different scales. It also seeks to discuss the multiple modes of appropriation and meaning of these spaces, highlighting social, political, and environmental tensions. Although located in the same territory, the streams present distinct landscapes resulting from the relationships that operate at different scales between the micropolitics of everyday practices and the macropolitics of large interventions, revealing the multiscale nature of urban processes that affect valley bottoms. The daily experiences of the local population reveal emotional ties and appropriations, coexisting with large urban interventions that compromise part of these spaces. The analyses highlight the importance of considering the multiple overlapping layers, such as temporal, affective, and spatial, which influence each other, configuring the streams as complex urban landscapes, different from an objective and technical reading of the valley bottoms.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e59764",
+     "doi": "10.18830/1679-09442026v19e59764",
+     "paginas": "e59764",
      "fuente": "Crossref"
     },
     {
@@ -735,6 +1011,68 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.18830/1679-09442026v19e61311",
+     "titulo": "Arqueologia da paisagem industrial ferroviária",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "David Lugli Turtera Pereira",
+       "orcid": "https://orcid.org/0000-0002-1388-623X"
+      },
+      {
+       "nombre": "Naiara Cristine Spiller",
+       "orcid": "https://orcid.org/0000-0003-3639-2440"
+      },
+      {
+       "nombre": "Thaynara de Souza Martins",
+       "orcid": "https://orcid.org/0009-0005-3248-2571"
+      },
+      {
+       "nombre": "Bruna Helena Santos",
+       "orcid": "https://orcid.org/0009-0009-0344-9421"
+      },
+      {
+       "nombre": "Eduardo Romero de Oliveira",
+       "orcid": "https://orcid.org/0000-0002-1287-4798"
+      }
+     ],
+     "resumen": "This article presents the trajectory of the Archaeology Unit of the Railway Memory Project, which investigates the industrial railway landscape of São Paulo through the materiality and construction techniques of former workshops of the Companhia Paulista de Estradas de Ferro (CPEF) and the São Paulo Railway (SPR). Grounded in approaches from archaeology of architecture, industrial archaeology, and archaeometry, the study combines detailed field surveys—including technical recording of buildings and the collection of material fragments—with laboratory analyses using Scanning Electron Microscopy coupled with Energy-Dispersive X-ray Spectroscopy (SEM-EDS). These analyses enable the characterization of the physicochemical composition of bricks and mortars, the identification of raw material sources, and the understanding of the operational chains that sustained railway production. The research demonstrates how the intersection of direct observation of structures and microscale analyses reveals relationships between technique, environment, and society. In this way, the Archaeology Unit proposes an integrated archaeology of the industrial landscape, in which the brick becomes a mediator of historical and technological processes, shedding light on the formation of the São Paulo railway landscape between the late nineteenth and early twentieth centuries.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e61311",
+     "doi": "10.18830/1679-09442026v19e61311",
+     "paginas": "e61311",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442022026v19e61322",
+     "titulo": "A varanda como interface",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Raquel Magalhães Leite",
+       "orcid": "https://orcid.org/0000-0002-2247-8166"
+      },
+      {
+       "nombre": "Daniel Ribeiro Cardoso",
+       "orcid": "https://orcid.org/0000-0003-1989-3438"
+      }
+     ],
+     "resumen": "This article reflects on apartment balconies as built, experiential and regulating elements elevated above the ground. Based on the relationships between envelope, space and environment, it is argued that these balconies function as interfaces. The purpose of this work is to investigate the effects of raising balconies in high-rise residential buildings on their configuration as interfaces, by means of tectonics and flexibility, with a focus on tropical climates. The method combines a literature review with two case studies of apartment buildings. This work analyzes the tectonic expression of balconies as suspended volumes and shaded voids, alongside changes in their spatial character and relationship with the surroundings. The results show the interaction between design characteristics and flexibility approaches in obtaining spatial, environmental and social quality, in contrast to the possibility of eliminating balconies. This study contributes with a synthesis of the suspended interface concept, offering new interpretations for balconies in vertical housing.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442022026v19e61322",
+     "doi": "10.18830/1679-09442022026v19e61322",
+     "paginas": "e61322",
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.18830/1679-09442026v19e61356",
      "titulo": "Caminhografia do Desejo",
      "idioma_titulo": "pt",
@@ -789,6 +1127,60 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.18830/1679-09442022026v19e61695",
+     "titulo": "Narrativas tectônicas brasileiras",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Carlos Alberto Batista Maciel",
+       "orcid": "https://orcid.org/0000-0002-5128-5961"
+      },
+      {
+       "nombre": "Marta Vieira Bogéa",
+       "orcid": "https://orcid.org/0000-0001-7295-9753"
+      },
+      {
+       "nombre": "Luciana Saboia Fonseca Cruz",
+       "orcid": "https://orcid.org/0000-0002-9169-0515"
+      }
+     ],
+     "resumen": "Building on the theoretical formulation of Kenneth Frampton (1995) regarding the expressive potential arising from carefully articulated construction, this paper seeks to expand the notion of tectonic exploration in relation to the contemporary socio-environmental crisis. The discussion is structured around the recognition of a common constructive component—the brick or block—reinterpreted across different contexts, materialities, and modes of building. The works examined—Casa Tupin, the Quebradeiras de Babaçu Reference Center, the Ingá-mirim Chapel, and the Headquarters for a Block Factory—present distinct poetic elaborations around this element. These include: a rigorously ordered construction that articulates a single material in multiple configurations, producing a synthesis of spatial concision and environmental variety; a conception that incorporates the temporality of construction and the participation of users in the making of the work; an archaeology of reused material residues that displaces their applications toward less conventional uses; and a constructive imagination that diverts the block from its conventional role, questioning its usual association with permanence. By focusing on constructive specificities, the analysis reveals their expressive implications while identifying both the limits and potentials of these design operations. The study argues that such tectonic strategies offer meaningful opportunities to broaden contemporary architectural thinking in Brazil.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442022026v19e61695",
+     "doi": "10.18830/1679-09442022026v19e61695",
+     "paginas": "e61695",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442022026v19e61698",
+     "titulo": "Rafael Iglesia",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Suelen Camerin",
+       "orcid": "https://orcid.org/0000-0002-4598-1354"
+      },
+      {
+       "nombre": "Carlos Eduardo Binato de Castro",
+       "orcid": "https://orcid.org/0009-0004-2416-3557"
+      }
+     ],
+     "resumen": "Rafael Iglesia (Concordia, Argentina, 1952 - Rosario, Argentina, 2015) was an intense and controversial reference for his generation and younger ones. His passing left a legacy of buildings and writings which, although limited in number, continue to raise many questions. In his inspired design statements, he often said that his buildings were the structure and nothing more. At the same time, he stated that his interest lay in forcing the observer to undertake an intellectual exercise in order to understand how his buildings stand, even going so far as to say that he created ornamental structures. Based on these assertions, and in light of the concepts of the “tectonic/stereotomic” revisited by Kenneth Frampton, the “atectonic” suggested by Edward Sekler, and “estrangement/ defamiliarization” proposed by Viktor Shklovsky, this article critically analyzes four of Iglesia’s principal works the Casa en la Barranca (1998–99), in Arroyo Seco, the Altamira Building (1998–2001), the pavilions of the Amusement Park of Parque de la Independencia (2002–03), and the Casa de la Cruz (2007–08), the latter three built in Rosario. Finally, it identifies the defamiliarization procedures and atectonic attitudes that may enrich discussions and contribute to the reading and understanding of Iglesia’s thought-provoking and provocative body of work.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442022026v19e61698",
+     "doi": "10.18830/1679-09442022026v19e61698",
+     "paginas": "e61698",
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.18830/1679-09442026v19e62047",
      "titulo": "Propriedade privada e habitação",
      "idioma_titulo": "pt",
@@ -811,6 +1203,31 @@
      "url": "https://doi.org/10.18830/1679-09442026v19e62047",
      "doi": "10.18830/1679-09442026v19e62047",
      "paginas": "e62047",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.18830/1679-09442026v19e62238",
+     "titulo": "Entre o chão e o céu",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Marco Antônio Castelo Branco Barros Filho",
+       "orcid": "https://orcid.org/0009-0007-1808-1143"
+      },
+      {
+       "nombre": "Ricardo Alexandre Paiva",
+       "orcid": "https://orcid.org/0000-0002-0332-097X"
+      }
+     ],
+     "resumen": "This paper investigates the concepts of stereotomy and tectonics in architectural theory, considering them as fundamental critical categories for understanding the relationships between construction, form, and experience. Despite their historical significance, these concepts have taken on different meanings and interpretations in architectural debate, calling for an analysis of their various formulations. The aim of this study is therefore to analyze these categories comparatively through four complementary approaches: as constructive processes, based on the theory of Gottfried Semper; as phenomenological processes, drawing on Kenneth Frampton’s interpretation; as instruments for form interpretation, as developed by Alberto Campo Baeza; and as a critical development of this framework, based on Sérgio Filipe Pinto Amorim’s distinction between ontological and representational stereotomy. The methodology consists of a critical literature review that mobilizes key authors and recent interpretations in architectural theory, criticism, and design. The results show that stereotomy and tectonics operate across multiple dimensions, and thus constitute relevant analytical tools for studying contemporary architecture.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+     },
+     "url": "https://doi.org/10.18830/1679-09442026v19e62238",
+     "doi": "10.18830/1679-09442026v19e62238",
+     "paginas": "e62238",
      "fuente": "Crossref"
     }
    ]

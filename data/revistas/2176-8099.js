@@ -1,7 +1,7 @@
 // Copia de revistas/2176-8099.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2176-8099.json"] = {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2176-8099",

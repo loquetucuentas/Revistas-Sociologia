@@ -1,7 +1,7 @@
 // Copia de revistas/2178-2792.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2178-2792.json"] = {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2178-2792",
@@ -49,7 +49,7 @@
    "volumen": "19",
    "numero": "3",
    "anio": 2026,
-   "fecha": "2026-11-26",
+   "fecha": "2026-11-30",
    "etiqueta": "Vol. 19, núm. 3 (2026)",
    "fuente": "Crossref",
    "articulos": [
@@ -188,6 +188,31 @@
      "url": "https://doi.org/10.4322/dilemas.v19.n3.67836",
      "doi": "10.4322/dilemas.v19.n3.67836",
      "paginas": "e67836",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.4322/dilemas.v19.n3.67881",
+     "titulo": "Governos do crime: territórios, fluxos, mercados e vidas nas periferias do Rio de Janeiro",
+     "idioma_titulo": "pt",
+     "autores": [
+      {
+       "nombre": "Edson Miagusko",
+       "orcid": "https://orcid.org/0000-0003-0747-3233"
+      },
+      {
+       "nombre": "Nalayne Mendonça Pinto",
+       "orcid": "https://orcid.org/0000-0003-3424-8373"
+      }
+     ],
+     "resumen": "O artigo examina a atuação de grupos criminais como verdadeiros “governos” nas periferias e favelas do Rio de Janeiro, analisando como esses grupos impõem um regime de terror, controlando a vida de milhares de pessoas e constituindo novas subjetividades para lidar com esses governos. A pesquisa destaca a contradição entre o ideal de uma cidadania ampliada e a realidade da violência e da exclusão social nas periferias e favelas. Ao final, convida à reflexão sobre a imbricada relação entre estado, crime e sociedade, bem como sobre as consequências da expansão dos governos do crime na formação de contíguas ordens sociais.",
+     "idioma_resumen": "pt",
+     "licencia": {
+      "nombre": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+     },
+     "url": "https://doi.org/10.4322/dilemas.v19.n3.67881",
+     "doi": "10.4322/dilemas.v19.n3.67881",
+     "paginas": "e67881",
      "fuente": "Crossref"
     },
     {

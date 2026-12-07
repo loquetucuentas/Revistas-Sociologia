@@ -1,7 +1,7 @@
 // Copia de revistas/2340-8413.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2340-8413.json"] = {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2340-8413",
@@ -58,11 +58,11 @@
      "autores": [
       {
        "nombre": "Eguzki Urteaga",
-       "orcid": "https://orcid.org/0000-0002-8789-7580"
+       "orcid": null
       }
      ],
-     "resumen": "Este texto presenta una reseña de Le moment orwellien, obra que analiza los ataques contemporáneos a la ciencia y la libertad académica en diversos contextos internacionales. A partir de las categorías de George Orwell —newspeak, doublethink y manipulación del pasado—, los autores interpretan un proceso de debilitamiento del conocimiento científico y de expansión de dinámicas autoritarias. La reseña sintetiza la estructura y argumentos del libro, destacando su actualidad y capacidad explicativa. Asimismo, introduce algunas reservas críticas relativas a su enfoque normativo y a una defensa de la ciencia que puede minimizar ciertos riesgos inherentes a la propia actividad científica.",
-     "idioma_resumen": "es",
+     "resumen": "This text presents a review of Le moment orwellien, a work that examines contemporary attacks on science and academic freedom across various international contexts. Drawing on George Orwell’s concepts—newspeak, doublethink, and the manipulation of the past—the authors interpret an ongoing process of erosion of scientific knowledge alongside the expansion of authoritarian dynamics. The review synthesizes the book’s structure and main arguments, highlighting its timeliness and explanatory power. It also introduces several critical reservations regarding its normative approach and its strong defense of science, which may understate certain risks inherent to scientific activity itself.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -82,8 +82,8 @@
        "orcid": "https://orcid.org/0009-0003-0037-5363"
       }
      ],
-     "resumen": "Su propósito es identificar la estructura temática dominante del campo, estimar la presencia e integración del vocabulario asociado al poder corporativo y señalar asimetrías que orienten una agenda de investigación. Con un corpus de Scopus depurado, se aplican análisis bibliométricos de co-ocurrencia (títulos y palabras clave), indicadores descriptivos y tendencias temporales, complementados con una prueba de sensibilidad terminológica. Los resultados muestran un núcleo temático tecnoclimático y de implementación, articulado en torno a renovables, descarbonización, política energética e inversión. El repertorio de economía política crítica (p. ej., incumbencia, lobbying, interlocks o captura) aparece de forma desigual y, cuando está presente, tiende a ocupar posiciones periféricas y con conectividad limitada respecto a los organizadores principales. Este patrón sugiere una segmentación conceptual: la transición se enmarca predominantemente como un problema de despliegue tecnológico y gestión, mientras que las dimensiones de poder e influencia institucional quedan menos integradas. Se discuten implicaciones para la investigación y la evaluación de transiciones, y se propone una agenda que combine bibliometría con co-citación, redes de colaboración y datos sobre élites (interlocks, propiedad y PEPs) para relacionar estructura de poder y trayectorias de descarbonización.",
-     "idioma_resumen": "es",
+     "resumen": "This article maps academic discourse at the intersection of corporate networks and the energy transition over 2015–2026. It aims to identify the field’s dominant thematic structure, estimate the presence and integration of corporate-power vocabulary, and highlight asymmetries that can inform a research agenda. Using a cleaned Scopus corpus, we conduct bibliometric analyses combining title/keyword co-occurrence, descriptive indicators, and temporal trends, complemented by a terminology-sensitivity check. Results reveal a technoclimatic, implementation-oriented core organized around renewables, decarbonization, energy policy, and investment. Critical political-economy notions (e.g., incumbency, lobbying, interlocks, regulatory capture) appear unevenly and, when present, tend to remain peripheral with limited connectivity to the main organizing concepts. This pattern points to conceptual segmentation: the transition is predominantly framed as a technological deployment and management problem, while power and institutional influence are less integrated into the field’s core structure. We discuss implications for research and transition assessment, and outline avenues that combine bibliometrics with co-citation, collaboration networks, and elite data (interlocks, ownership, PEPs) to more directly link power structures to decarbonization pathways.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -99,16 +99,16 @@
      "idioma_titulo": "es",
      "autores": [
       {
-       "nombre": "Anna Ll. Francés-Renau",
+       "nombre": "Anna Ll. Francés Renau",
        "orcid": "https://orcid.org/0009-0001-9932-0316"
       },
       {
        "nombre": "Susana Miquel-Segarra",
-       "orcid": "https://orcid.org/0000-0002-0337-7503"
+       "orcid": null
       }
      ],
-     "resumen": "En un entorno organizacional marcado por la incertidumbre, la transformación digital y los modelos de trabajo híbridos, la comunicación interna ha adquirido un papel estratégico fundamental. Ante este escenario, resulta esencial comprender cómo se concibe, aplica y evalúa la función desde la perspectiva profesional. Con este objetivo, la presente investigación examina seis informes de referencia publicados por Dirci, Dialenga y Gallagher entre 2023 y 2025, mediante un análisis documental comparado de carácter descriptivo, a fin de ofrecer una visión estructurada del estado actual, la evolución reciente y los principales desafíos de la disciplina. Los resultados muestran la consolidación de una concepción más estratégica de la comunicación interna. Desde el plano profesional, se observa una creciente preocupación por alinear esta función con la cultura y los valores corporativos, promover entornos de escucha y diálogo, acompañar procesos de transformación y fortalecer el liderazgo interno. La disciplina se perfila así como una palanca clave para fomentar la implicación del equipo, reforzar el sentido de pertenencia y contribuir al cambio organizacional. En conjunto, los resultados ofrecen un diagnóstico actualizado que refuerza su consolidación como agente de transformación, impulsor de objetivos estratégicos y factor clave del compromiso del equipo.",
-     "idioma_resumen": "es",
+     "resumen": "In an organizational environment shaped by uncertainty, digital transformation, and hybrid work models, internal communication has assumed a fundamentally strategic role. In this context, it is essential to understand how it is conceived, implemented, and evaluated from a professional perspective. To this end, this study analyzes six leading reports published by Dirci, Dialenga, and Gallagher between 2023 and 2025 through a descriptive comparative documentary analysis, with the aim of providing a structured overview of the current state, recent evolution, and main challenges of the field. The findings reveal the consolidation of a more strategic understanding of internal communication. From a professional standpoint, there is growing emphasis on aligning it with organizational culture and corporate values, fostering environments of listening and dialogue, supporting transformation processes, and strengthening internal leadership. Internal communication thus emerges as a key lever for enhancing employee engagement, reinforcing a sense of belonging, and contributing to organizational change. Overall, the findings provide an up-to-date diagnosis that reinforces the role of internal communication as an agent of transformation, a driver of strategic objectives, and a key factor in sustaining employee engagement.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -124,12 +124,12 @@
      "idioma_titulo": null,
      "autores": [
       {
-       "nombre": "Juan M. Agulles",
+       "nombre": "Juan Manuel Agulles Martos",
        "orcid": "https://orcid.org/0000-0002-1658-8537"
       }
      ],
-     "resumen": "El acceso a la vivienda se ha convertido en un vector de estratificación social de primer orden. En ciudades de todo el mundo, el mercado inmobiliario constituye un ámbito preferente para las inversiones especulativas y, al mismo tiempo, es un factor activo en los procesos de exclusión social. La aplicación de la Tipología Europea sobre Sinhogarismo y Exclusión Residencial (ETHOS) se ha ido consolidando como herramienta para la investigación y el diseño de diferentes políticas públicas en Europa. El objetivo del presente artículo es realizar una reflexión teórico-metodológica respecto al alcance y los límites de ese marco para analizar la actual cuestión urbana y residencial. Se adelantan algunas conclusiones en torno a los diversos problemas de medición y conceptualización surgidos de la aplicación de la ETHOS a un ámbito territorial concreto (Comunidad Valenciana). A partir de ahí se describen algunas limitaciones teóricas del concepto “exclusión residencial”, derivadas tanto de profundos cambios en las lógicas urbanas y territoriales como de la generalización de una vulnerabilidad de masas, de carácter global, respecto al hábitat.",
-     "idioma_resumen": "es",
+     "resumen": "Access to housing has become a major factor in social stratification. In cities around the world, the property market is a preferred area for speculative investment and, at the same time, an active factor in processes of social exclusion. The application of the European Typology of Homelessness and Housing Exclusion (ETHOS) has become established as a tool for research and the design of different public policies in Europe. The aim of this article is to reflect theoretically and methodologically on the scope and limits of this framework for analysing the current urban and residential issue. Some conclusions are put forward regarding the various problems of measurement and conceptualisation that have arisen from the application of ETHOS to a specific territorial area (Comunidad Valenciana). From there, some theoretical limitations of the concept of “housing exclusion” are described, derived both from profound changes in urban and territorial logic and from the generalisation of a global mass vulnerability with regard to habitat.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -150,7 +150,7 @@
       },
       {
        "nombre": "Sherine Anna Chandy",
-       "orcid": "https://orcid.org/0009-0003-7976-2349"
+       "orcid": null
       }
      ],
      "resumen": "Contemporary digital platforms are frequently critiqued as engines of attention extraction and cultural homogenization. This article addresses a gap in platform studies by proposing a Bergsonian-Deleuzian framework to analyze digital media as sites of “affective flow.” Adopting a meta-theoretical methodology grounded in philosophical hermeneutics, the study pursues a central research question: how do distinct digital media architectures engineer affective temporalities, and what are the ethical implications for global cultural circulation? It hypothesizes that platform designs mobilize Bergson’s durée and Deleuze’s affect images to manufacture qualitative experiences that exceed metric capture, and that cultural specificity functions as an affective intensifier rather than a barrier to global circulation. The study synthesizes empirical findings across three case studies: the algorithmic rhythm of TikTok, the haptic immersion of the VR narrative The Wolves in the Walls, and the curation of Indian streaming services. Key findings show how TikTok manufactures “synthetic duration,” how VR employs “subtractive perception” to generate affective depth, and how Indian streaming platforms enable global resonance by preserving culturally specific temporalities beyond linguistic boundaries. Consequently, the article outlines an Ethical Design Praxis grounded in “subtraction,” “multiplicity,” and “resonance without erasure”—a roadmap for resisting cultural flattening while enabling embodied resonance.",
@@ -170,20 +170,20 @@
      "idioma_titulo": "es",
      "autores": [
       {
-       "nombre": "Alfonso Freire-Sánchez",
-       "orcid": "https://orcid.org/0000-0003-2082-1212"
+       "nombre": "Alfonso Freire Sánchez",
+       "orcid": null
       },
       {
-       "nombre": "Jesús López-Gónzalez",
-       "orcid": "https://orcid.org/0000-0001-5847-5197"
+       "nombre": "Jesús López González",
+       "orcid": null
       },
       {
-       "nombre": "María Fitó-Carreras",
+       "nombre": "Maria Fitó-Carreras",
        "orcid": "https://orcid.org/0000-0002-0500-4006"
       }
      ],
-     "resumen": "El artículo plantea el objetivo principal de analizar la relación bidireccional entre las narrativas audiovisuales de ficción y los imaginarios tecnocientíficos contemporáneos a fin de responder a la pregunta: ¿las innovaciones científicas imitan al cine o es el cine quien anticipa los deseos ocultos de la ciencia? Para ello, se realiza un análisis fílmico de películas y series de ciencia ficción, complementado con una revisión crítica de la literatura especializada. Los resultados muestran cómo las narrativas cinematográficas han predicho innovaciones tecnológicas con décadas de antelación, a la vez que ciertas obras de ficción han planteado debates éticos y filosóficos sobre el progreso científico y el determinismo tecnológico antes de que surgieran en la realidad. Se concluye que la ciencia ficción ha logrado anticipar numerosos avances tecnológicos y que las obras analizadas van más allá del modelo del cine como mero espejo: mediante un entrelazamiento ficcional, trascienden su rol de entretenimiento para convertirse en un espacio crítico que cuestiona los límites de la sociedad frente a la tecnociencia, proporcionando marcos conceptuales que fomentan la reflexión sobre la bioética y el posthumanismo.",
-     "idioma_resumen": "es",
+     "resumen": "The article sets out the main objective of analyzing the bidirectional relationship between fictional audiovisual narratives and contemporary technoscientific imaginaries in order to address the following question: do scientific innovations imitate cinema, or is it cinema that anticipates the hidden desires of science? To this end, the study conducts a film analysis of science fiction films and television series, complemented by a critical review of the specialized literature. The results show how cinematic narratives have predicted technological innovations decades in advance, while certain works of fiction have raised ethical and philosophical debates about scientific progress and technological determinism before these emerged in reality. The article concludes that science fiction has anticipated numerous technological advances and that the works analyzed go beyond the model of cinema as a mere mirror: through a fictional entanglement, they transcend their entertainment function and become a critical space that questions the limits of society in relation to technoscience, while providing conceptual frameworks that encourage reflection on bioethics and posthumanism.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -203,8 +203,8 @@
        "orcid": "https://orcid.org/0000-0002-7374-0152"
       }
      ],
-     "resumen": "La obra insta a un renacimiento de la esfera pública ya que se refiere a la educación y el restablecimiento de los lazos comunitarios como estrategias eficaces contra la toxicidad digital para la convivencia cívica. Aunque estos retos son acuciantes, la propuesta de Hannan tiene especial sentido, ya que allana el camino para restaurar la credibilidad social.",
-     "idioma_resumen": "es",
+     "resumen": "The work calls for a renaissance of the public sphere, referring to education and the restoration of community ties as effective strategies against digital toxicity for civic coexistence. Although these challenges are pressing, Hannan's proposal makes particular sense, as it paves the way for restoring social credibility.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -246,11 +246,11 @@
      "autores": [
       {
        "nombre": "Mauricio Ortigosa Hernández",
-       "orcid": "https://orcid.org/0000-0003-1461-4962"
+       "orcid": null
       }
      ],
-     "resumen": "En los últimos años se ha evidenciado que indicadores económicos como el PIB o el PNB son insuficientes para captar el bienestar de la sociedad, lo que ha impulsado el uso de medidas subjetivas centradas en la experiencia de las personas. En este contexto, el presente estudio aborda el bienestar desde dos tradiciones complementarias: la hedónica, representada por el bienestar subjetivo, y la eudaimónica, asociada al bienestar psicológico. El objetivo central es proponer una metodología que permita una medición integral del bienestar mediante un sistema de inferencia difuso (SID), el cual utiliza reglas que emulan el razonamiento humano para integrar evaluaciones cognitivas, afectivas y percepciones multidimensionales, estas últimas basadas en el modelo de Ryff. La metodología se implementa con datos oficiales de encuestas de bienestar en México. Como resultado, se obtiene un indicador único de bienestar integral, inexistente hasta ahora en las estadísticas nacionales. Los resultados muestran niveles altos y estables en el tiempo, consistentes con la teoría homeostática del bienestar y el modelo de Ryff. Asimismo, la propuesta se alinea con las recomendaciones de la OCDE (Organización para la Cooperación y el Desarrollo Económico), contribuyendo a una evaluación más completa del bienestar.",
-     "idioma_resumen": "es",
+     "resumen": "In recent years, it has become evident that economic indicators such as GDP and GNP are insufficient to capture societal well-being, which has led to the growing use of subjective measures focused on individuals' lived experiences. In this context, the present study approaches well-being from two complementary traditions: the hedonic perspective, represented by subjective well-being, and the eudaimonic perspective, associated with psychological well-being. The main objective is to propose a methodology for the comprehensive measurement of well-being through a fuzzy inference system (FIS), which employs rule-based structures that emulate human reasoning to integrate cognitive and affective evaluations, as well as multidimensional perceptions of psychological well-being based on Ryff’s model. The methodology is implemented using official well-being survey data from Mexico. As a result, a unique composite indicator of overall well-being is obtained, which has not previously been available in national statistics. The findings show high and stable levels over time, consistent with the homeostatic theory of well-being and Ryff’s model. Furthermore, the proposed approach aligns with OECD (Organisation for Economic Co-operation and Development) recommendations, contributing to a more comprehensive assessment of well-being.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -271,15 +271,15 @@
       },
       {
        "nombre": "Pedro B. Venegas",
-       "orcid": "https://orcid.org/0000-0001-9806-6419"
+       "orcid": null
       },
       {
        "nombre": "Margarita E. Calle",
-       "orcid": "https://orcid.org/0000-0001-5564-5488"
+       "orcid": null
       }
      ],
-     "resumen": "El presente estudio analiza la dinámica predictiva del feminicidio en el Perú utilizando un panel de datos departamentales (2015-2023) con el objetivo de fortalecer los sistemas de alerta temprana y optimizar la respuesta estatal. Metodológicamente, se contrastó el desempeño de un modelo avanzado de aprendizaje automático, Gradient Boosting Regressor (GBR), frente al enfoque tradicional econométrico ARIMAX(1,0,0). Se implementó una rigurosa validación de ventana expandida (expanding window) y el test de Diebold-Mariano para evaluar la robustez y significancia de los pronósticos. Los resultados validaron la superioridad del GBR con un MAE de 0.313, logrando una reducción del error del 45% respecto a los métodos clásicos. El análisis de interpretabilidad mediante valores SHAP identificó que la inercia histórica del fenómeno constituye el principal predictor (62%), no obstante, las denuncias previas por violencia sexual y psicológica emergen como señales de alerta temprana más críticas que la violencia física. Se concluye que el modelado no lineal detecta ventanas de oportunidad para la intervención preventiva que los modelos lineales ignoran. Estos hallazgos exigen reorientar las políticas públicas con el propósito de contener la violencia sexual como precursor letal, asignando recursos basasdos en evidencia algorítmica con el fin de interrumpir el ciclo antes del desenlace fatal.",
-     "idioma_resumen": "es",
+     "resumen": "This study analyzes the predictive dynamics of femicide in Peru using a departmental data panel (2015-2023) to strengthen early warning systems and optimize state response. Methodologically, the performance of an advanced machine learning model, Gradient Boosting Regressor (GBR), was contrasted against the traditional econometric ARIMAX(1,0,0) approach. A rigorous expanding window validation and the Diebold-Mariano test were implemented to evaluate the temporal robustness and statistical significance of the forecasts. Results validated the superiority of the GBR with a Mean Absolute Error (MAE) of 0.313, achieving a 45% reduction in predictive error compared to classical methods. Interpretability analysis using SHAP values identified that the historical inertia of the phenomenon constitutes the main predictor (62%); however, prior reports of sexual and psychological violence emerge as more critical early warning signals than physical violence. It is concluded that non-linear modeling detects specific windows of preventive opportunity that linear models ignore. These findings suggest an urgent reorientation of public policies toward the containment of sexual violence as a lethal precursor. By allowing for an evidence-based algorithmic resource allocation, these models can effectively interrupt the cycle of violence before a fatal outcome occurs, closing the gap between formal reports and effective victim protection.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -300,15 +300,15 @@
       },
       {
        "nombre": "Raúl Payá",
-       "orcid": "https://orcid.org/0000-0002-7967-8660"
+       "orcid": null
       },
       {
        "nombre": "Alejandro Pizzi",
-       "orcid": "https://orcid.org/0000-0002-6819-402X"
+       "orcid": null
       }
      ],
-     "resumen": "La interpretación predominante del consumo cultural lo considera el resultado de factores sociales estructurales, entre los que destacan el nivel educativo y el origen social. El concepto de capital cultural de Bourdieu es un constructo complejo que, sin embargo, descuida los aspectos sociales y emocionales. La perspectiva de las redes sociales ha intentado abordar esta carencia. No obstante, esta perspectiva sigue estando limitada por una lógica estática que asume que las personas con un capital social similar tendrán patrones de consumo cultural similares. Por ello, estas perspectivas no abordan adecuadamente los aspectos motivacionales y emocionales del consumo cultural que explican la participación o no participación de los individuos en rituales que consideran satisfactorios o apropiados. Así, el estudio pretende demostrar la asociación entre las actitudes medidas en el cuestionario de personalidad «Big Five» y el entusiasmo cultural (motivación para participar culturalmente), utilizando un índice de entusiasmo cultural construido a partir de la encuesta CIS 3149. El resultado del análisis demuestra que existe una correlación con las actitudes (cinco factores de personalidad) que revelan los vínculos emocionales y generan tres tipos de individuos con respecto al consumo cultural. La construcción de estos grupos, basada en el análisis de conglomerados, está influenciada por factores demográficos, así como por las actitudes hacia la cultura, lo que explica la propensión a participar o a abstenerse de participar en los rituales interactivos que ofrece la cultura.",
-     "idioma_resumen": "es",
+     "resumen": "The prevailing interpretation of cultural consumption is that it is the result of social structures, particularly educational level and social background. While Bourdieu's concept of cultural capital is complex, it neglects social and emotional aspects. Nevertheless, this perspective is limited by a static logic which assumes that individuals with similar social capital will exhibit comparable patterns of cultural consumption. Consequently, these perspectives fail to adequately address the motivational and emotional factors that influence individuals' participation or non-participation in rituals they deem satisfying or appropriate. The study therefore aims to demonstrate the association between attitudes, as measured by the 'Big Five' personality questionnaire, and cultural enthusiasm (the motivation to participate in cultural activities), as constructed from the CIS 3149 survey. The results of the analysis reveal a correlation with attitudes (the five personality factors) and demonstrate that individuals can be categorised into three groups with respect to cultural consumption. These groups are constructed using cluster analysis and are influenced by demographic factors as well as attitudes towards culture, which explains the propensity to participate or abstain from the interactive rituals offered by culture.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -616,46 +616,25 @@
    "fuente": "Crossref",
    "articulos": [
     {
-     "id": "10.17502/mrcs.v13i2.890",
-     "titulo": "A La individualización de la confianza social: recursos de afrontamiento y salud mental en los adolescentes de clase popular en Chile",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Andrés Aedo Henríquez",
-       "orcid": "https://orcid.org/0000-0002-5474-5337"
-      }
-     ],
-     "resumen": "El presente artículo se aproxima a la psicocrisis de los jóvenes sobre la hipótesis de que existe un desequilibrio entre las experiencias adversas y los recursos de afrontamiento no terapéuticos generado por la individualización de la confianza social. Sostenida metodológicamente en seis grupos focales realizados a adolescentes en Chile y analizada con minería de textos y análisis estructural de discurso. Se puede observar cómo la confianza social es un atributo extremadamente significativo para los jóvenes, que se otorga a individuos específicos y que debe pasar por un proceso de elaboración intersubjetivo basado en la recurrencia progresiva de interacciones, la contención sancionatoria del otro y la confidencialidad sobre el asunto. Esta situación disminuye o anula la capacidad de alivio de los otros en el contexto social de los adolescentes, haciendo necesaria el acceso a los sistemas de salud terapéuticos, situación que generará un déficit en el sistema de salud, además de establecer una inequidad entre quienes pueden acceder a atención oportuna, los sin acceso oportuno y los sin acceso.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc/4.0"
-     },
-     "url": "https://doi.org/10.17502/mrcs.v13i2.890",
-     "doi": "10.17502/mrcs.v13i2.890",
-     "paginas": "m251302a04",
-     "fuente": "Crossref"
-    },
-    {
      "id": "10.17502/mrcs.v13i2.894",
      "titulo": "Altos cargos y transparencia institucional: un estudio empírico sobre el Gobierno de Canarias (2019–2024)",
      "idioma_titulo": "es",
      "autores": [
       {
        "nombre": "Manuel Ángel Santana Turégano",
-       "orcid": "https://orcid.org/0000-0003-3138-0299"
+       "orcid": null
       },
       {
        "nombre": "Josué Gutiérrez Barroso",
-       "orcid": "https://orcid.org/0000-0001-5968-3254"
+       "orcid": null
       },
       {
        "nombre": "Johan Joukhadar Aide",
-       "orcid": "https://orcid.org/0009-0007-3165-9835"
+       "orcid": null
       }
      ],
-     "resumen": "Este trabajo analiza el perfil sociológico y profesional de los altos cargos del Gobierno de Canarias entre 2019 y 2024, a partir de la información disponible en el Portal de Transparencia. El objetivo es identificar los rasgos de las élites político-administrativas y valorar hasta qué punto los mecanismos de selección reproducen dinámicas de autorreclutamiento y homogeneidad social. Se construyó una base de datos con 264 casos, correspondientes a las legislaturas IX (2019–2023) y X (2023–2027), que permitió examinar titulaciones, trayectorias profesionales y patrimonios declarados. Los resultados muestran una clara prevalencia de perfiles formados en Derecho y Economía, mayoritariamente egresados de la Universidad de La Laguna, así como una elevada continuidad entre quienes ocupan cargos políticos y técnicos. La evidencia sugiere que la élite político-administrativa canaria constituye un grupo social relativamente homogéneo, con escasa diversificación formativa y una significativa distancia respecto a la ciudadanía. Se concluye que la información abierta derivada de la Ley de Transparencia ofrece un gran potencial para profundizar en el estudio empírico de las élites públicas y fomentar un debate académico y social sobre la profesionalización y la democratización de la administración autonómica.",
-     "idioma_resumen": "es",
+     "resumen": "This paper examines the sociological and professional profile of senior officials in the Government of the Canary Islands between 2019 and 2024, using data from the Transparency Portal. The study aims to identify the characteristics of political-administrative elites and to assess whether recruitment mechanisms foster self-selection and social homogeneity. A database of 264 cases from the 9th (2019–2023) and 10th (2023–2027) legislative terms was compiled to analyze education, career paths, and declared assets. Results show a strong predominance of officials trained in Law and Economics, mostly graduates from the University of La Laguna, and a notable continuity between political and technical posts. Findings suggest that the political-administrative elite of the Canary Islands forms a socially homogeneous group with limited educational diversity and a considerable distance from the general public. The study highlights the potential of transparency data as a tool for social science research and as a means to enrich academic and public debate on the professionalization and democratization of regional administrations.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -671,12 +650,12 @@
      "idioma_titulo": "es",
      "autores": [
       {
-       "nombre": "Lucía Mendoza Ruiz",
-       "orcid": "https://orcid.org/0009-0006-1818-6554"
+       "nombre": "Lucia Mendoza Ruiz",
+       "orcid": null
       }
      ],
-     "resumen": "Hijas del miedo compila diecinueve relatos basados en casos reales de violencia machista, escritos por juezas y fiscalas. Narrados en primera persona —por niñas, adolescentes, madres maltratadas y magistradas—, exponen cómo la violencia de género se encarna en cuerpos e intersecciones sociales. El volumen aborda la infancia como escenario de violencia vicaria y transmisión intergeneracional del miedo; explora la culpa internalizada en las víctimas y denuncia la cultura de la violación que tiende a responsabilizarlas. También visibiliza las tensiones institucionales en la policía y los juzgados. Se destaca su valor sociológico para la docencia y la investigación académica.",
-     "idioma_resumen": "es",
+     "resumen": "Hijas del miedo brings together nineteen narratives based on real cases of gender-based violence, written by women judges and prosecutors. Told in the first person—by girls, adolescents, abused mothers, and magistrates—the accounts reveal how gender violence becomes embodied through social positions and intersections. The volume situates childhood at the centre as a site of vicarious violence and the intergenerational transmission of fear; it also explores the internalised guilt of victims and denounces the rape culture that tends to hold them responsible. In addition, it sheds light on institutional tensions within police forces and the courts. The book’s sociological value for teaching and academic research is particularly noteworthy.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -684,6 +663,27 @@
      "url": "https://doi.org/10.17502/mrcs.v13i2.907",
      "doi": "10.17502/mrcs.v13i2.907",
      "paginas": "m251302c02",
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.17502/mrcs.v13i2.889",
+     "titulo": "Confianza social, ideología política y satisfacción democrática en Europa: un análisis comparado 2002–2024",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "José A. Lopez-Ruiz",
+       "orcid": null
+      }
+     ],
+     "resumen": "This article examines the impact of ideological polarization on generalized social trust and satisfaction with democracy in Europe using data from eleven rounds of the European Social Survey (2002–2024). The analysis adopts a comparative perspective across three regional blocs: southern European countries (EU South), the historical core of the EU (EU Core), and countries that joined after the 2004 enlargement (EU Enlarged). Non-parametric techniques and regression models are applied to explore three key dimensions: the temporal evolution of trust, the effects of political ideology, and the relationship between social trust and democratic support. The findings show that interpersonal trust has not uniformly declined across Europe; instead, divergent regional trajectories emerge: increasing trust in EU Enlarged, stability in EU South, and higher levels in the EU Core. Individuals at ideological extremes tend to exhibit different levels of trust and democratic satisfaction, though this varies significantly across regions. As a main contribution, empirical evidence confirms that social trust consistently predicts satisfaction with democracy, especially in countries with stronger democratic institutions. The study contributes to the understanding of the link between political polarization and social capital, highlighting the relevance of regional context in analyzing democratic legitimacy.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0"
+     },
+     "url": "https://doi.org/10.17502/mrcs.v13i2.889",
+     "doi": "10.17502/mrcs.v13i2.889",
+     "paginas": "m251302a01",
      "fuente": "Crossref"
     },
     {
@@ -697,11 +697,11 @@
       },
       {
        "nombre": "Cuauhtémoc López Martín",
-       "orcid": "https://orcid.org/0000-0001-6172-9899"
+       "orcid": null
       }
      ],
-     "resumen": "La pandemia del COVID-19, forzó la migración de la educación superior a la modalidad a distancia, siendo la videoconferencia la tecnología predominante. Esta abrupta transición se asoció con un aumento de la deserción y bajo desempeño de los estudiantes, imputándose al efecto de la modalidad educativa. El objetivo de este trabajo es analizar y comparar el desempeño académico de estudiantes en tres contextos educativos, antes, durante y después del confinamiento por COVID-19, para discernir el impacto de la modalidad y el del confinamiento. Utilizamos datos de doce semestres para cada contexto de estudiantes de una materia de Ingeniería de Software. Los resultados muestran que los estudiantes lograron mejor desempeño durante el confinamiento, en el producto final del curso, lo que contrasta con la propia percepción del profesor. Estos resultados contribuyen al enriquecimiento de la discusión educativa con dos perspectivas, la de la modalidad educativa y la de los impactos del confinamiento.",
-     "idioma_resumen": "es",
+     "resumen": "The COVID-19 pandemic forced the migration of higher education institutions to distance learning modality, with videoconferencing as the primary technology. This sudden transition was associated with increased student dropout and poor performance, effects often attributed to the educational modality. This work aims to analyze and compare the students’ performance in a Software Engineering course, in three educational contexts, —before, during, and after the COVID-19 lockdown—, to identify the impact of the educational modality from that of the pandemic context. Data from twelve semesters for each context were analyzed. Contrary to the instructor’s perception, the results reveal that during the lockdown, students achieved higher performance on the final course project. These results enrich the educational discourse by highlighting the need to distinguish between the effects of the learning modality and the broader impacts of the lockdown.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -718,11 +718,11 @@
      "autores": [
       {
        "nombre": "Francisco Oda Angel",
-       "orcid": "https://orcid.org/0000-0003-3328-7899"
+       "orcid": null
       }
      ],
-     "resumen": "El discurso social de la música propone entender la música como un fenómeno social total, más allá de lo meramente estético o emocional. A partir de las aportaciones de dieciséis investigadores e investigadoras, el volumen define el “discurso social de la música” como el conjunto de prácticas, narrativas y significados que se construyen colectivamente en torno a la experiencia musical, e introduce la noción de “oído social” como capacidad crítica para reconocer en la música códigos culturales, históricos, políticos y afectivos. La obra se organiza en secciones que abordan los fundamentos teóricos del enfoque, las dimensiones identitarias y afectivas de la escucha, la música como herramienta de resistencia y cohesión colectiva, su potencial pedagógico y transformador, y el impacto de la digitalización, el streaming y la inteligencia artificial en la creación y el consumo musicales. En conjunto, ofrece un marco teórico y metodológico sólido que renueva la sociología de la música y abre líneas de investigación sobre identidad, política, tecnología y educación.",
-     "idioma_resumen": "es",
+     "resumen": "El discurso social de la música proposes understanding music as a total social phenomenon, beyond the merely aesthetic or emotional. Drawing on contributions from sixteen researchers, the volume defines the “social discourse of music” as the set of practices, narratives, and meanings collectively constructed around musical experience, and introduces the notion of the “social ear” as a critical capacity to recognize in music its cultural, historical, political, and affective codes. The work is organized into sections that address the theoretical foundations of this approach, the identity-based and affective dimensions of listening, music as a tool for resistance and collective cohesion, its pedagogical and transformative potential, and the impact of digitalization, streaming, and artificial intelligence on musical creation and consumption. Taken as a whole, it offers a solid theoretical and methodological framework that renews the sociology of music and opens pathways for research on identity, politics, technology, and education.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -733,21 +733,42 @@
      "fuente": "Crossref"
     },
     {
+     "id": "10.17502/mrcs.v13i2.890",
+     "titulo": "La individualización de la confianza social: recursos de afrontamiento y salud mental en los adolescentes de clase popular en Chile",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Andrés Aedo Henríquez",
+       "orcid": null
+      }
+     ],
+     "resumen": "The following article approaches the psychological crisis among young people based on the hypothesis that there is an imbalance between adverse experiences and non-therapeutic coping resources generated by the individualization of social trust. Methodologically supported by six focus groups conducted with adolescents in Chile and analyzed using text mining and structural discourse analysis. It can be observed how social trust is an extremely significant attribute for young people, which is granted to specific individuals and must undergo a process of intersubjective elaboration based on the progressive recurrence of interactions, the punitive restraint of the other, and confidentiality on the matter. This situation diminishes or nullifies the capacity of others to provide relief in the social context of adolescents, making access to therapeutic health systems necessary, a situation that will generate a deficit in the health system, in addition to establishing an inequality between those who can access timely care, those without timely access, and those without access.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0"
+     },
+     "url": "https://doi.org/10.17502/mrcs.v13i2.890",
+     "doi": "10.17502/mrcs.v13i2.890",
+     "paginas": "m251302a04",
+     "fuente": "Crossref"
+    },
+    {
      "id": "10.17502/mrcs.v13i2.875",
      "titulo": "Narrativas de poder en la construcción discursiva del enemigo: los marcos informativos de Al-Hurra en la cobertura del asesinato de Soleimani",
      "idioma_titulo": "es",
      "autores": [
       {
        "nombre": "Sadiq A. Alzidi",
-       "orcid": "https://orcid.org/0000-0002-9013-3522"
+       "orcid": null
       },
       {
-       "nombre": "Francisco Javier Gómez- Pérez",
-       "orcid": "https://orcid.org/0000-0001-7539-1681"
+       "nombre": "Francisco Javier Gómez-Pérez",
+       "orcid": null
       }
      ],
-     "resumen": "Este artículo analiza la construcción narrativa a través de marcos informativos (framing) empleados por el canal Al-Hurra en la cobertura del asesinato del general iraní Qassem Soleimani, comandante de la Fuerza Quds, ocurrido en enero de 2020. El objetivo principal es identificar los enfoques dominantes, los recursos visuales y discursivos utilizados, y examinar el papel del canal como herramienta de diplomacia pública del gobierno estadounidense ante la audiencia árabe. Para ello, se aplica una metodología descriptiva mediante análisis de contenido a todas las emisiones del programa Al-Hurra Tonight durante el mes posterior al atentado. Los resultados revelan un uso predominante de entrevistas vía satélite y reportajes interpretativos, una fuerte presencia de analistas alineados con la narrativa oficial, y una representación constante de Soleimani como amenaza para los intereses estadounidenses. Los marcos informativos responsabilizaron a Irán y a sus milicias aliadas, posicionando a Irak como escenario indirecto del conflicto. Esta narrativa justificó la acción militar y presentó la vía diplomática como alternativa legítima. Las conclusiones señalan que Al-Hurra no se limitó a informar, sino que operó como actor estratégico en la construcción de una narrativa favorable a Estados Unidos, consolidando perspectivas destinadas a moldear la percepción pública en la región árabe.",
-     "idioma_resumen": "es",
+     "resumen": "This article analyzes the narrative construction through framing employed by Al-Hurra channel in the coverage of the assassination of Iranian General Qassem Soleimani, commander of the Quds Force, which took place in January 2020. The main objective is to identify the dominant approaches, the visual and discursive resources used, and to examine the channel's role as a public diplomacy tool of the U.S. government vis-à-vis the Arab audience. To this end, a descriptive methodology is applied through content analysis to all broadcasts of the Al-Hurra Tonight program during the month following the attack. The results reveal a predominant use of satellite interviews and interpretive reporting, a strong presence of analysts aligned with the official narrative, and a consistent portrayal of Soleimani as a threat to U.S. interests. The news frames held Iran and its allied militias responsible, positioning Iraq as an indirect theater of the conflict. This narrative justified military action and presented the diplomatic path as a legitimate alternative. The conclusions indicate that Al-Hurra did not limit itself to reporting but operated as a strategic actor in the construction of a pro-U.S. narrative, consolidating perspectives aimed at shaping public perception in the Arab region.",
+     "idioma_resumen": "en",
      "licencia": {
       "nombre": "CC BY-NC 4.0",
       "url": "https://creativecommons.org/licenses/by-nc/4.0"
@@ -755,27 +776,6 @@
      "url": "https://doi.org/10.17502/mrcs.v13i2.875",
      "doi": "10.17502/mrcs.v13i2.875",
      "paginas": "m251302a02",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.17502/mrcs.v13i2.889",
-     "titulo": "Social Trust, Political Ideology and Democratic Satisfaction in Europe: A Comparative Analysis 2002–2024",
-     "idioma_titulo": "en",
-     "autores": [
-      {
-       "nombre": "José A. Lopez-Ruiz",
-       "orcid": "https://orcid.org/0000-0002-7658-2428"
-      }
-     ],
-     "resumen": "This article examines the impact of ideological polarization on generalized social trust and satisfaction with democracy in Europe using data from eleven rounds of the European Social Survey (2002–2024). The analysis adopts a comparative perspective across three regional blocs: southern European countries (EU South), the historical core of the EU (EU Core), and countries that joined after the 2004 enlargement (EU Enlarged). Non-parametric techniques and regression models are applied to explore three key dimensions: the temporal evolution of trust, the effects of political ideology, and the relationship between social trust and democratic support. The findings show that interpersonal trust has not uniformly declined across Europe; instead, divergent regional trajectories emerge: increasing trust in EU Enlarged, stability in EU South, and higher levels in the EU Core. Individuals at ideological extremes tend to exhibit different levels of trust and democratic satisfaction, though this varies significantly across regions. As a main contribution, empirical evidence confirms that social trust consistently predicts satisfaction with democracy, especially in countries with stronger democratic institutions. The study contributes to the understanding of the link between political polarization and social capital, highlighting the relevance of regional context in analyzing democratic legitimacy.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc/4.0"
-     },
-     "url": "https://doi.org/10.17502/mrcs.v13i2.889",
-     "doi": "10.17502/mrcs.v13i2.889",
-     "paginas": "m251302a01",
      "fuente": "Crossref"
     }
    ]

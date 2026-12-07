@@ -1,7 +1,7 @@
 // Copia de revistas/2525-1635.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas/2525-1635.json"] = {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2525-1635",
@@ -40,10 +40,262 @@
   "fuente_ficha": "DOAJ",
   "oai": "https://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/oai",
   "archivo": "revistas/2525-1635.json",
-  "ultimo_numero": "Vol. 11, núm. 21 (2026)",
+  "ultimo_numero": "Vol. 11, núm. 22 (2026)",
   "fuente_numeros": "OAI-PMH"
  },
  "numeros": [
+  {
+   "id": "v11-n22-2026",
+   "volumen": "11",
+   "numero": "22",
+   "anio": 2026,
+   "fecha": "2026-12-01",
+   "etiqueta": "Vol. 11, núm. 22 (2026)",
+   "fuente": "OAI-PMH",
+   "articulos": [
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1649",
+     "titulo": "Condiciones laborales de los trabajadores asalariados del sector agrícola y ganadero de la región norte de Brasil entre 2012 y 2022",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Nascimento, Carlos Alves do",
+       "orcid": null
+      },
+      {
+       "nombre": "Bezerra, Francisco Dietima da Silva",
+       "orcid": null
+      }
+     ],
+     "resumen": "Este artículo ha analizado la evolución de las condiciones laborales de los asalariados del sector agropecuario de la región norte de Brasil entre 2012 y 2022. El análisis se centra en los asalariados de las familias monoactivas, cuyos miembros se dedican exclusivamente a actividades agrícolas y ganaderas. Estas familias se clasificaron en función del número de miembros y de los ingresos familiares procedentes del trabajo asalariado en el sector agrícola y ganadero, utilizando como referencia un cuarto del salario mínimo necesario (SMN), según el DIEESE. Las condiciones laborales se analizaron a partir del Indicador de Calidad del Empleo (IQE), elaborado a partir de los microdatos de la Encuesta Nacional por Muestra de Hogares Continua (PNADC). Los resultados indican que los tipos familiares 1 y 2, con mayores niveles de ingresos por trabajo asalariado en el sector agrícola, presentan un rendimiento superior en las condiciones laborales de sus miembros en comparación con los tipos 3 y 4, lo que pone de manifiesto la heterogeneidad del mercado laboral agrícola y la manifestación desigual de los efectos de la modernización productiva. Se concluye que la dinámica reciente de la agricultura y la ganadería en la región Norte no ha generado mejoras homogéneas en las condiciones laborales, lo que refuerza la importancia de adoptar enfoques que tengan en cuenta la calidad del empleo, las desigualdades familiares y las especificidades territoriales a la hora de formular políticas públicas.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1649",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1705",
+     "titulo": "De la agroindustria a la agroecología : Desandando las trayectorias de agricultores agroecológicos de mediana y gran escala en la Región Pampeana Argentina, 1996-2023",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Azerrat, Juan Martín Inti",
+       "orcid": null
+      }
+     ],
+     "resumen": "¿Cuáles son las motivaciones de agricultores a mediana y gran escala para adoptar la agroecología y por qué deciden realizar este cambio? Este artículo se centra en las trayectorias de 21 agricultores agroecológicos de mediana y gran escala de la región pampeana para entender, a través de sus experiencias, cuáles son las posibles respuestas a esta pregunta. Mediante entrevistas semiestructuradas realizadas en los años 2021 y 2022 se indagó en profundidad acerca de las motivaciones detrás de la toma de decisiones agroecológicas. Dentro de las principales motivaciones se encontró a la agroecología como un cambio que transciende el aspecto meramente productivo y ofrece oportunidades alternativas de regeneración ambiental y de reconstrucción de una identidad rural buscadas por estos agricultores, además de una oportunidad de recuperación de la rentabilidad. La búsqueda de un sistema que garantice el equilibrio y la tranquilidad —dos objetivos importantes para estos agricultores— motiva para afrontar las múltiples dificultades y temores que implica implementar una transición agroecológica. A su vez, la relación entre la capacidad material y financiera y la velocidad y efectividad de estas transiciones es un elemento relevante para entender la diferencia entre este tipo de agricultores y otros de pequeña escala, y permite entender a la agroecología como una alternativa diversa a múltiples problemáticas del agro.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1705",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1677",
+     "titulo": "De suelos agrícolas a suelos energéticos: Nuevos regímenes de propiedad de la tierra provocados por crisis hídrica en el secano interior de la Región de O’Higgins-Chile",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Escalona Thomas, Daniela",
+       "orcid": null
+      },
+      {
+       "nombre": "Foigelmann Esparza, Valentina",
+       "orcid": null
+      },
+      {
+       "nombre": "Gac, Daniella",
+       "orcid": null
+      }
+     ],
+     "resumen": "El estudio se centra en cómo la agroindustria dominante en las últimas décadas ha modificado las relaciones con la tierra y el agua, profundizando la privatización y el acaparamiento de estos recursos, afectando a pequeños y medianos productores agrícolas. La investigación se sitúa en el secano interior de la región de O’Higgins (Chile) y se aborda la noción de metabolismo territorial para ahondar en los intercambios materiales entre seres humanos y naturaleza. Se destaca cómo la crisis hídrica ha generado una “fractura metabólica”, alterando tanto el ciclo natural de los recursos naturales como las dinámicas socioeconómicas de la zona estudiada. Los resultados evidencian la emergencia de nuevos usos y formas de tenencia de la tierra, donde áreas tradicionalmente dedicadas a la agricultura familiar campesina son utilizadas para proyectos de energía solar. Estos cambios, enmarcados en un contexto de políticas energéticas enfocadas en energías renovables, han generado nuevos conflictos y desafíos para las comunidades locales. Las conclusiones dan cuenta de la necesidad de un manejo territorial más participativo y democrático, con urgencia en un enfoque más equitativo y sostenible para la gestión del territorio frente a los desafíos presentados por el modelo extractivista y la crisis climática.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1677",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1662",
+     "titulo": "Estudio sobre la formación histórica de Teófilo Otoni, a partir de la comunidad rural de Jaqueira (Minas Gerais, Brasil)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Souza, Andrey Lopes de",
+       "orcid": null
+      },
+      {
+       "nombre": "Afonso, André Santiago",
+       "orcid": null
+      },
+      {
+       "nombre": "Dalmo, Francisco César",
+       "orcid": null
+      },
+      {
+       "nombre": "Lima, Josélia Barroso Queiroz",
+       "orcid": null
+      },
+      {
+       "nombre": "Vincha, Kellem Regina Rosendo",
+       "orcid": null
+      },
+      {
+       "nombre": "Giovanelli, Luan Brioschi",
+       "orcid": null
+      },
+      {
+       "nombre": "Santos, Márcio Achtschin",
+       "orcid": null
+      }
+     ],
+     "resumen": "El presente artículo tiene como objeto de estudio el proceso de formación sociohistórica de la comunidad rural de Jaqueira, situada en la región sur de Teófilo Otoni, en Minas Gerais. A partir de la metodología de la historia oral, se realizaron entrevistas a los vecinos más antiguos, con el fin de identificar los cambios y las continuidades en los diversos aspectos de la vida comunitaria. Inspirándonos en la microhistoria y en el enfoque espacial de la comunidad de Jaqueira, ha sido posible identificar procesos históricos vinculados a la dimensión más amplia del proceso de formación sociohistórica a escala regional y nacional, tanto en Teófilo Otoni como en el valle del Mucuri, caracterizados por un intenso flujo migratorio (tanto interno como de extranjeros), la concentración de la propiedad de la tierra y la exclusión social de sectores de la población de la región que se vieron atraídos a la ciudad en busca de mejores condiciones de vida.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1662",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1663",
+     "titulo": "Las asociaciones campesinas como sistemas socioecológicos territoriales: Lecciones para la extensión rural desde el proyecto Cundinamarca más innovadora, Colombia",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Castro Ricaurte, Danilo",
+       "orcid": null
+      },
+      {
+       "nombre": "Parra Cortés, Rosa Inés",
+       "orcid": null
+      }
+     ],
+     "resumen": "La reactivación económica rural tras perturbaciones globales exige marcos analíticos capaces de integrar las dimensiones biofísicas, organizativas e institucionales de los territorios. Aunque los sistemas socioecológicos (SSE) han sido ampliamente utilizados para estudiar agroecosistemas y recursos de uso común, su aplicación para comprender las asociaciones campesinas como unidades organizativas de los sistemas socioecológicos ha sido escasamente explorada. Este artículo analiza las lecciones aprendidas del proyecto Cundinamarca más innovadora, una estrategia de extensión rural universitaria que benefició a 5.735 productores pertenecientes a 137 organizaciones campesinas de ocho provincias de Cundinamarca (Colombia). Mediante talleres de diagnóstico rural participativo (TDRP), matrices de determinantes agroecológicos y el marco de los sistemas socioecológicos de Ostrom, se caracterizaron los principales componentes biofísicos, organizativos e institucionales de las asociaciones participantes. Los resultados evidenciaron que las asociaciones campesinas no funcionan como unidades productivas especializadas, sino como organizaciones multifuncionales que integran actividades agrícolas, pecuarias, agroindustriales, comerciales y de gestión. Independientemente del agroecosistema al que pertenecían, las organizaciones coincidieron en priorizar el fortalecimiento de capacidades relacionadas con administración, mercadeo y gobernanza, lo que indica que las principales vulnerabilidades del sistema trascienden las condiciones biofísicas y se concentran en las capacidades organizativas e institucionales. Estos hallazgos permiten interpretar las asociaciones campesinas como sistemas socioecológicos territoriales, ampliando la escala tradicional de análisis de los SSE hacia el nivel organizativo. Desde esta perspectiva, la extensión universitaria deja de entenderse únicamente como un mecanismo de transferencia tecnológica para convertirse en una estrategia de fortalecimiento de la gobernanza, el aprendizaje colectivo y la resiliencia territorial.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1663",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1668",
+     "titulo": "Regulando cadenas agroalimentarias mediante certificación en México: El caso de la Round Table on Sustainable Palm Oil (RSPO)",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Renard, Marie-Christine",
+       "orcid": null
+      },
+      {
+       "nombre": "Gómez Pérez, Dolores",
+       "orcid": null
+      },
+      {
+       "nombre": "Olvera Martínez, José Alfredo",
+       "orcid": null
+      },
+      {
+       "nombre": "López Antonio, Heriberto",
+       "orcid": null
+      }
+     ],
+     "resumen": "El código RSPO (Round Table on Sustainable Palm Oil) para el aceite de palma pertenece a la categoría de los llamados estándares voluntarios sustentables de certificación. Este artículo muestra como la decisión de las corporaciones multinacionales de abastecerse de aceite de palma certificado en respuesta a campañas de consumidores y de ONG contra los daños ambientales de las plantaciones en Asia repercute hacia abajo en toda la cadena de suministro, hasta llegar a los productores primarios del sur del estado de Chiapas, México. Los programas gubernamentales de reconversión productiva impulsaron plantaciones de palma de aceite en tierras antes dedicadas a la ganadería y otros cultivos, en zonas de alto valor ecológico. La palma de aceite es el cultivo de mayor rentabilidad y ha mejorado la economía de los productores, que no van a abandonar a pesar de las presiones del gobierno y de ambientalistas. En este contexto, desde las corporaciones industriales multinacionales, utilizadores últimos del aceite, llega la exigencia de la certificación RSPO. El artículo argumenta que, a pesar de presentarse como una norma voluntaria, la certificación RSPO es en realidad obligatoria, ya que los productores deben asumir los costos de cumplimiento para poder vender sus frutos.",
+     "idioma_resumen": "es",
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1668",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1797",
+     "titulo": "Reseña de Alfonsina Albertí, José Martín Bageneta y Melina Neiman (coord.) (2026). Ruralidades en transición Estado, trabajo y territorios en la Argentina actual: Buenos Aires, Teseo, 370 páginas, ISBN 978-987-723-540-1. DOI: 10.55778/ts877235401. https://www.teseo.com.ar/ruralidadesentransición",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Traficante, Micaela",
+       "orcid": null
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1797",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1795",
+     "titulo": "Reseña de Andrea Geanina Gómez Herrera et. al. (comp.) (2026). Atlas de los movimientos socioespaciales y socioterritoriales de América Latina y el Caribe: Buenos Aires: Consejo Latinoamericano de Ciencias Sociales (CLACSO), 705 páginas. ISBN 978-631-308-321-3. https://libreria.clacso.org/publicacion.php?p=4733&c=1",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Batkis, Julio Miguel",
+       "orcid": null
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1795",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    },
+    {
+     "id": "oai:ojs.ceil-conicet.gov.ar:article/1826",
+     "titulo": "Reseña de Leonilde Servolo de Medeiros & Sergio Pereira Leite (Orgs.) (2025). Entre continuidades, mudanças e novas institucionalidades: Políticas públicas e meio rural brasileiro nos governos Lula e Dilma (2003-2014): Consequência Editora. 442 páginas. ISBN: 978-65-87145-89-1",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "de Andrade Silva, Keyty",
+       "orcid": null
+      }
+     ],
+     "resumen": null,
+     "idioma_resumen": null,
+     "licencia": {
+      "nombre": "CC BY-NC-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+     },
+     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1826",
+     "doi": null,
+     "paginas": null,
+     "fuente": "OAI-PMH"
+    }
+   ]
+  },
   {
    "id": "v11-n21-2026",
    "volumen": "11",
@@ -736,405 +988,6 @@
       "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
      },
      "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1584",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    }
-   ]
-  },
-  {
-   "id": "v10-n19-2025",
-   "volumen": "10",
-   "numero": "19",
-   "anio": 2025,
-   "fecha": "2025-06-05",
-   "etiqueta": "Vol. 10, núm. 19 (2025)",
-   "fuente": "OAI-PMH",
-   "articulos": [
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1388",
-     "titulo": "El desarrollo del agronegocio forestal en la provincia de Misiones (Argentina) y las reacciones locales a su expansión, 1996-2021",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Gareis, Luisina",
-       "orcid": null
-      }
-     ],
-     "resumen": "En este artículo se abordan las transformaciones materiales y simbólicas derivadas de la llegada en 1996 de la empresa transnacional Arauco SA. a la provincia de Misiones en la región noreste de Argentina, momento a partir del cual se consolida de manera progresiva el modelo de agronegocio forestal en la región. Se propone una periodización de la trayectoria de la empresa y de las respuestas desplegadas por la población local frente al avance de dicho modelo. El análisis se centra en cuestiones tales como el acaparamiento de tierras, las modificaciones introducidas en los procesos productivos y las estrategias de legitimación impulsadas por la empresa, ancladas en la retórica de la agenda ambiental global. Las respuestas sociales examinadas incluyen movilizaciones de trabajadores forestales, ocupaciones de tierras, la consolidación de dos parajes rurales y acciones directas contra la empresa articuladas a partir de un discurso ambientalista.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1388",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1393",
-     "titulo": "Experiencia pedagógica de la contabilidad popular en Colombia. Una mirada hacia las prácticas, técnicas y sentidos temáticos en organizaciones sociales y comunitarias",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Gómez-Zapata, Yuliana",
-       "orcid": null
-      },
-      {
-       "nombre": "Rodríguez-Triana, Maria Alejandra",
-       "orcid": null
-      },
-      {
-       "nombre": "Usma-Zuleta, Leidy Jhojana",
-       "orcid": null
-      }
-     ],
-     "resumen": "La contabilidad popular es una práctica político-pedagógica que busca resignificar las prácticas contables en organizaciones sociales, comunitarias y de economías solidarias, diferentes de las de la empresa que tradicionalmente ha sido protagonista en la estructura social, política y económica del capital. Esta contabilidad se ha construido a partir de las bases de la educación popular, pues gracias a sus postulados epistemológicos, ontológicos y pedagógicos desde 2020 se han podido forjar procesos formativos con diversas organizaciones en Colombia. El objetivo de la investigación que plantea este artículo es analizar el entramado pedagógico de la contabilidad popular desde las prácticas, técnicas y sentidos que acompañan el abordaje de las necesidades económicas y contables de contextos organizacionales sociales, comunitarios y de economía solidaria en Colombia. Metodológicamente el proceso estuvo orientado desde la investigación cualitativa, el paradigma socio-crítico y el método dialógico-conversacional, como una apuesta para dotar de sentido esas formas alternativas de hacer y tejer conocimiento en el sur global. Se identificaron tres prácticas pedagógicas a partir de la recuperación de la experiencia, el acercamiento y la complicidad del equipo de talleristas de contabilidad popular, así como se especifican las técnicas y contenidos utilizados hasta el momento.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1393",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1398",
-     "titulo": "Hacerse agricultor. Experiencias formativas de jóvenes rurales en el noreste argentino",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Padawer, Ana",
-       "orcid": null
-      },
-      {
-       "nombre": "Hirsch, Mercedes",
-       "orcid": null
-      },
-      {
-       "nombre": "Golé, Carla",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este artículo analiza las experiencias formativas agrícolas de jóvenes criollos/as, colonos/as y mbya guaraní del sudoeste de la provincia de Misiones, Argentina. A partir de un trabajo de campo etnográfico colectivo de más de una década, reconstruye las identificaciones juveniles a partir del aprendizaje de técnicas agrícolas, mediante la participación periférica legítima en los quehaceres cotidianos de chacras, comunidades y escuelas. Concluimos que, a través de dichas prácticas, la juventud genera un involucramiento afectivo y moral que configura nuevas formas de habitar el espacio social rural intercultural misionero.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1398",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1386",
-     "titulo": "Hacia un nuevo paradigma en agricultura, alimentación y salud. Derechos, soberanía alimentaria y sustentabilidad",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Carreño-Aguirre, Cristina",
-       "orcid": null
-      },
-      {
-       "nombre": "Goez Rueda, Juan Diego",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este artículo analiza la evolución del campo del conocimiento en agricultura, alimentación y salud, y su importancia para la formación universitaria. Para ello, se empleó la metodología de síntesis narrativa con búsqueda en las bases de datos bibliográficas Scielo, Google Académico y PubMed en español, inglés y portugués, sin límites de fecha. Se identificaron cinco fases que muestran un paradigma en movimiento desde sus bases fundacionales hacia un paradigma emergente que integra la sustentabilidad, los derechos humanos, la soberanía alimentaria y nuevas apuestas como la salud global, la salud planetaria o la salud ambiental. Este nuevo paradigma propone una comprensión sistémica de los problemas en el campo, superando los enfoques disciplinarios del conocimiento para avanzar hacia enfoques interdisciplinares que reconozcan la complejidad de la realidad en la que vivimos, lo que representa un desafío para la educación universitaria, que debe incorporar nuevas perspectivas curriculares, epistemológicas y pedagógicas para la formación de profesionales comprometidos con el bienestar humano y del planeta.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1386",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1496",
-     "titulo": "Introducción al Dossier Economías campesinas y soberanía alimentaria: miradas desde la educación, la cultura y el territorio",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Duque Cardona, Natalia",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este dossier busca mostrar el trabajo intelectual y también político que compañeras y compañeros realizan en el contexto académico latinoamericano para reflexionar a través de algunas experiencias y propuestas sobre formas de vincularnos con la natura, para ser capaces de crear, contar e insistir en otras historias de un mundo sin progreso. Responde a la necesidad de aportar a la disminución de las desigualdades sociales en la región, y de manera puntual en las ruralidades, que son los territorios donde se concentran injusticias sociales, económicas, de género y ambientales, entre otras. Específicamente, es fundamental en términos educativos trascender hacia una mirada que se despliegue de modo multidimensional y que repercuta en la configuración de comunidades fortalecidas, autónomas y con capacidad de gestión.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1496",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1404",
-     "titulo": "Justicia ambiental: cómo nos hacemos cargo desde la educación y la cultura",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Duque-Cardona, Natalia",
-       "orcid": null
-      },
-      {
-       "nombre": "Quintero López , Dayro León",
-       "orcid": null
-      },
-      {
-       "nombre": "Pino Granada, Fabian",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este artículo tiene como propósito analizar cómo, en medio de una profunda crisis ecológica, las injusticias sociales requieren un abordaje mediante enfoques que reduzcan las distancias entre cultura y natura para poner en el centro el vínculo entre lo humano y lo no humano, dando lugar a la comprensión de los bienes comunes y de los costos ambientales que hoy asumimos como especie. Para ello, retomando principalmente los resultados de una revisión bibliográfica, plantea la justicia ambiental como un ideal para abordar desde el ambientalismo popular las desigualdades que nos atraviesan y profundizan: las que se dan entre las generaciones actuales y las que vendrán, las ancladas en el sistema patriarcal, la vinculada con el racismo ambiental, la de clases y la internacional por la que la mayoría de las potencias consumen más recursos de los que cada país puede generar. Se plantean la educación y la cultura como espacios que, a través de estrategias formativas, posibilitan la alfabetización ambiental y con ello, contribuyen a la justicia ambiental.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1404",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1408",
-     "titulo": "La construcción de confianza en mercados feriales de alimentación saludable del Área Metropolitana de Buenos Aires, Argentina",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Nardacchione, Gabriel",
-       "orcid": null
-      },
-      {
-       "nombre": "Blasi, Bruno",
-       "orcid": null
-      }
-     ],
-     "resumen": "En este artículo indagamos sobre las formas en que la confianza se construye entre productores y consumidores involucrados en el intercambio comercial de productos \"saludables\" que se lleva a cabo en mercados feriales de cercanía en el Área Metropolitana de Buenos Aires, organizados por la Asociación Civil Sabe la Tierra. El estudio realizado surgió de una propuesta etnográfica a desplegar en dichos espacios mediante una estrategia metodológica cualitativa que incluyó observación participativa, entrevistas y análisis de documentos. Mostramos de qué manera la confianza es el resultado de un esfuerzo constante elaborado en y por el vínculo entre productores y consumidoresa partir de tres dispositivos: uno basado en la cercanía entre productores y consumidores; otro en los conocimientos expertos de los productores; y un tercero resultante de la dimensión afectiva de dicho vínculo. Esta confianza resulta central para la sostenibilidad de la feria y da crédito a las actividades que allí se desarrollan. Finalmente, reflexionamos sobre la fragilidad de dicha confianza y sobre la emergencia de situaciones problemáticas que, eventualmente, pueden reforzarla.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1408",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1479",
-     "titulo": "La construcción de un modelo de desarrollo alternativo para el campo. El programa Sembrando Vida en Chiapas, México",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Martínez Borrego, Alma Estela",
-       "orcid": null
-      },
-      {
-       "nombre": "Ramírez Ramos, Yoame",
-       "orcid": null
-      }
-     ],
-     "resumen": "El presente artículo tiene como objetivo mostrar la manera en que se está construyendo un nuevo modelo de desarrollo rural en México -en contraposición al vigente hasta el año 2018-a través de la puesta en marcha del programa gubernamental Sembrando Vida en la región Soconusco, municipio de Acacoyagua, estado de Chiapas. El programa tiene como objetivo modificar las dinámicas productivas, combatir la pobreza en comunidades con alto rezago económico y degradación ambiental, así como incidir en las formas de organización y reproducción social comunitaria. El texto es el resultado del trabajo de campo realizado en diferentes localidades, en las que se aplicó un cuestionario y se realizaron entrevistas semiestructuradas a los “sembradores” y al personal operativo que participa en el programa. Se identifican cambios en el territorio y en la reorganización del sistema productivo y el trabajo colectivoa través de las Comunidades de Aprendizaje Campesino. Sus principales efectos son el paso de un sistema de cultivo agrícola intensivo a uno agroecológico y el aumento de la participación social. Se prioriza, por tanto, el manejo sustentable de los recursos naturales de manera colectiva por encima de su explotación indiscriminada e individual como se había hecho hasta entonces; a su vez, las formas de trabajo colectivas dan pie a la reconstrucción del tejido social.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1479",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1483",
-     "titulo": "Los regímenes alimentarios en la región salinera de Puebla (México) y la comercialización alternativa con base en la autenticidad, la justicia y la sostenibilidad",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Domínguez Arista, David Rodolfo",
-       "orcid": null
-      },
-      {
-       "nombre": "Rosales ortega, Rocío",
-       "orcid": null
-      }
-     ],
-     "resumen": "Con base en el enfoque de los regímenes alimentarios, analizamos los cambios que experimentó la producción de sal en México, y en específico la producción de “sal de manantial” en la región Mixteca de Puebla. Estudiamos tres experiencias de organización y distribución de sal artesanal mediante la incorporación de los valores de autenticidad, justicia y sostenibilidad, para participar en el mercado. Con base en la metodología cualitativa se realizaron visitas de campo y 35 entrevistas semiestructuradas a productores, cooperativistas, comercializadores y a distintas asociaciones. Es posible concluir que actualmente, incluso en regiones con producciones locales de pequeña escala vinculadas a mercados regionales, los productores de “sal de manantial” han encontrado nuevos nichos de mercado formados por consumidores que prefieren alimentos locales.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1483",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1476",
-     "titulo": "Mujeres en red de consumo solidario. Estrategia intercultural y de defensa del territorio en Yucatán, México",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Munguía Gil, María Teresa",
-       "orcid": null
-      },
-      {
-       "nombre": "Méndez Cárdenas, Germán",
-       "orcid": null
-      }
-     ],
-     "resumen": "La comunidad de Ixil con tierras ejidales de uso común en el estado de Yucatán (México) enfrenta conflictos territoriales derivados de intentos de despojo del territorio y de la imposición de megaproyectos neoliberales para explotar los recursos naturales. El estudio cualitativo etnográfico, con base en entrevistas temáticas realizadas de manera individual y grupal a cuatro mujeres, ofrece una visión contextualizada de las motivaciones y experiencias vividas en las dinámicas de resistencia y lucha por las tierras de Ixil. Su objetivo es defender el territorio y resistir a las amenazas externas de despojo por megaproyectos, y desafiar las estructuras patriarcales y coloniales, así como las relaciones interculturales de dominación. El estudio muestra los procesos interculturales y desafíos que viven las mujeres pioneras en la defensa del territorio y de su proceso productivo, y cómo esto ha sido fundamental para su proceso de empoderamiento y comunalidad. También pone de manifiesto las contradicciones interculturales y las dinámicas sistémicas de poder que amenazan las iniciativas de producción y soberanía alimentaria como estrategia de defensa del territorio. Ser guardianas del territorio requiere de múltiples estrategias de fortalecimiento del tejido social y de prácticas de comunalidad para resistir a las múltiples dimensiones y actores de la colonialidad.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1476",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1433",
-     "titulo": "Paisajes rurales \"ocultos\" como posibilidad de diversificación de destinos turísticos en la provincia de Mendoza, Argentina",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Suden, Clarisa",
-       "orcid": null
-      }
-     ],
-     "resumen": "El concepto de patrimonio ha ido evolucionando a lo largo del tiempo: las concepciones más recientes lo comprenden en una dimensión territorial y como un proceso o construcción social. En este sentido, el paisaje surge como elemento representativo de este cambio de escala de observación y del análisis patrimonial; considerando la presencia de algunos de sus componentes dominantes es posible establecer una tipología. En esta se focaliza el presente artículo, que toma como área de estudio el distrito Los Barriales del departamento Junín, provincia de Mendoza, Argentina. Mediante un enfoque metodológico mixto que articula estrategias cualitativas y cuantitativas, el objetivo es visibilizar sus paisajes y patrimonio agrario y evaluar su incorporación en (potenciales) circuitos turísticos. Entre los resultados obtenidos, se destaca la gran cantidad y diversidad de paisajes rurales existentes en la predominante zona rural, con una extensa trayectoria e identidad sociocultural y con mucho potencial, pero invisibilizados desde el punto de vista de su puesta en valor patrimonial y turística.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1433",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1502",
-     "titulo": "Reseña de Eunice Sueli Nodari, Facundo Rojas, Juan Manuel Cerdá y Samira Peruchi Moretto, organizadores (2024). Historia ambiental de la vitivinicultura americana. Cinco siglos de territorios y naturaleza en torno al vino: São Leopoldo: Oikos Editora, 428 páginas. ISBN: 978-65-5974-263-9",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Tonolli, Alejandro",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1502",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1506",
-     "titulo": "Reseña de Gabriela Schiavoni, compiladora (2024). Técnicas que alimentan. Conocimiento y valorización de productos de la pequeña agricultura de Misiones: Posadas: Editorial Universitaria Universidad Nacional de Misiones, 354 páginas, ISBN 978-950-579-576-5",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Winikor Wagner, Mariana",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1506",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1513",
-     "titulo": "Reseña de Hubert Carton de Grammont. Paola Mascheroni. Alberto Riella. Kim Sánchez, coordinadores (2025). Mercados de trabajos rurales, desigualdades y vulnerabilidad social en América latina : Buenos Aires: CLACSO/ Colección Grupos de Trabajo. 472 págs. ISBN 978-987-813-957-9",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Quaranta, Germán",
-       "orcid": null
-      }
-     ],
-     "resumen": null,
-     "idioma_resumen": null,
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1513",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1379",
-     "titulo": "Trabajadores mexicanos en el sector de la apicultura en Canadá",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Saldaña Ramírez, Adriana",
-       "orcid": null
-      }
-     ],
-     "resumen": "Este artículo presenta los resultados preliminares de una investigación llevada a cabo en el estado de Morelos, México, centrada en hombres que participan en el Programa de Trabajadores Agrícolas Temporales México – Canadá (PTAT) y que se desplazan temporalmente a Canadá para trabajar en la apicultura. El objetivo es caracterizar a estos trabajadores y analizar el mercado de trabajo en el que se insertan, destacando las particularidades de éste en comparación con el sector de frutas y hortalizas. La investigación se desarrolló entre 2019 y 2024, utilizando datos estadísticos proporcionados por la Secretaría del Trabajo y Previsión Social (STPS) sobre la cantidad de mexicanos dedicados a la apicultura en Canadá, incluyendo el tipo de trabajador, género, entidad y localidad de origen, así como información del empleador. Estos registros abarcan un periodo de 10 años, desde 2012 hasta 2022. Paralelamente, se realizó trabajo de campo con 28 apicultores en diversas comunidades de Morelos, quienes fueron entrevistados junto a sus familias y, en algunos casos, se efectuaron recorridos en sus propios apiarios. Las indagaciones se basan en un enfoque etnográfico. Los resultados muestran que este sector emplea mayoritariamente a hombres de mediana edad, con conocimientos sobre insectos y técnicas apícolas adquiridos en sus lugares de origen. Además, tres municipios de Morelos aportan más de la mitad de los trabajadores de la entidad. En este sector, a diferencia de otros dentro del PTAT, se observan con mayor claridad las relaciones paternalistas entre empleadores y empleados, quienes mantienen un contacto constante en el entorno laboral como en las viviendas durante el periodo de trabajo, e incluso en diferentes momentos del año cuando los trabajadores están en sus lugares de origen.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1379",
-     "doi": null,
-     "paginas": null,
-     "fuente": "OAI-PMH"
-    },
-    {
-     "id": "oai:ojs.ceil-conicet.gov.ar:article/1423",
-     "titulo": "“No tenemos tiempo”. El uso de la entrevista grupal a cosecheras en el marco de organizaciones sindicales",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Mercado Mott, Macarena",
-       "orcid": null
-      },
-      {
-       "nombre": "Lombardi Mayán, Julia",
-       "orcid": null
-      },
-      {
-       "nombre": "Albertí, Alfonsina",
-       "orcid": null
-      }
-     ],
-     "resumen": "El artículo tiene por objetivo exponer dos experiencias de trabajo de campo en las que se utilizó la entrevista grupal como técnica de producción de datos primarios. Las entrevistas fueron planificadas en un formato tradicional de entrevista individual y semi-estructurada, para ser aplicadas a mujeres cosecheras de las producciones de yerba mate y limón, en sendas regiones agrícolas de la Argentina. Ante el impedimento planteado por las mujeres de “falta de tiempo”, se recurrió a la estrategia de la entrevista grupal, modificando y adaptando la herramienta de producción de datos a esta situación. En un caso, las entrevistas se aplicaron a mujeres cosecheras de yerba mate (tareferas) en la localidad de Andresito, provincia de Misiones (noviembre de 2019); en el segundo caso, a mujeres cosecheras de limón en la localidad de Santa Lucía, provincia de Tucumán (agosto de 2023). En este artículo se reflexiona sobre los aportes, especificidades y limitaciones que presenta esta herramienta de construcción de datos primarios.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0"
-     },
-     "url": "https://ojs.ceil-conicet.gov.ar/index.php/revistaalasru/article/view/1423",
      "doi": null,
      "paginas": null,
      "fuente": "OAI-PMH"

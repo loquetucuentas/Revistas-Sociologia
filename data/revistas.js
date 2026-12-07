@@ -1,7 +1,7 @@
 // Copia de revistas.json para abrir la aplicación sin servidor.
 (window.DATOS_REVISTAS = window.DATOS_REVISTAS || {})["revistas.json"] = {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "fuentes": [
   "DOAJ",
@@ -1256,7 +1256,7 @@
    "fuente_ficha": "DOAJ",
    "oai": "https://www.ceil-conicet.gov.ar/ojs/index.php/revistaalasru/oai",
    "archivo": "revistas/2525-1635.json",
-   "ultimo_numero": "Vol. 11, núm. 21 (2026)",
+   "ultimo_numero": "Vol. 11, núm. 22 (2026)",
    "fuente_numeros": "OAI-PMH"
   },
   {
@@ -1337,7 +1337,7 @@
    "descripcion": null,
    "fuente_ficha": "DOAJ",
    "archivo": "revistas/2215-275X.json",
-   "ultimo_numero": "Vol. 12, núm. 2 (2026)",
+   "ultimo_numero": "Vol. 14, núm. 2 (2026)",
    "fuente_numeros": "Crossref"
   },
   {

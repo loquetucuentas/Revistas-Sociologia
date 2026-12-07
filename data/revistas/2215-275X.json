@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generado": "2026-11-30T15:29:27+00:00",
+ "generado": "2026-12-07T15:24:44+00:00",
  "es_prueba": false,
  "revista": {
   "id": "2215-275X",
@@ -37,10 +37,221 @@
   "descripcion": null,
   "fuente_ficha": "DOAJ",
   "archivo": "revistas/2215-275X.json",
-  "ultimo_numero": "Vol. 12, núm. 2 (2026)",
+  "ultimo_numero": "Vol. 14, núm. 2 (2026)",
   "fuente_numeros": "Crossref"
  },
  "numeros": [
+  {
+   "id": "v14-n2-2026",
+   "volumen": "14",
+   "numero": "2",
+   "anio": 2026,
+   "fecha": "2026-11-25",
+   "etiqueta": "Vol. 14, núm. 2 (2026)",
+   "fuente": "Crossref",
+   "articulos": [
+    {
+     "id": "10.15517/h6j6jd71",
+     "titulo": "<b>Análisis de los sistemas constructivos ancestrales en las viviendas patrimoniales de Bahía de Caráquez: Adaptación y preservación cultural </b><b>en la arquitectura contemporánea</b>",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Danny Emir Alcívar Vélez",
+       "orcid": "https://orcid.org/0000-0003-4534-1469"
+      }
+     ],
+     "resumen": "This study addresses an approach to the preservation and adaptation of ancestral construction systems in the heritage homes of Bahía de Caráquez, Ecuador. Through a mixed methodology, mainly documentary research, field observation and experimental analysis, the physical and mechanical properties of the materials used in the reproduction of these ancestral construction systems were identified and described. Four representative homes were selected to evaluate the applicability of these systems in contemporary architectural design. The results highlight that traditional techniques, such as the use of bahareque and guadua cane, offer significant advantages in terms of sustainability, thermal comfort and cultural connection with the environment. However, limitations related to durability and maintenance are identified, which can be mitigated through the integration of modern materials and the development of public policies aimed at conservation. Therefore, the combination of ancestral and contemporary approaches not only improves the functionality and structural safety of buildings, but also promotes local economic development and strengthens cultural identity. The implementation of educational programs and demonstration projects is proposed as a strategy to encourage the use of these techniques, ensuring their relevance and viability in the architectural context and sustainability in the built environment.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/h6j6jd71",
+     "doi": "10.15517/h6j6jd71",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/a6qw9645",
+     "titulo": "<b>Análisis geoespacial del flujo vehicular metropolitano de Santa Cruz, Bolivia</b>",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Ricardo Ruiz-Garvia",
+       "orcid": "https://orcid.org/0000-0002-7448-6707"
+      },
+      {
+       "nombre": "Cristhian Vaca Guzman",
+       "orcid": "https://orcid.org/0000-0003-4380-2882"
+      }
+     ],
+     "resumen": "The article aims to identify the areas of greatest traffic congestion and analyze its intensity at different times, both in the metropolitan area of Santa Cruz and in the city of Santa Cruz de la Sierra, using geospatial analysis tools. For this, data from Google Traffic was collected at specific time slots (8:00, 10:00, 12:00, 16:00, and 18:00), and heat maps were generated using QGIS, focusing on the main roads of the city. The results reveal that critical congestion points are concentrated in the markets and at the signalized intersections of the ring roads, with peak congestion occurring at 8:00 and 18:00. The discussion focuses on four key factors: modalities, highlighting the lack of multimodal connectivity in the transport system; infrastructure, emphasizing the need to restore the originally planned structure for the city; appropriation, underlining the congestion caused in markets by the disorganized occupation of public space; habits and customs, analyzing how fuel subsidies incentivize the widespread use of private transportation. Finally, the conclusions suggest optimizing public transport, improving road infrastructure, and promoting proximity urbanism strategies to progressively reduce the traffic congestion problems faced by the metropolitan area.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/a6qw9645",
+     "doi": "10.15517/a6qw9645",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/d6see328",
+     "titulo": "<b>Análisis urbano de las condiciones de habitabilidad en la ciudadela Nuevo Portoviejo, Provincia de Manabí, República del Ecuador</b>",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Robinson Vela Pico",
+       "orcid": "https://orcid.org/0009-0005-9390-8388"
+      },
+      {
+       "nombre": "Joyce Vélez Acosta",
+       "orcid": "https://orcid.org/0009-0008-1073-2455"
+      },
+      {
+       "nombre": "Betsy Moretta Macías",
+       "orcid": "https://orcid.org/0000-0001-7641-2501"
+      }
+     ],
+     "resumen": "This research analyzes the habitability conditions in the Nuevo Portoviejo neighborhood, located on the outskirts of the Portoviejo canton, Francisco Pacheco parish, in the province of Manabí, Ecuador. It is a high-density area with 4,408 inhabitants spread over 46.50 hectares, mainly composed of single-family homes in a peri-urban zone. The study adopts a comprehensive approach that considers physical, environmental, and psychological aspects of the living space. It begins by identifying key issues such as insecurity, lack of basic services, and urban segregation. The main objective is to evaluate the level of urban habitability, following the methodological guidelines proposed by Garfias, to better understand the quality of the environment and its impact on residents' daily lives. This is an exploratory study that uses a mixed methodology, combining documentary review, fieldwork, observation forms, focus groups, and thematic maps. These tools are applied in three phases, each aligned with a specific analytical approach. The results reveal that the neighborhood exhibits a medium-low level of habitability, influenced by factors that negatively affect residents’ quality of life and limit the area’s comprehensive urban development.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/d6see328",
+     "doi": "10.15517/d6see328",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/pvkmq075",
+     "titulo": "<b>Borraduras e invisibilidades: imágenes técnicas, vigilancia, violencia y resistencia</b>",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Luis Alberto Del Valle-Ferreto",
+       "orcid": "https://orcid.org/0009-0005-2635-1399"
+      }
+     ],
+     "resumen": "This article examines the role of surveillance images, exploring how technologies of control produce both surveillance and erasure, and simultaneously configure subjectivity and exclusion. Such operative images not only document but also configure a ubiquitous regime of visuality, and their production invisibilizes both the subjects and the structures of violence that produce them. However, technical images, although designed for surveillance and control, can be reappropriated and reinterpreted as vestiges, ashes or traces of erased alterities: fragments that allow us to reconstruct histories of exclusion and power. This article proposes that these images can become archives of violence and resistance, whose traces can be recovered in an aesthetic and political key. Finally, the paper analyzes some possible strategies of subversion that reveal the tension between surveillance and resistance in the contemporary context of technical image production.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/pvkmq075",
+     "doi": "10.15517/pvkmq075",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/byxsyd41",
+     "titulo": "<b>Dinámica de la Planificación en el Espacio Urbano: Crecimiento Morfológico Espacial de Portoviejo</b>",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Sebastián Zambrano Medrano",
+       "orcid": "https://orcid.org/0009-0003-5101-5077"
+      },
+      {
+       "nombre": "Douglas Pichucho Morales",
+       "orcid": "https://orcid.org/0000-0002-1040-4215"
+      }
+     ],
+     "resumen": "The purpose of this research was to analyze a Latin American urban model, using the city of Portoviejo as a case of study, to examine its morphological and spatial characteristics shaped by planning. The aim was to identify the underlying problems and their impacts on the configuration of the urban fabric, as well as on the dynamics of growth in the surrounding area. Portoviejo faces multiple issues related to its planning system, including phenomena such as gentrification, migration, social exclusion, intensive urbanization, expansion, and urban duality, all within a dispersed city model. A study of the historical growth of the urban fabric was conducted, based on two key variables: the spatial, which helps to understand the genesis of the urban structure; and the morphological, which related to the formal dynamics of the city shaped by human needs. The research applies two dimensions: historical and socio-spatial, considering past, present, and future models, to reveal how the urban space has been shaped, influenced by the positioning of regional facilities and the need for proximity to natural resources or agricultural areas.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/byxsyd41",
+     "doi": "10.15517/byxsyd41",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/zwh8mc65",
+     "titulo": "<b>Diseño Urbano Estratégico: ¿Qué elementos de diseño pueden mejorar la Habitabilidad en Proyectos de uso Residencial?</b>",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Yamil Hasbun Chavarria",
+       "orcid": "https://orcid.org/0000-0002-3339-8559"
+      },
+      {
+       "nombre": "Hansi Alvarado Rojas",
+       "orcid": "https://orcid.org/0009-0008-3287-9757"
+      },
+      {
+       "nombre": "Diego Umaña Pizarro",
+       "orcid": "https://orcid.org/0009-0008-0976-4337"
+      }
+     ],
+     "resumen": "This paper aims to provide designers and decision makers with practical tools aimed at improving their skills in the design of low-income housing projects through the practical knowledge and use of a series of key aspects relating to building typologies, environmental psychology, and urban forestry as a climate regulators. These practical tools, in turn, are conceived as agents for improving landscape and public space aesthetics, while simultaneously being capable of comprehensively improving the quality of life for the site's residents and visitors. In order to place the analysis of the potential of the tools offered, their applicability will be tested in a social housing project in the community of Esparzol, Esparza, in the province of Puntarenas in Costa Rica. This work will demonstrate the multiple benefits of urban forestry, appropriate building typologies, environmental psychology, and color psychology not only as climate regulators, landscape enhancers, and strategic symbolic components in public spaces, but also as key contributors in enhancing a sense of community capable of strengthening sustainable behaviors based on the perception of positive outcomes resulting from constant interaction with appropriately designed green spaces.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/zwh8mc65",
+     "doi": "10.15517/zwh8mc65",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/y7krk704",
+     "titulo": "<b>Entre pasillos y gente: observaciones en el Mercado central de San José, Costa Rica</b>",
+     "idioma_titulo": "es",
+     "autores": [
+      {
+       "nombre": "Andrea Sequeira Avilés",
+       "orcid": "https://orcid.org/0009-0001-5947-8995"
+      },
+      {
+       "nombre": "Camila Gatjens Corrales",
+       "orcid": "https://orcid.org/0009-0004-3520-4537"
+      },
+      {
+       "nombre": "Sebastián Alberto Araya Vargas",
+       "orcid": "https://orcid.org/0009-0004-9790-5371"
+      }
+     ],
+     "resumen": "This research delved into how the infrastructure of food establishments in the Central Market of San José influences the interactions between sellers and consumers. Based on a comparative analysis identified between the northern and southern sectors of the market, elements such as vertiginousness, familiarity and concurrence were studied. To have carried out this study, the methods of ethnographic observation and social cartography were applied with three different phases of observation carried out in May and June 2023. To illustrate the distribution of the three types of establishments identified, a visual product was offered that shows the distribution and concentration of these businesses in the northern and southern sectors, which allows us to find and analyze patterns of behavior around the types of infrastructure proposed. The key finding of this research was that there are significant contrasts between the northern and southern sectors of the market and that these contrasts are related to the infrastructure of the food establishments. It was concluded that the infrastructure directly influences how an urban space is perceived and experienced, so this is a determining factor in the social and commercial dynamics of the Central Market.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/y7krk704",
+     "doi": "10.15517/y7krk704",
+     "paginas": null,
+     "fuente": "Crossref"
+    },
+    {
+     "id": "10.15517/je66t108",
+     "titulo": "<b>Le Corbusier en 1929: la invención del territorio sur americano</b>",
+     "idioma_titulo": null,
+     "autores": [
+      {
+       "nombre": "Carlos Mata Quesada",
+       "orcid": "https://orcid.org/0009-0004-3307-7968"
+      }
+     ],
+     "resumen": "This article seeks to develop a theoretical approach to the notion of territory and the travel experience of Le Corbusier (hereafter referred to as L.C.) in South America in 1929, where he made efforts to promote the ideas of the modern movement. The article aims to examine the details of this journey in order to understand how they fit within the logic of the modernity project. In this regard, it is important to consider how the act of traveling constructs a record of the territory that manifests as a duality of “inventory and invention.” Specifically, it reflects on the details of L.C.’s journey through the subcontinent by analyzing the so-called “American Prologue,” a section of the text Precisions on the Present State of Architecture and Urbanism, originally published in 1930. This text is understood as a kind of travel chronicle and as a conceptualization of the invention of a modern South American territory.",
+     "idioma_resumen": "en",
+     "licencia": {
+      "nombre": "CC BY-NC-ND 4.0",
+      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
+     },
+     "url": "https://doi.org/10.15517/je66t108",
+     "doi": "10.15517/je66t108",
+     "paginas": null,
+     "fuente": "Crossref"
+    }
+   ]
+  },
   {
    "id": "v12-n2-2026",
    "volumen": "12",
@@ -401,151 +612,6 @@
      "url": "https://doi.org/10.15517/ra.v14i1.61582",
      "doi": "10.15517/ra.v14i1.61582",
      "paginas": "105-122",
-     "fuente": "Crossref"
-    }
-   ]
-  },
-  {
-   "id": "v13-n2-2024",
-   "volumen": "13",
-   "numero": "2",
-   "anio": 2024,
-   "fecha": "2024-06-30",
-   "etiqueta": "Vol. 13, núm. 2 (2024)",
-   "fuente": "Crossref",
-   "articulos": [
-    {
-     "id": "10.15517/ra.v13i2.60182",
-     "titulo": "Arquitectura, violencia y memoria: El caso del ataque paraestatal a la UNAN-Managua en Julio del 2018",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Federico Espinoza",
-       "orcid": null
-      }
-     ],
-     "resumen": "Durante el 2018, la sociedad nicaragüense vivió una de las convulsiones y crisis socio-políticas más severas de su historia. Estos acontecimientos se caracterizaron por la sistemática y generalizada represión estatal a distintas manifestaciones disidentes de la sociedad civil. El interés de este artículo es proponer la adopción de metodologías contra forenses para explorar intersecciones entre arquitectura, violencia y memoria utilizando como caso de estudio el ataque paraestatal ocurrido el 13 y 14 de julio del 2018 contra miembros de la comunidad universitaria de la Universidad Nacional Autónoma de Nicaragua, Managua. Este escrito sugiere que el Estado, al planificar espacialmente sus acciones, también utiliza entidades no-humanas para infligir terror, según las narrativas de algunos sobrevivientes, el análisis espacial y archivos digitales. De este modo, se supera la relación lineal entre perpetrador y víctima.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.60182",
-     "doi": "10.15517/ra.v13i2.60182",
-     "paginas": "1-29",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15517/ra.v13i2.59808",
-     "titulo": "Tesis sobre la transformación territorial de San José en el neoliberalismo durante el siglo XXI: Orígenes, procesos y resultados",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Andrés Jiménez Corrales",
-       "orcid": null
-      }
-     ],
-     "resumen": "Las ciudades se encuentran en constante transformación territorial, lo cual está sustentado en proyectos políticos-territoriales que caracterizan su ejecución y sus resultados sociales. En este artículo se desarrolla un análisis del Programa de Regeneración y Repoblamiento de San José, como una herramienta política y territorial que, por medio de su creación, sus contenidos y su materialización, permitió crear las condiciones estructurales para impulsar un giro neoliberal en esta ciudad. Para esto se presentan siete tesis, las cuales constituyen un enunciado sintético que es seguido por una descripción analítica que explica su dimensionalidad. La investigación se sustenta en un análisis documental de expedientes administrativos, instrumentos de planificación urbana y estudios especializados sobre la urbanización de San José. Se concluye que la territorialización de este programa encierra un problema político que se constituye por la producción de una ciudad exclusiva y excluyente que tiende a una reproducción de la desigualdad y la exclusión social, por lo que discutir su territorialización es una tarea de interés colectivo.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.59808",
-     "doi": "10.15517/ra.v13i2.59808",
-     "paginas": "30-57",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15517/ra.v13i2.57160",
-     "titulo": "Un diálogo entre disciplinas en el Pabellón Philips",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Mishell Echeverría",
-       "orcid": null
-      },
-      {
-       "nombre": "Agustín Ribadeneira",
-       "orcid": null
-      }
-     ],
-     "resumen": "A lo largo de la historia cada lenguaje se manifiesta con características particulares de acuerdo con la época que corresponden; en la arquitectura los aportes de la Arquitectura Moderna del siglo XX se caracterizan por una composición que resalta la línea recta y el contrapunto, volúmenes simples, limpieza de ornamentación y espacios continuos. Esta simplificación también coincide dentro de las vanguardias artísticas donde se buscaba la innovación del estilo tradicional, estos cambios se dan en las artes visuales y en la música, donde se destaca un abandono de adornos y experimentación con la tecnología. El objetivo de este artículo es destacar las aportaciones del diálogo entre disciplinas con la obra del arquitecto, músico y matemático griego Iannis Xenakis, que mediante la composición de una obra musical, traduce los sonidos de la partitura en espacios, al diseñar el Pabellón Philips, donde evidencia la unión de varias disciplinas como la arquitectura, la música y las matemáticas, es decir, provoca una visión más completa, que cambia el significado del edificio, y genera un referente para el mundo al demostrar un nuevo paradigma del arte y la arquitectura del siglo XX.",
-     "idioma_resumen": "es",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.57160",
-     "doi": "10.15517/ra.v13i2.57160",
-     "paginas": "58-76",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15517/ra.v13i2.59153",
-     "titulo": "Construyendo nuevas miradas, buscando un cambio en nuestras ciudades. La experiencia de Río Urbano",
-     "idioma_titulo": null,
-     "autores": [
-      {
-       "nombre": "Sofia Guevara Viquez",
-       "orcid": null
-      },
-      {
-       "nombre": "Alonso Briceño Rodriguez",
-       "orcid": null
-      }
-     ],
-     "resumen": "This essay seeks to share the experience of the Rio Urbano organization in San José (Costa Rica), which began as an individual initiative and today is a reference in the environmental management of the country's rivers. Río Urbano's objective is to transform the relationship between urban dwellers and the rivers that flow through them. The present reflection proposes a long-term transversal reading of the actions carried out at the beginning of the collective, the postulates on which they were based and the activities carried out today. Thereby, the aim is to share its extensive trajectory and contribute to a more global reflection on the scope of this type of initiative to build more sustainable cities.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.59153",
-     "doi": "10.15517/ra.v13i2.59153",
-     "paginas": "77-90",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15517/ra.v13i2.58772",
-     "titulo": "Activación, forma urbana y participación: caso del barrio informal Sinaí, Montes de Oca (Costa Rica)",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Mario Villalta Flórez-Estrada",
-       "orcid": null
-      }
-     ],
-     "resumen": "The article provides an analysis of urban activation processes through morphological transformations in the informal neighborhood Sinai, located in San Jose, Costa Rica. These activations have been part of a multi-year participatory process facilitated by the Community Work Program TCU-708 of the School of Architecture at the University of Costa Rica. Within the analysis presented, topics such as the significance of daily use of public space, negotiation processes involving various stakeholders, and the interaction between urban morphology and participatory management processes are addressed. The crucial role of community infrastructure projects is explored, demonstrating how they can serve as catalysts for addressing various social and economic challenges faced by communities exposed to the most vulnerable conditions.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.58772",
-     "doi": "10.15517/ra.v13i2.58772",
-     "paginas": "91-112",
-     "fuente": "Crossref"
-    },
-    {
-     "id": "10.15517/ra.v13i2.57143",
-     "titulo": "Plan Maestro participativo para el mejoramiento barrial de La Peregrina y Las Magnolias",
-     "idioma_titulo": "es",
-     "autores": [
-      {
-       "nombre": "Manuel Morales Alpízar",
-       "orcid": null
-      }
-     ],
-     "resumen": "In 2020, an urban regeneration plan was formulated for the neighborhood improvement of La Peregrina and Las Magnolias, in La Uruca District in San José, through a participatory diagnosis and planning process. The work contemplated a systemic approach in which the local neighborhood system and its environment were examined from components structured from the physical-spatial, physical-environmental, sociocultural, economic-productive and political-administrative subsystems. Multisectoral representations of a strategic network of entities, agents and people involved at the local, municipal and institutional level were involved throughout the process, which were permanently linked from a coordination core made up of four main parties (promoting international organization, involved municipalities, communities and technical consulting team). The circumstances of the context caused by the COVID-19 health emergency and the resulting restrictions, forced the incorporation of innovative consultation and participation strategies and mechanisms. As a result, a significant number of projects were articulated in order to comprehensively address and cover the needs and opportunities of the neighborhood and its natural, social and urban environment. These are linked to strategic guidelines, which in turn derive from three conceptual axes. The proposed interventions incorporate and prioritize nature-based solutions (NbS), the use and reinforcement of local capacities, and management processes through inter-neighborhood and inter-municipal dialogue and planning.",
-     "idioma_resumen": "en",
-     "licencia": {
-      "nombre": "CC BY-NC-ND 4.0",
-      "url": "http://creativecommons.org/licenses/by-nc-nd/4.0"
-     },
-     "url": "https://doi.org/10.15517/ra.v13i2.57143",
-     "doi": "10.15517/ra.v13i2.57143",
-     "paginas": "113-133",
      "fuente": "Crossref"
     }
    ]

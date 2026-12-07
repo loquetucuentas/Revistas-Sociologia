@@ -1,6 +1,6 @@
 # Revistas pendientes de revisión
 
-Generado el 2026-11-30T15:29:27+00:00. Revistas que aparecen en DOAJ pero de las que no se han
+Generado el 2026-12-07T15:24:44+00:00. Revistas que aparecen en DOAJ pero de las que no se han
 podido obtener números ni artículos. No se muestran en la aplicación.
 
 ## Funes
